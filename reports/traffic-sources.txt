@@ -11,12 +11,12 @@ taking-responsibility-for-your-ai-generated-code  (37 sessions)
 why-every-desk-job-is-becoming-an-ai-apprenticeship  (10 sessions)
   100%  Direct              10   (direct) 10
 
+filling-the-test-driven-development-gap-between-figma-and-your-component  (9 sessions)
+   56%  Direct               5   (direct) 5
+   44%  Organic Search       4   google 4
+
 typescript-has-a-big-problem  (8 sessions)
   100%  Direct               8   (direct) 8
-
-filling-the-test-driven-development-gap-between-figma-and-your-component  (8 sessions)
-   63%  Direct               5   (direct) 5
-   38%  Organic Search       3   google 3
 
 strong-type-systems-are-required-for-a-safer-web  (7 sessions)
   100%  Direct               7   (direct) 7
@@ -59,10 +59,10 @@ the-4-pillars-of-next-gen-web-dev  (3 sessions)
 why-rescript-is-next-gen  (1 sessions)
   100%  Direct               1   (direct) 1
 
-All posts  (111 sessions)
-   77%  Direct              85
+All posts  (112 sessions)
+   76%  Direct              85
     8%  Organic Social       9
     7%  Referral             8
-    5%  Organic Search       5
+    5%  Organic Search       6
     3%  Unassigned           3
     1%  Organic Video        1
