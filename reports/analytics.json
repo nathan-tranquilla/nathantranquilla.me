@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-11-30T11:01:00.409Z",
+  "generatedAt": "2026-12-01T11:09:04.503Z",
   "ranges": {
     "7": {
-      "startDate": "2026-11-24",
-      "endDate": "2026-11-30",
+      "startDate": "2026-11-25",
+      "endDate": "2026-12-01",
       "posts": {
         "filling-the-test-driven-development-gap-between-figma-and-your-component": {
-          "sessions": 5,
+          "sessions": 8,
           "channels": {
-            "direct": 1,
+            "direct": 4,
             "social": 0,
             "search": 4,
             "referral": 0,
@@ -21,7 +21,7 @@
             }
           ],
           "shortLinkVisits": 0,
-          "views": 7,
+          "views": 10,
           "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
@@ -30,6 +30,25 @@
           }
         },
         "5-ways-rescript-fixes-typescript": {
+          "sessions": 1,
+          "channels": {
+            "direct": 1,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 1,
+          "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
+        "ai-powered-video-curation-from-naive-search-to-confident-matches": {
           "sessions": 1,
           "channels": {
             "direct": 1,
@@ -118,9 +137,33 @@
       }
     },
     "30": {
-      "startDate": "2026-11-01",
-      "endDate": "2026-11-30",
+      "startDate": "2026-11-02",
+      "endDate": "2026-12-01",
       "posts": {
+        "filling-the-test-driven-development-gap-between-figma-and-your-component": {
+          "sessions": 11,
+          "channels": {
+            "direct": 7,
+            "social": 0,
+            "search": 4,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [
+            {
+              "source": "google",
+              "sessions": 4
+            }
+          ],
+          "shortLinkVisits": 0,
+          "views": 13,
+          "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
         "taking-responsibility-for-your-ai-generated-code": {
           "sessions": 7,
           "channels": {
@@ -142,30 +185,6 @@
           ],
           "shortLinkVisits": 0,
           "views": 12,
-          "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "filling-the-test-driven-development-gap-between-figma-and-your-component": {
-          "sessions": 8,
-          "channels": {
-            "direct": 4,
-            "social": 0,
-            "search": 4,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [
-            {
-              "source": "google",
-              "sessions": 4
-            }
-          ],
-          "shortLinkVisits": 0,
-          "views": 10,
           "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
@@ -212,9 +231,9 @@
           }
         },
         "why-every-desk-job-is-becoming-an-ai-apprenticeship": {
-          "sessions": 4,
+          "sessions": 3,
           "channels": {
-            "direct": 4,
+            "direct": 3,
             "social": 0,
             "search": 0,
             "referral": 0,
@@ -222,27 +241,8 @@
           },
           "sources": [],
           "shortLinkVisits": 0,
-          "views": 4,
-          "engagedSecondsPerView": 4,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "5-ways-rescript-fixes-typescript": {
-          "sessions": 1,
-          "channels": {
-            "direct": 1,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 1,
-          "engagedSecondsPerView": 0,
+          "views": 3,
+          "engagedSecondsPerView": 3,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -250,6 +250,25 @@
           }
         },
         "ai-powered-video-curation-from-naive-search-to-confident-matches": {
+          "sessions": 2,
+          "channels": {
+            "direct": 2,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 2,
+          "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
+        "5-ways-rescript-fixes-typescript": {
           "sessions": 1,
           "channels": {
             "direct": 1,
@@ -419,8 +438,8 @@
       }
     },
     "90": {
-      "startDate": "2026-09-02",
-      "endDate": "2026-11-30",
+      "startDate": "2026-09-03",
+      "endDate": "2026-12-01",
       "posts": {
         "taking-responsibility-for-your-ai-generated-code": {
           "sessions": 37,
@@ -485,6 +504,30 @@
             "total": 0
           }
         },
+        "filling-the-test-driven-development-gap-between-figma-and-your-component": {
+          "sessions": 12,
+          "channels": {
+            "direct": 8,
+            "social": 0,
+            "search": 4,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [
+            {
+              "source": "google",
+              "sessions": 4
+            }
+          ],
+          "shortLinkVisits": 0,
+          "views": 15,
+          "engagedSecondsPerView": 4,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
         "typescript-has-a-big-problem": {
           "sessions": 8,
           "channels": {
@@ -523,6 +566,25 @@
             "total": 0
           }
         },
+        "ai-powered-video-curation-from-naive-search-to-confident-matches": {
+          "sessions": 6,
+          "channels": {
+            "direct": 6,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 6,
+          "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
         "i-am-a-web-developer-and-here-is-why-i-dont-use-typescript": {
           "sessions": 6,
           "channels": {
@@ -536,49 +598,6 @@
           "shortLinkVisits": 0,
           "views": 7,
           "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "ai-powered-video-curation-from-naive-search-to-confident-matches": {
-          "sessions": 5,
-          "channels": {
-            "direct": 5,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 5,
-          "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "filling-the-test-driven-development-gap-between-figma-and-your-component": {
-          "sessions": 9,
-          "channels": {
-            "direct": 5,
-            "social": 0,
-            "search": 4,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [
-            {
-              "source": "google",
-              "sessions": 4
-            }
-          ],
-          "shortLinkVisits": 0,
-          "views": 12,
-          "engagedSecondsPerView": 4,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -783,8 +802,8 @@
       }
     },
     "prev7": {
-      "startDate": "2026-11-17",
-      "endDate": "2026-11-23",
+      "startDate": "2026-11-18",
+      "endDate": "2026-11-24",
       "posts": {
         "making-my-money-decisions-mechanical-with-ai-and-plain-text-accounting": {
           "sessions": 1,
@@ -847,7 +866,7 @@
     },
     "all": {
       "startDate": "2015-08-14",
-      "endDate": "2026-11-30",
+      "endDate": "2026-12-01",
       "posts": {
         "i-am-a-web-developer-and-here-is-why-i-dont-use-typescript": {
           "sessions": 40,
@@ -1027,6 +1046,25 @@
             "total": 2
           }
         },
+        "ai-powered-video-curation-from-naive-search-to-confident-matches": {
+          "sessions": 15,
+          "channels": {
+            "direct": 15,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 16,
+          "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
         "so-it-begins-the-end-of-typescript": {
           "sessions": 15,
           "channels": {
@@ -1148,25 +1186,6 @@
             "total": 0
           }
         },
-        "ai-powered-video-curation-from-naive-search-to-confident-matches": {
-          "sessions": 14,
-          "channels": {
-            "direct": 14,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 15,
-          "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
         "when-two-ai-pipelines-meet--turning-curated-data-into-a-daily-api": {
           "sessions": 14,
           "channels": {
@@ -1239,9 +1258,9 @@
           }
         },
         "filling-the-test-driven-development-gap-between-figma-and-your-component": {
-          "sessions": 9,
+          "sessions": 12,
           "channels": {
-            "direct": 5,
+            "direct": 8,
             "social": 0,
             "search": 4,
             "referral": 0,
@@ -1254,7 +1273,7 @@
             }
           ],
           "shortLinkVisits": 0,
-          "views": 12,
+          "views": 15,
           "engagedSecondsPerView": 4,
           "shares": {
             "native": 0,
