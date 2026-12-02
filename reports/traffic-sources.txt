@@ -8,9 +8,9 @@ taking-responsibility-for-your-ai-generated-code  (37 sessions)
     3%  Organic Search       1   google 1
     3%  Organic Video        1   youtube.com 1
 
-filling-the-test-driven-development-gap-between-figma-and-your-component  (12 sessions)
-   67%  Direct               8   (direct) 8
-   33%  Organic Search       4   google 4
+filling-the-test-driven-development-gap-between-figma-and-your-component  (13 sessions)
+   69%  Direct               9   (direct) 9
+   31%  Organic Search       4   google 4
 
 why-every-desk-job-is-becoming-an-ai-apprenticeship  (10 sessions)
   100%  Direct              10   (direct) 10
@@ -59,8 +59,8 @@ the-4-pillars-of-next-gen-web-dev  (3 sessions)
 why-rescript-is-next-gen  (1 sessions)
   100%  Direct               1   (direct) 1
 
-All posts  (116 sessions)
-   77%  Direct              89
+All posts  (117 sessions)
+   77%  Direct              90
     8%  Organic Social       9
     7%  Referral             8
     5%  Organic Search       6
