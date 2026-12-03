@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-12-02T11:00:55.902Z",
+  "generatedAt": "2026-12-03T11:00:52.871Z",
   "ranges": {
     "7": {
-      "startDate": "2026-11-26",
-      "endDate": "2026-12-02",
+      "startDate": "2026-11-27",
+      "endDate": "2026-12-03",
       "posts": {
         "filling-the-test-driven-development-gap-between-figma-and-your-component": {
-          "sessions": 9,
+          "sessions": 5,
           "channels": {
-            "direct": 5,
+            "direct": 4,
             "social": 0,
-            "search": 4,
+            "search": 1,
             "referral": 0,
             "other": 0
           },
           "sources": [
             {
               "source": "google",
-              "sessions": 4
+              "sessions": 1
             }
           ],
           "shortLinkVisits": 0,
-          "views": 11,
-          "engagedSecondsPerView": 0,
+          "views": 6,
+          "engagedSecondsPerView": 1,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -64,32 +64,8 @@
             }
           ],
           "shortLinkVisits": 0,
-          "views": 5,
+          "views": 3,
           "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "teach-claude-your-project-once-benefit-forever": {
-          "sessions": 1,
-          "channels": {
-            "direct": 0,
-            "social": 0,
-            "search": 1,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [
-            {
-              "source": "google",
-              "sessions": 1
-            }
-          ],
-          "shortLinkVisits": 0,
-          "views": 2,
-          "engagedSecondsPerView": 27,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -118,8 +94,8 @@
       }
     },
     "30": {
-      "startDate": "2026-11-03",
-      "endDate": "2026-12-02",
+      "startDate": "2026-11-04",
+      "endDate": "2026-12-03",
       "posts": {
         "filling-the-test-driven-development-gap-between-figma-and-your-component": {
           "sessions": 12,
@@ -138,34 +114,6 @@
           ],
           "shortLinkVisits": 0,
           "views": 14,
-          "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "taking-responsibility-for-your-ai-generated-code": {
-          "sessions": 7,
-          "channels": {
-            "direct": 5,
-            "social": 0,
-            "search": 1,
-            "referral": 1,
-            "other": 0
-          },
-          "sources": [
-            {
-              "source": "google",
-              "sessions": 1
-            },
-            {
-              "source": "teams.public.onecdn.static.microsoft",
-              "sessions": 1
-            }
-          ],
-          "shortLinkVisits": 0,
-          "views": 12,
           "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
@@ -204,6 +152,30 @@
           "sources": [],
           "shortLinkVisits": 0,
           "views": 4,
+          "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
+        "taking-responsibility-for-your-ai-generated-code": {
+          "sessions": 4,
+          "channels": {
+            "direct": 3,
+            "social": 0,
+            "search": 1,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [
+            {
+              "source": "google",
+              "sessions": 1
+            }
+          ],
+          "shortLinkVisits": 0,
+          "views": 8,
           "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
@@ -400,8 +372,8 @@
       }
     },
     "90": {
-      "startDate": "2026-09-04",
-      "endDate": "2026-12-02",
+      "startDate": "2026-09-05",
+      "endDate": "2026-12-03",
       "posts": {
         "taking-responsibility-for-your-ai-generated-code": {
           "sessions": 37,
@@ -764,9 +736,33 @@
       }
     },
     "prev7": {
-      "startDate": "2026-11-19",
-      "endDate": "2026-11-25",
+      "startDate": "2026-11-20",
+      "endDate": "2026-11-26",
       "posts": {
+        "filling-the-test-driven-development-gap-between-figma-and-your-component": {
+          "sessions": 4,
+          "channels": {
+            "direct": 1,
+            "social": 0,
+            "search": 3,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [
+            {
+              "source": "google",
+              "sessions": 3
+            }
+          ],
+          "shortLinkVisits": 0,
+          "views": 5,
+          "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
         "5-ways-rescript-fixes-typescript": {
           "sessions": 1,
           "channels": {
@@ -785,12 +781,55 @@
             "clipboard": 0,
             "total": 0
           }
+        },
+        "teach-claude-your-project-once-benefit-forever": {
+          "sessions": 1,
+          "channels": {
+            "direct": 0,
+            "social": 0,
+            "search": 1,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [
+            {
+              "source": "google",
+              "sessions": 1
+            }
+          ],
+          "shortLinkVisits": 0,
+          "views": 2,
+          "engagedSecondsPerView": 27,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
+        "taking-responsibility-for-your-ai-generated-code": {
+          "sessions": 0,
+          "channels": {
+            "direct": 0,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 2,
+          "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
         }
       }
     },
     "all": {
       "startDate": "2015-08-14",
-      "endDate": "2026-12-02",
+      "endDate": "2026-12-03",
       "posts": {
         "i-am-a-web-developer-and-here-is-why-i-dont-use-typescript": {
           "sessions": 40,
