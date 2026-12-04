@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-03T11:00:52.871Z",
+  "generatedAt": "2026-12-04T11:01:32.040Z",
   "ranges": {
     "7": {
-      "startDate": "2026-11-27",
-      "endDate": "2026-12-03",
+      "startDate": "2026-11-28",
+      "endDate": "2026-12-04",
       "posts": {
         "filling-the-test-driven-development-gap-between-figma-and-your-component": {
           "sessions": 5,
@@ -23,6 +23,25 @@
           "shortLinkVisits": 0,
           "views": 6,
           "engagedSecondsPerView": 1,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
+        "5-ways-rescript-fixes-typescript": {
+          "sessions": 1,
+          "channels": {
+            "direct": 1,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 1,
+          "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -94,8 +113,8 @@
       }
     },
     "30": {
-      "startDate": "2026-11-04",
-      "endDate": "2026-12-03",
+      "startDate": "2026-11-05",
+      "endDate": "2026-12-04",
       "posts": {
         "filling-the-test-driven-development-gap-between-figma-and-your-component": {
           "sessions": 12,
@@ -202,7 +221,7 @@
             "total": 0
           }
         },
-        "ai-powered-video-curation-from-naive-search-to-confident-matches": {
+        "5-ways-rescript-fixes-typescript": {
           "sessions": 2,
           "channels": {
             "direct": 2,
@@ -221,7 +240,7 @@
             "total": 0
           }
         },
-        "5-ways-rescript-fixes-typescript": {
+        "ai-powered-video-curation-from-naive-search-to-confident-matches": {
           "sessions": 1,
           "channels": {
             "direct": 1,
@@ -372,8 +391,8 @@
       }
     },
     "90": {
-      "startDate": "2026-09-05",
-      "endDate": "2026-12-03",
+      "startDate": "2026-09-06",
+      "endDate": "2026-12-04",
       "posts": {
         "taking-responsibility-for-your-ai-generated-code": {
           "sessions": 37,
@@ -585,6 +604,25 @@
             "total": 0
           }
         },
+        "5-ways-rescript-fixes-typescript": {
+          "sessions": 3,
+          "channels": {
+            "direct": 3,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 4,
+          "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
         "the-reality-of-rescript-optimization-claims": {
           "sessions": 3,
           "channels": {
@@ -640,25 +678,6 @@
           ],
           "shortLinkVisits": 0,
           "views": 4,
-          "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "5-ways-rescript-fixes-typescript": {
-          "sessions": 2,
-          "channels": {
-            "direct": 2,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 3,
           "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
@@ -736,8 +755,8 @@
       }
     },
     "prev7": {
-      "startDate": "2026-11-20",
-      "endDate": "2026-11-26",
+      "startDate": "2026-11-21",
+      "endDate": "2026-11-27",
       "posts": {
         "filling-the-test-driven-development-gap-between-figma-and-your-component": {
           "sessions": 4,
@@ -829,7 +848,7 @@
     },
     "all": {
       "startDate": "2015-08-14",
-      "endDate": "2026-12-03",
+      "endDate": "2026-12-04",
       "posts": {
         "i-am-a-web-developer-and-here-is-why-i-dont-use-typescript": {
           "sessions": 40,
@@ -1009,6 +1028,25 @@
             "total": 2
           }
         },
+        "5-ways-rescript-fixes-typescript": {
+          "sessions": 15,
+          "channels": {
+            "direct": 15,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 16,
+          "engagedSecondsPerView": 1,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
         "ai-powered-video-curation-from-naive-search-to-confident-matches": {
           "sessions": 15,
           "channels": {
@@ -1124,25 +1162,6 @@
           "shortLinkVisits": 0,
           "views": 30,
           "engagedSecondsPerView": 37,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "5-ways-rescript-fixes-typescript": {
-          "sessions": 14,
-          "channels": {
-            "direct": 14,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 15,
-          "engagedSecondsPerView": 2,
           "shares": {
             "native": 0,
             "clipboard": 0,

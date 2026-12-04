@@ -39,6 +39,9 @@ when-two-ai-pipelines-meet--turning-curated-data-into-a-daily-api  (4 sessions)
    75%  Direct               3   (direct) 3
    25%  Organic Social       1   t.co 1
 
+5-ways-rescript-fixes-typescript  (3 sessions)
+  100%  Direct               3   (direct) 3
+
 the-reality-of-rescript-optimization-claims  (3 sessions)
   100%  Direct               3   (direct) 3
 
@@ -53,14 +56,11 @@ the-4-pillars-of-next-gen-web-dev  (3 sessions)
    67%  Direct               2   (direct) 2
    33%  Referral             1   share 1
 
-5-ways-rescript-fixes-typescript  (2 sessions)
-  100%  Direct               2   (direct) 2
-
 why-rescript-is-next-gen  (1 sessions)
   100%  Direct               1   (direct) 1
 
-All posts  (117 sessions)
-   77%  Direct              90
+All posts  (118 sessions)
+   77%  Direct              91
     8%  Organic Social       9
     7%  Referral             8
     5%  Organic Search       6
