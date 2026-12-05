@@ -8,18 +8,18 @@ taking-responsibility-for-your-ai-generated-code  (37 sessions)
     3%  Organic Search       1   google 1
     3%  Organic Video        1   youtube.com 1
 
-filling-the-test-driven-development-gap-between-figma-and-your-component  (13 sessions)
-   69%  Direct               9   (direct) 9
-   31%  Organic Search       4   google 4
+filling-the-test-driven-development-gap-between-figma-and-your-component  (14 sessions)
+   71%  Direct              10   (direct) 10
+   29%  Organic Search       4   google 4
 
 why-every-desk-job-is-becoming-an-ai-apprenticeship  (10 sessions)
   100%  Direct              10   (direct) 10
 
-typescript-has-a-big-problem  (8 sessions)
+strong-type-systems-are-required-for-a-safer-web  (8 sessions)
   100%  Direct               8   (direct) 8
 
-strong-type-systems-are-required-for-a-safer-web  (7 sessions)
-  100%  Direct               7   (direct) 7
+typescript-has-a-big-problem  (8 sessions)
+  100%  Direct               8   (direct) 8
 
 ai-powered-video-curation-from-naive-search-to-confident-matches  (6 sessions)
   100%  Direct               6   (direct) 6
@@ -35,14 +35,14 @@ teach-claude-your-project-once-benefit-forever  (6 sessions)
 making-my-money-decisions-mechanical-with-ai-and-plain-text-accounting  (5 sessions)
   100%  Direct               5   (direct) 5
 
+the-reality-of-rescript-optimization-claims  (4 sessions)
+  100%  Direct               4   (direct) 4
+
 when-two-ai-pipelines-meet--turning-curated-data-into-a-daily-api  (4 sessions)
    75%  Direct               3   (direct) 3
    25%  Organic Social       1   t.co 1
 
 5-ways-rescript-fixes-typescript  (3 sessions)
-  100%  Direct               3   (direct) 3
-
-the-reality-of-rescript-optimization-claims  (3 sessions)
   100%  Direct               3   (direct) 3
 
 using-ai-to-automate-quality-content-delivery  (3 sessions)
@@ -59,10 +59,10 @@ the-4-pillars-of-next-gen-web-dev  (3 sessions)
 why-rescript-is-next-gen  (1 sessions)
   100%  Direct               1   (direct) 1
 
-All posts  (118 sessions)
-   77%  Direct              91
-    8%  Organic Social       9
+All posts  (121 sessions)
+   78%  Direct              94
+    7%  Organic Social       9
     7%  Referral             8
     5%  Organic Search       6
-    3%  Unassigned           3
+    2%  Unassigned           3
     1%  Organic Video        1

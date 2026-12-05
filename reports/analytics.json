@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-04T11:01:32.040Z",
+  "generatedAt": "2026-12-05T11:01:28.799Z",
   "ranges": {
     "7": {
-      "startDate": "2026-11-28",
-      "endDate": "2026-12-04",
+      "startDate": "2026-11-29",
+      "endDate": "2026-12-05",
       "posts": {
         "filling-the-test-driven-development-gap-between-figma-and-your-component": {
-          "sessions": 5,
+          "sessions": 6,
           "channels": {
-            "direct": 4,
+            "direct": 5,
             "social": 0,
             "search": 1,
             "referral": 0,
@@ -21,8 +21,8 @@
             }
           ],
           "shortLinkVisits": 0,
-          "views": 6,
-          "engagedSecondsPerView": 1,
+          "views": 7,
+          "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -67,6 +67,25 @@
             "total": 0
           }
         },
+        "strong-type-systems-are-required-for-a-safer-web": {
+          "sessions": 1,
+          "channels": {
+            "direct": 1,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 1,
+          "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
         "taking-responsibility-for-your-ai-generated-code": {
           "sessions": 1,
           "channels": {
@@ -84,6 +103,25 @@
           ],
           "shortLinkVisits": 0,
           "views": 3,
+          "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
+        "the-reality-of-rescript-optimization-claims": {
+          "sessions": 1,
+          "channels": {
+            "direct": 1,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 1,
           "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
@@ -113,13 +151,13 @@
       }
     },
     "30": {
-      "startDate": "2026-11-05",
-      "endDate": "2026-12-04",
+      "startDate": "2026-11-06",
+      "endDate": "2026-12-05",
       "posts": {
         "filling-the-test-driven-development-gap-between-figma-and-your-component": {
-          "sessions": 12,
+          "sessions": 13,
           "channels": {
-            "direct": 8,
+            "direct": 9,
             "social": 0,
             "search": 4,
             "referral": 0,
@@ -132,7 +170,7 @@
             }
           ],
           "shortLinkVisits": 0,
-          "views": 14,
+          "views": 15,
           "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
@@ -141,25 +179,6 @@
           }
         },
         "making-my-money-decisions-mechanical-with-ai-and-plain-text-accounting": {
-          "sessions": 4,
-          "channels": {
-            "direct": 4,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 4,
-          "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "typescript-has-a-big-problem": {
           "sessions": 4,
           "channels": {
             "direct": 4,
@@ -195,6 +214,25 @@
           ],
           "shortLinkVisits": 0,
           "views": 8,
+          "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
+        "typescript-has-a-big-problem": {
+          "sessions": 3,
+          "channels": {
+            "direct": 3,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 3,
           "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
@@ -283,6 +321,25 @@
             "total": 0
           }
         },
+        "strong-type-systems-are-required-for-a-safer-web": {
+          "sessions": 1,
+          "channels": {
+            "direct": 1,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 1,
+          "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
         "teach-claude-your-project-once-benefit-forever": {
           "sessions": 2,
           "channels": {
@@ -343,7 +400,7 @@
           "sources": [],
           "shortLinkVisits": 0,
           "views": 1,
-          "engagedSecondsPerView": 1,
+          "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -391,8 +448,8 @@
       }
     },
     "90": {
-      "startDate": "2026-09-06",
-      "endDate": "2026-12-04",
+      "startDate": "2026-09-07",
+      "endDate": "2026-12-05",
       "posts": {
         "taking-responsibility-for-your-ai-generated-code": {
           "sessions": 37,
@@ -438,29 +495,10 @@
             "total": 2
           }
         },
-        "why-every-desk-job-is-becoming-an-ai-apprenticeship": {
-          "sessions": 10,
+        "filling-the-test-driven-development-gap-between-figma-and-your-component": {
+          "sessions": 14,
           "channels": {
             "direct": 10,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 10,
-          "engagedSecondsPerView": 3,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "filling-the-test-driven-development-gap-between-figma-and-your-component": {
-          "sessions": 13,
-          "channels": {
-            "direct": 9,
             "social": 0,
             "search": 4,
             "referral": 0,
@@ -473,8 +511,46 @@
             }
           ],
           "shortLinkVisits": 0,
-          "views": 16,
+          "views": 17,
           "engagedSecondsPerView": 3,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
+        "why-every-desk-job-is-becoming-an-ai-apprenticeship": {
+          "sessions": 9,
+          "channels": {
+            "direct": 9,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 9,
+          "engagedSecondsPerView": 3,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
+        "strong-type-systems-are-required-for-a-safer-web": {
+          "sessions": 8,
+          "channels": {
+            "direct": 8,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 8,
+          "engagedSecondsPerView": 2,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -494,25 +570,6 @@
           "shortLinkVisits": 0,
           "views": 8,
           "engagedSecondsPerView": 1,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "strong-type-systems-are-required-for-a-safer-web": {
-          "sessions": 7,
-          "channels": {
-            "direct": 7,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 7,
-          "engagedSecondsPerView": 2,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -604,10 +661,10 @@
             "total": 0
           }
         },
-        "5-ways-rescript-fixes-typescript": {
-          "sessions": 3,
+        "the-reality-of-rescript-optimization-claims": {
+          "sessions": 4,
           "channels": {
-            "direct": 3,
+            "direct": 4,
             "social": 0,
             "search": 0,
             "referral": 0,
@@ -623,7 +680,7 @@
             "total": 0
           }
         },
-        "the-reality-of-rescript-optimization-claims": {
+        "5-ways-rescript-fixes-typescript": {
           "sessions": 3,
           "channels": {
             "direct": 3,
@@ -634,7 +691,7 @@
           },
           "sources": [],
           "shortLinkVisits": 0,
-          "views": 3,
+          "views": 4,
           "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
@@ -755,8 +812,8 @@
       }
     },
     "prev7": {
-      "startDate": "2026-11-21",
-      "endDate": "2026-11-27",
+      "startDate": "2026-11-22",
+      "endDate": "2026-11-28",
       "posts": {
         "filling-the-test-driven-development-gap-between-figma-and-your-component": {
           "sessions": 4,
@@ -848,8 +905,27 @@
     },
     "all": {
       "startDate": "2015-08-14",
-      "endDate": "2026-12-04",
+      "endDate": "2026-12-05",
       "posts": {
+        "strong-type-systems-are-required-for-a-safer-web": {
+          "sessions": 23,
+          "channels": {
+            "direct": 23,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 24,
+          "engagedSecondsPerView": 4,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
         "i-am-a-web-developer-and-here-is-why-i-dont-use-typescript": {
           "sessions": 40,
           "channels": {
@@ -884,25 +960,6 @@
           "shortLinkVisits": 0,
           "views": 49,
           "engagedSecondsPerView": 14,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "strong-type-systems-are-required-for-a-safer-web": {
-          "sessions": 22,
-          "channels": {
-            "direct": 22,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 23,
-          "engagedSecondsPerView": 4,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -1028,6 +1085,25 @@
             "total": 2
           }
         },
+        "the-reality-of-rescript-optimization-claims": {
+          "sessions": 16,
+          "channels": {
+            "direct": 16,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 16,
+          "engagedSecondsPerView": 2,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
         "5-ways-rescript-fixes-typescript": {
           "sessions": 15,
           "channels": {
@@ -1111,25 +1187,6 @@
           "shortLinkVisits": 0,
           "views": 33,
           "engagedSecondsPerView": 11,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "the-reality-of-rescript-optimization-claims": {
-          "sessions": 15,
-          "channels": {
-            "direct": 15,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 15,
-          "engagedSecondsPerView": 2,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -1240,9 +1297,9 @@
           }
         },
         "filling-the-test-driven-development-gap-between-figma-and-your-component": {
-          "sessions": 13,
+          "sessions": 14,
           "channels": {
-            "direct": 9,
+            "direct": 10,
             "social": 0,
             "search": 4,
             "referral": 0,
@@ -1255,7 +1312,7 @@
             }
           ],
           "shortLinkVisits": 0,
-          "views": 16,
+          "views": 17,
           "engagedSecondsPerView": 3,
           "shares": {
             "native": 0,
