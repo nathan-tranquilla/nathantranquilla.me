@@ -1,11 +1,9 @@
-export type ViewCountPlacement = "top" | "bottom" | "hidden";
+export type ViewCountPlacement = "top" | "hidden";
 
-// A small count tells a new reader nobody came, so it stays hidden. Once it is
-// worth showing it sits at the foot of the post; a large one moves up under
-// the title, where it works as a reason to read.
-const SHOW_AT = 100;
-const PROMOTE_AT = 1000;
+// A count under 1,000 tells a new reader few people came, so it stays hidden.
+// From 1,000 it sits under the title, where it works as a reason to read.
+const SHOW_AT = 1000;
 
 /** Where a post shows its view count, if at all. */
 export const viewCountPlacement = (count: number): ViewCountPlacement =>
-  count >= PROMOTE_AT ? "top" : count >= SHOW_AT ? "bottom" : "hidden";
+  count >= SHOW_AT ? "top" : "hidden";

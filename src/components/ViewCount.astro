@@ -1,15 +1,14 @@
 ---
-import { viewCountPlacement, type ViewCountPlacement } from "../utils/views";
+import { viewCountPlacement } from "../utils/views";
 
 export interface Props {
+  /** Renders only once the count is worth showing. */
   count: number;
-  /** Renders only when the count belongs in this spot. */
-  at: Exclude<ViewCountPlacement, "hidden">;
 }
-const { count, at } = Astro.props;
+const { count } = Astro.props;
 ---
 
-{viewCountPlacement(count) === at && (
+{viewCountPlacement(count) === "top" && (
   <span
     data-view-count
     class="inline-flex items-center gap-1 border border-[var(--border-primary)] bg-[var(--bg-secondary)] px-2.5 py-0.5 font-mono text-xs text-[var(--text-muted)]"

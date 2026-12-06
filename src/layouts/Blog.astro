@@ -259,7 +259,7 @@ try {
           hash={frontmatter.hash}
           minutes={minutes}
         >
-          <ViewCount slot="byline-end" count={viewCount} at="top" />
+          <ViewCount slot="byline-end" count={viewCount} />
           <Button
             slot="actions"
             classes="shrink-0"
@@ -289,9 +289,6 @@ try {
       <section class="blog-body">
         <slot />
       </section>
-      <footer class="mt-12 border-t border-[var(--border-primary)] pt-6">
-        <ViewCount count={viewCount} at="bottom" />
-      </footer>
 
       <section class="mt-12">
         <script

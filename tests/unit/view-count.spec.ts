@@ -2,15 +2,14 @@ import { test, expect } from "@playwright/test";
 import fs from "node:fs";
 import { viewCountPlacement } from "../../src/utils/views";
 
-// A small count tells a new reader nobody came, so it stays hidden. Once it
-// is worth showing it sits at the foot of the post, and a large one moves up
-// under the title.
+// A count under 1,000 tells a new reader few people came, so it stays hidden.
+// From 1,000 it shows under the title, and never at the foot of the post.
 test.describe("placement rule", () => {
   for (const [count, placement] of [
     [0, "hidden"],
     [99, "hidden"],
-    [100, "bottom"],
-    [999, "bottom"],
+    [100, "hidden"],
+    [999, "hidden"],
     [1000, "top"],
     [25000, "top"],
   ] as const) {
@@ -29,12 +28,13 @@ test.describe("on a post", () => {
   const POPULAR = "/blogs/taking-responsibility-for-your-ai-generated-code";
   const MODEST = "/blogs/typescript-has-a-big-problem";
   const QUIET = "/blogs/coding-is-not-for-humans";
+  const NEARLY = "/blogs/the-4-pillars-of-next-gen-web-dev";
   let original: string | null = null;
 
   test.beforeAll(() => {
     original = fs.existsSync(FILE) ? fs.readFileSync(FILE, "utf8") : null;
     fs.mkdirSync("public/data", { recursive: true });
-    fs.writeFileSync(FILE, JSON.stringify({ [POPULAR]: 1500, [MODEST]: 250, [QUIET]: 42 }));
+    fs.writeFileSync(FILE, JSON.stringify({ [POPULAR]: 1500, [MODEST]: 250, [QUIET]: 42, [NEARLY]: 999 }));
   });
 
   test.afterAll(() => {
@@ -43,19 +43,25 @@ test.describe("on a post", () => {
   });
 
   const header = (page) => page.locator("article > header [data-view-count]");
-  const footer = (page) => page.locator("article > footer [data-view-count]");
+  const anywhere = (page) => page.locator("[data-view-count]");
 
   test("1,000+ views show under the title, not at the foot", async ({ page }) => {
     await page.goto(`${POPULAR}/`);
     await expect(header(page)).toHaveText("1,500 views");
-    await expect(footer(page)).toHaveCount(0);
+    // Exactly one count on the page, so it is not also at the foot.
+    await expect(anywhere(page)).toHaveCount(1);
   });
 
-  test("100 to 999 views show at the foot only", async ({ page }) => {
-    await page.goto(`${MODEST}/`);
-    await expect(footer(page)).toHaveText("250 views");
-    await expect(header(page)).toHaveCount(0);
-  });
+  for (const [label, path] of [
+    ["250", MODEST],
+    ["999", NEARLY],
+  ] as const) {
+    test(`${label} views show nowhere`, async ({ page }) => {
+      await page.goto(`${path}/`);
+      await expect(page.locator("article > header")).toBeVisible();
+      await expect(anywhere(page)).toHaveCount(0);
+    });
+  }
 
   test("under 100 views show nowhere", async ({ page }) => {
     await page.goto(`${QUIET}/`);
