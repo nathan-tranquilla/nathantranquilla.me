@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-06T11:01:31.857Z",
+  "generatedAt": "2026-12-07T11:01:29.978Z",
   "ranges": {
     "7": {
-      "startDate": "2026-11-30",
-      "endDate": "2026-12-06",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-07",
       "posts": {
         "filling-the-test-driven-development-gap-between-figma-and-your-component": {
-          "sessions": 5,
+          "sessions": 3,
           "channels": {
-            "direct": 5,
+            "direct": 3,
             "social": 0,
             "search": 0,
             "referral": 0,
@@ -16,8 +16,8 @@
           },
           "sources": [],
           "shortLinkVisits": 0,
-          "views": 5,
-          "engagedSecondsPerView": 1,
+          "views": 3,
+          "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -122,13 +122,13 @@
       }
     },
     "30": {
-      "startDate": "2026-11-07",
-      "endDate": "2026-12-06",
+      "startDate": "2026-11-08",
+      "endDate": "2026-12-07",
       "posts": {
         "filling-the-test-driven-development-gap-between-figma-and-your-component": {
-          "sessions": 13,
+          "sessions": 12,
           "channels": {
-            "direct": 9,
+            "direct": 8,
             "social": 0,
             "search": 4,
             "referral": 0,
@@ -141,7 +141,7 @@
             }
           ],
           "shortLinkVisits": 0,
-          "views": 15,
+          "views": 14,
           "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
@@ -150,25 +150,6 @@
           }
         },
         "making-my-money-decisions-mechanical-with-ai-and-plain-text-accounting": {
-          "sessions": 4,
-          "channels": {
-            "direct": 4,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 4,
-          "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "why-every-desk-job-is-becoming-an-ai-apprenticeship": {
           "sessions": 3,
           "channels": {
             "direct": 3,
@@ -180,7 +161,7 @@
           "sources": [],
           "shortLinkVisits": 0,
           "views": 3,
-          "engagedSecondsPerView": 3,
+          "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -230,7 +211,7 @@
             "total": 0
           }
         },
-        "typescript-has-a-big-problem": {
+        "why-every-desk-job-is-becoming-an-ai-apprenticeship": {
           "sessions": 2,
           "channels": {
             "direct": 2,
@@ -242,26 +223,7 @@
           "sources": [],
           "shortLinkVisits": 0,
           "views": 2,
-          "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "using-ai-to-automate-quality-content-delivery": {
-          "sessions": 2,
-          "channels": {
-            "direct": 2,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 2,
-          "engagedSecondsPerView": 0,
+          "engagedSecondsPerView": 5,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -397,7 +359,26 @@
             "total": 0
           }
         },
-        "when-two-ai-pipelines-meet--turning-curated-data-into-a-daily-api": {
+        "typescript-has-a-big-problem": {
+          "sessions": 1,
+          "channels": {
+            "direct": 1,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 1,
+          "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
+        "using-ai-to-automate-quality-content-delivery": {
           "sessions": 1,
           "channels": {
             "direct": 1,
@@ -419,8 +400,8 @@
       }
     },
     "90": {
-      "startDate": "2026-09-08",
-      "endDate": "2026-12-06",
+      "startDate": "2026-09-09",
+      "endDate": "2026-12-07",
       "posts": {
         "taking-responsibility-for-your-ai-generated-code": {
           "sessions": 37,
@@ -783,13 +764,13 @@
       }
     },
     "prev7": {
-      "startDate": "2026-11-23",
-      "endDate": "2026-11-29",
+      "startDate": "2026-11-24",
+      "endDate": "2026-11-30",
       "posts": {
         "filling-the-test-driven-development-gap-between-figma-and-your-component": {
-          "sessions": 5,
+          "sessions": 7,
           "channels": {
-            "direct": 1,
+            "direct": 3,
             "social": 0,
             "search": 4,
             "referral": 0,
@@ -802,7 +783,7 @@
             }
           ],
           "shortLinkVisits": 0,
-          "views": 7,
+          "views": 9,
           "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
@@ -900,7 +881,7 @@
     },
     "all": {
       "startDate": "2015-08-14",
-      "endDate": "2026-12-06",
+      "endDate": "2026-12-07",
       "posts": {
         "strong-type-systems-are-required-for-a-safer-web": {
           "sessions": 23,
