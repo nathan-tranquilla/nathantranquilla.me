@@ -1,29 +1,10 @@
 {
-  "generatedAt": "2026-12-08T11:01:27.211Z",
+  "generatedAt": "2026-12-09T11:01:28.655Z",
   "ranges": {
     "7": {
-      "startDate": "2026-12-02",
-      "endDate": "2026-12-08",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-09",
       "posts": {
-        "filling-the-test-driven-development-gap-between-figma-and-your-component": {
-          "sessions": 2,
-          "channels": {
-            "direct": 2,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 2,
-          "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
         "the-reality-of-rescript-optimization-claims": {
           "sessions": 2,
           "channels": {
@@ -81,6 +62,25 @@
             "total": 0
           }
         },
+        "filling-the-test-driven-development-gap-between-figma-and-your-component": {
+          "sessions": 1,
+          "channels": {
+            "direct": 1,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 1,
+          "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
         "strong-type-systems-are-required-for-a-safer-web": {
           "sessions": 1,
           "channels": {
@@ -100,7 +100,45 @@
             "total": 0
           }
         },
+        "teach-claude-your-project-once-benefit-forever": {
+          "sessions": 1,
+          "channels": {
+            "direct": 1,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 1,
+          "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
         "using-ai-to-automate-quality-content-delivery": {
+          "sessions": 1,
+          "channels": {
+            "direct": 1,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 1,
+          "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
+        "when-two-ai-pipelines-meet--turning-curated-data-into-a-daily-api": {
           "sessions": 1,
           "channels": {
             "direct": 1,
@@ -141,8 +179,8 @@
       }
     },
     "30": {
-      "startDate": "2026-11-09",
-      "endDate": "2026-12-08",
+      "startDate": "2026-11-10",
+      "endDate": "2026-12-09",
       "posts": {
         "filling-the-test-driven-development-gap-between-figma-and-your-component": {
           "sessions": 12,
@@ -249,6 +287,30 @@
             "total": 0
           }
         },
+        "teach-claude-your-project-once-benefit-forever": {
+          "sessions": 3,
+          "channels": {
+            "direct": 2,
+            "social": 0,
+            "search": 1,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [
+            {
+              "source": "google",
+              "sessions": 1
+            }
+          ],
+          "shortLinkVisits": 0,
+          "views": 4,
+          "engagedSecondsPerView": 14,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
         "the-reality-of-rescript-optimization-claims": {
           "sessions": 2,
           "channels": {
@@ -330,30 +392,6 @@
             "total": 0
           }
         },
-        "teach-claude-your-project-once-benefit-forever": {
-          "sessions": 2,
-          "channels": {
-            "direct": 1,
-            "social": 0,
-            "search": 1,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [
-            {
-              "source": "google",
-              "sessions": 1
-            }
-          ],
-          "shortLinkVisits": 0,
-          "views": 3,
-          "engagedSecondsPerView": 18,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
         "the-4-pillars-of-next-gen-web-dev": {
           "sessions": 1,
           "channels": {
@@ -415,12 +453,31 @@
             "clipboard": 0,
             "total": 0
           }
+        },
+        "when-two-ai-pipelines-meet--turning-curated-data-into-a-daily-api": {
+          "sessions": 1,
+          "channels": {
+            "direct": 1,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 1,
+          "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
         }
       }
     },
     "90": {
-      "startDate": "2026-09-10",
-      "endDate": "2026-12-08",
+      "startDate": "2026-09-11",
+      "endDate": "2026-12-09",
       "posts": {
         "taking-responsibility-for-your-ai-generated-code": {
           "sessions": 37,
@@ -585,6 +642,34 @@
             "total": 0
           }
         },
+        "teach-claude-your-project-once-benefit-forever": {
+          "sessions": 7,
+          "channels": {
+            "direct": 5,
+            "social": 0,
+            "search": 1,
+            "referral": 1,
+            "other": 0
+          },
+          "sources": [
+            {
+              "source": "google",
+              "sessions": 1
+            },
+            {
+              "source": "teams.public.onecdn.static.microsoft",
+              "sessions": 1
+            }
+          ],
+          "shortLinkVisits": 0,
+          "views": 11,
+          "engagedSecondsPerView": 7,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
         "the-reality-of-rescript-optimization-claims": {
           "sessions": 5,
           "channels": {
@@ -623,34 +708,6 @@
             "total": 0
           }
         },
-        "teach-claude-your-project-once-benefit-forever": {
-          "sessions": 6,
-          "channels": {
-            "direct": 4,
-            "social": 0,
-            "search": 1,
-            "referral": 1,
-            "other": 0
-          },
-          "sources": [
-            {
-              "source": "google",
-              "sessions": 1
-            },
-            {
-              "source": "teams.public.onecdn.static.microsoft",
-              "sessions": 1
-            }
-          ],
-          "shortLinkVisits": 0,
-          "views": 10,
-          "engagedSecondsPerView": 8,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
         "using-ai-to-automate-quality-content-delivery": {
           "sessions": 4,
           "channels": {
@@ -663,6 +720,30 @@
           "sources": [],
           "shortLinkVisits": 0,
           "views": 4,
+          "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
+        "when-two-ai-pipelines-meet--turning-curated-data-into-a-daily-api": {
+          "sessions": 5,
+          "channels": {
+            "direct": 4,
+            "social": 1,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [
+            {
+              "source": "t.co",
+              "sessions": 1
+            }
+          ],
+          "shortLinkVisits": 0,
+          "views": 5,
           "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
@@ -705,30 +786,6 @@
             }
           ],
           "shortLinkVisits": 1,
-          "views": 4,
-          "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "when-two-ai-pipelines-meet--turning-curated-data-into-a-daily-api": {
-          "sessions": 4,
-          "channels": {
-            "direct": 3,
-            "social": 1,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [
-            {
-              "source": "t.co",
-              "sessions": 1
-            }
-          ],
-          "shortLinkVisits": 0,
           "views": 4,
           "engagedSecondsPerView": 0,
           "shares": {
@@ -783,13 +840,13 @@
       }
     },
     "prev7": {
-      "startDate": "2026-11-25",
-      "endDate": "2026-12-01",
+      "startDate": "2026-11-26",
+      "endDate": "2026-12-02",
       "posts": {
         "filling-the-test-driven-development-gap-between-figma-and-your-component": {
-          "sessions": 8,
+          "sessions": 9,
           "channels": {
-            "direct": 4,
+            "direct": 5,
             "social": 0,
             "search": 4,
             "referral": 0,
@@ -802,26 +859,7 @@
             }
           ],
           "shortLinkVisits": 0,
-          "views": 10,
-          "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "5-ways-rescript-fixes-typescript": {
-          "sessions": 1,
-          "channels": {
-            "direct": 1,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 1,
+          "views": 11,
           "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
@@ -919,7 +957,7 @@
     },
     "all": {
       "startDate": "2015-08-14",
-      "endDate": "2026-12-08",
+      "endDate": "2026-12-09",
       "posts": {
         "strong-type-systems-are-required-for-a-safer-web": {
           "sessions": 23,
@@ -1118,6 +1156,38 @@
             "total": 0
           }
         },
+        "teach-claude-your-project-once-benefit-forever": {
+          "sessions": 25,
+          "channels": {
+            "direct": 16,
+            "social": 7,
+            "search": 1,
+            "referral": 1,
+            "other": 0
+          },
+          "sources": [
+            {
+              "source": "linkedin.com",
+              "sessions": 7
+            },
+            {
+              "source": "google",
+              "sessions": 1
+            },
+            {
+              "source": "teams.public.onecdn.static.microsoft",
+              "sessions": 1
+            }
+          ],
+          "shortLinkVisits": 0,
+          "views": 34,
+          "engagedSecondsPerView": 11,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
         "using-ai-to-automate-quality-content-delivery": {
           "sessions": 23,
           "channels": {
@@ -1207,32 +1277,24 @@
             "total": 0
           }
         },
-        "teach-claude-your-project-once-benefit-forever": {
-          "sessions": 24,
+        "when-two-ai-pipelines-meet--turning-curated-data-into-a-daily-api": {
+          "sessions": 15,
           "channels": {
-            "direct": 15,
-            "social": 7,
-            "search": 1,
-            "referral": 1,
+            "direct": 14,
+            "social": 1,
+            "search": 0,
+            "referral": 0,
             "other": 0
           },
           "sources": [
             {
-              "source": "linkedin.com",
-              "sessions": 7
-            },
-            {
-              "source": "google",
-              "sessions": 1
-            },
-            {
-              "source": "teams.public.onecdn.static.microsoft",
+              "source": "t.co",
               "sessions": 1
             }
           ],
           "shortLinkVisits": 0,
-          "views": 33,
-          "engagedSecondsPerView": 11,
+          "views": 18,
+          "engagedSecondsPerView": 2,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -1261,30 +1323,6 @@
           "shortLinkVisits": 1,
           "views": 30,
           "engagedSecondsPerView": 24,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "when-two-ai-pipelines-meet--turning-curated-data-into-a-daily-api": {
-          "sessions": 14,
-          "channels": {
-            "direct": 13,
-            "social": 1,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [
-            {
-              "source": "t.co",
-              "sessions": 1
-            }
-          ],
-          "shortLinkVisits": 0,
-          "views": 17,
-          "engagedSecondsPerView": 2,
           "shares": {
             "native": 0,
             "clipboard": 0,
