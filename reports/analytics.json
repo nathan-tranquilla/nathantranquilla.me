@@ -1,10 +1,29 @@
 {
-  "generatedAt": "2026-12-09T11:01:28.655Z",
+  "generatedAt": "2026-12-10T11:01:35.534Z",
   "ranges": {
     "7": {
-      "startDate": "2026-12-03",
-      "endDate": "2026-12-09",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-10",
       "posts": {
+        "coding-is-not-for-humans": {
+          "sessions": 2,
+          "channels": {
+            "direct": 2,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 2,
+          "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
         "the-reality-of-rescript-optimization-claims": {
           "sessions": 2,
           "channels": {
@@ -18,44 +37,6 @@
           "shortLinkVisits": 0,
           "views": 2,
           "engagedSecondsPerView": 1,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "5-ways-rescript-fixes-typescript": {
-          "sessions": 1,
-          "channels": {
-            "direct": 1,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 1,
-          "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "coding-is-not-for-humans": {
-          "sessions": 1,
-          "channels": {
-            "direct": 1,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 1,
-          "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -179,8 +160,8 @@
       }
     },
     "30": {
-      "startDate": "2026-11-10",
-      "endDate": "2026-12-09",
+      "startDate": "2026-11-11",
+      "endDate": "2026-12-10",
       "posts": {
         "filling-the-test-driven-development-gap-between-figma-and-your-component": {
           "sessions": 12,
@@ -245,6 +226,25 @@
           }
         },
         "5-ways-rescript-fixes-typescript": {
+          "sessions": 2,
+          "channels": {
+            "direct": 2,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 2,
+          "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
+        "coding-is-not-for-humans": {
           "sessions": 2,
           "channels": {
             "direct": 2,
@@ -349,30 +349,6 @@
             "total": 0
           }
         },
-        "coding-is-not-for-humans": {
-          "sessions": 2,
-          "channels": {
-            "direct": 1,
-            "social": 0,
-            "search": 0,
-            "referral": 1,
-            "other": 0
-          },
-          "sources": [
-            {
-              "source": "share",
-              "sessions": 1
-            }
-          ],
-          "shortLinkVisits": 1,
-          "views": 2,
-          "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
         "strong-type-systems-are-required-for-a-safer-web": {
           "sessions": 1,
           "channels": {
@@ -384,30 +360,6 @@
           },
           "sources": [],
           "shortLinkVisits": 0,
-          "views": 1,
-          "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "the-4-pillars-of-next-gen-web-dev": {
-          "sessions": 1,
-          "channels": {
-            "direct": 0,
-            "social": 0,
-            "search": 0,
-            "referral": 1,
-            "other": 0
-          },
-          "sources": [
-            {
-              "source": "share",
-              "sessions": 1
-            }
-          ],
-          "shortLinkVisits": 1,
           "views": 1,
           "engagedSecondsPerView": 0,
           "shares": {
@@ -476,8 +428,8 @@
       }
     },
     "90": {
-      "startDate": "2026-09-11",
-      "endDate": "2026-12-09",
+      "startDate": "2026-09-12",
+      "endDate": "2026-12-10",
       "posts": {
         "taking-responsibility-for-your-ai-generated-code": {
           "sessions": 37,
@@ -605,9 +557,9 @@
           }
         },
         "ai-powered-video-curation-from-naive-search-to-confident-matches": {
-          "sessions": 6,
+          "sessions": 5,
           "channels": {
-            "direct": 6,
+            "direct": 5,
             "social": 0,
             "search": 0,
             "referral": 0,
@@ -615,7 +567,7 @@
           },
           "sources": [],
           "shortLinkVisits": 0,
-          "views": 6,
+          "views": 5,
           "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
@@ -683,6 +635,30 @@
           "shortLinkVisits": 0,
           "views": 5,
           "engagedSecondsPerView": 1,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
+        "coding-is-not-for-humans": {
+          "sessions": 5,
+          "channels": {
+            "direct": 4,
+            "social": 0,
+            "search": 0,
+            "referral": 1,
+            "other": 0
+          },
+          "sources": [
+            {
+              "source": "share",
+              "sessions": 1
+            }
+          ],
+          "shortLinkVisits": 1,
+          "views": 5,
+          "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -770,30 +746,6 @@
             "total": 0
           }
         },
-        "coding-is-not-for-humans": {
-          "sessions": 4,
-          "channels": {
-            "direct": 3,
-            "social": 0,
-            "search": 0,
-            "referral": 1,
-            "other": 0
-          },
-          "sources": [
-            {
-              "source": "share",
-              "sessions": 1
-            }
-          ],
-          "shortLinkVisits": 1,
-          "views": 4,
-          "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
         "the-4-pillars-of-next-gen-web-dev": {
           "sessions": 3,
           "channels": {
@@ -840,26 +792,45 @@
       }
     },
     "prev7": {
-      "startDate": "2026-11-26",
-      "endDate": "2026-12-02",
+      "startDate": "2026-11-27",
+      "endDate": "2026-12-03",
       "posts": {
         "filling-the-test-driven-development-gap-between-figma-and-your-component": {
-          "sessions": 9,
+          "sessions": 5,
           "channels": {
-            "direct": 5,
+            "direct": 4,
             "social": 0,
-            "search": 4,
+            "search": 1,
             "referral": 0,
             "other": 0
           },
           "sources": [
             {
               "source": "google",
-              "sessions": 4
+              "sessions": 1
             }
           ],
           "shortLinkVisits": 0,
-          "views": 11,
+          "views": 6,
+          "engagedSecondsPerView": 1,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
+        "5-ways-rescript-fixes-typescript": {
+          "sessions": 1,
+          "channels": {
+            "direct": 1,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 1,
           "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
@@ -902,32 +873,8 @@
             }
           ],
           "shortLinkVisits": 0,
-          "views": 5,
+          "views": 3,
           "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "teach-claude-your-project-once-benefit-forever": {
-          "sessions": 1,
-          "channels": {
-            "direct": 0,
-            "social": 0,
-            "search": 1,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [
-            {
-              "source": "google",
-              "sessions": 1
-            }
-          ],
-          "shortLinkVisits": 0,
-          "views": 2,
-          "engagedSecondsPerView": 27,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -957,7 +904,7 @@
     },
     "all": {
       "startDate": "2015-08-14",
-      "endDate": "2026-12-09",
+      "endDate": "2026-12-10",
       "posts": {
         "strong-type-systems-are-required-for-a-safer-web": {
           "sessions": 23,
@@ -1277,6 +1224,34 @@
             "total": 0
           }
         },
+        "coding-is-not-for-humans": {
+          "sessions": 25,
+          "channels": {
+            "direct": 14,
+            "social": 10,
+            "search": 0,
+            "referral": 1,
+            "other": 0
+          },
+          "sources": [
+            {
+              "source": "linkedin.com",
+              "sessions": 10
+            },
+            {
+              "source": "share",
+              "sessions": 1
+            }
+          ],
+          "shortLinkVisits": 1,
+          "views": 31,
+          "engagedSecondsPerView": 23,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
         "when-two-ai-pipelines-meet--turning-curated-data-into-a-daily-api": {
           "sessions": 15,
           "channels": {
@@ -1295,34 +1270,6 @@
           "shortLinkVisits": 0,
           "views": 18,
           "engagedSecondsPerView": 2,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "coding-is-not-for-humans": {
-          "sessions": 24,
-          "channels": {
-            "direct": 13,
-            "social": 10,
-            "search": 0,
-            "referral": 1,
-            "other": 0
-          },
-          "sources": [
-            {
-              "source": "linkedin.com",
-              "sessions": 10
-            },
-            {
-              "source": "share",
-              "sessions": 1
-            }
-          ],
-          "shortLinkVisits": 1,
-          "views": 30,
-          "engagedSecondsPerView": 24,
           "shares": {
             "native": 0,
             "clipboard": 0,
