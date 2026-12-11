@@ -26,8 +26,8 @@ teach-claude-your-project-once-benefit-forever  (7 sessions)
    14%  Organic Search       1   google 1
    14%  Referral             1   teams.public.onecdn.static.microsoft 1
 
-ai-powered-video-curation-from-naive-search-to-confident-matches  (6 sessions)
-  100%  Direct               6   (direct) 6
+ai-powered-video-curation-from-naive-search-to-confident-matches  (5 sessions)
+  100%  Direct               5   (direct) 5
 
 making-my-money-decisions-mechanical-with-ai-and-plain-text-accounting  (5 sessions)
   100%  Direct               5   (direct) 5
@@ -59,8 +59,8 @@ the-4-pillars-of-next-gen-web-dev  (3 sessions)
 why-rescript-is-next-gen  (1 sessions)
   100%  Direct               1   (direct) 1
 
-All posts  (125 sessions)
-   78%  Direct              98
+All posts  (124 sessions)
+   78%  Direct              97
     7%  Organic Social       9
     6%  Referral             8
     5%  Organic Search       6
