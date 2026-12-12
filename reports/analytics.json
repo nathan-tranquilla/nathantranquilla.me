@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-11T11:01:35.912Z",
+  "generatedAt": "2026-12-12T11:01:28.721Z",
   "ranges": {
     "7": {
-      "startDate": "2026-12-05",
-      "endDate": "2026-12-11",
+      "startDate": "2026-12-06",
+      "endDate": "2026-12-12",
       "posts": {
         "coding-is-not-for-humans": {
           "sessions": 2,
@@ -24,7 +24,7 @@
             "total": 0
           }
         },
-        "filling-the-test-driven-development-gap-between-figma-and-your-component": {
+        "i-am-a-web-developer-and-here-is-why-i-dont-use-typescript": {
           "sessions": 1,
           "channels": {
             "direct": 1,
@@ -141,8 +141,8 @@
       }
     },
     "30": {
-      "startDate": "2026-11-12",
-      "endDate": "2026-12-11",
+      "startDate": "2026-11-13",
+      "endDate": "2026-12-12",
       "posts": {
         "filling-the-test-driven-development-gap-between-figma-and-your-component": {
           "sessions": 12,
@@ -330,6 +330,25 @@
             "total": 0
           }
         },
+        "i-am-a-web-developer-and-here-is-why-i-dont-use-typescript": {
+          "sessions": 1,
+          "channels": {
+            "direct": 1,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 1,
+          "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
         "strong-type-systems-are-required-for-a-safer-web": {
           "sessions": 1,
           "channels": {
@@ -409,8 +428,8 @@
       }
     },
     "90": {
-      "startDate": "2026-09-13",
-      "endDate": "2026-12-11",
+      "startDate": "2026-09-14",
+      "endDate": "2026-12-12",
       "posts": {
         "taking-responsibility-for-your-ai-generated-code": {
           "sessions": 37,
@@ -537,7 +556,7 @@
             "total": 0
           }
         },
-        "ai-powered-video-curation-from-naive-search-to-confident-matches": {
+        "i-am-a-web-developer-and-here-is-why-i-dont-use-typescript": {
           "sessions": 5,
           "channels": {
             "direct": 5,
@@ -548,7 +567,7 @@
           },
           "sources": [],
           "shortLinkVisits": 0,
-          "views": 5,
+          "views": 6,
           "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
@@ -622,6 +641,25 @@
             "total": 0
           }
         },
+        "ai-powered-video-curation-from-naive-search-to-confident-matches": {
+          "sessions": 4,
+          "channels": {
+            "direct": 4,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 4,
+          "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
         "coding-is-not-for-humans": {
           "sessions": 5,
           "channels": {
@@ -638,25 +676,6 @@
             }
           ],
           "shortLinkVisits": 1,
-          "views": 5,
-          "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "i-am-a-web-developer-and-here-is-why-i-dont-use-typescript": {
-          "sessions": 4,
-          "channels": {
-            "direct": 4,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
           "views": 5,
           "engagedSecondsPerView": 0,
           "shares": {
@@ -773,13 +792,13 @@
       }
     },
     "prev7": {
-      "startDate": "2026-11-28",
-      "endDate": "2026-12-04",
+      "startDate": "2026-11-29",
+      "endDate": "2026-12-05",
       "posts": {
         "filling-the-test-driven-development-gap-between-figma-and-your-component": {
-          "sessions": 5,
+          "sessions": 6,
           "channels": {
-            "direct": 4,
+            "direct": 5,
             "social": 0,
             "search": 1,
             "referral": 0,
@@ -792,8 +811,8 @@
             }
           ],
           "shortLinkVisits": 0,
-          "views": 6,
-          "engagedSecondsPerView": 1,
+          "views": 7,
+          "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -923,31 +942,12 @@
     },
     "all": {
       "startDate": "2015-08-14",
-      "endDate": "2026-12-11",
+      "endDate": "2026-12-12",
       "posts": {
-        "strong-type-systems-are-required-for-a-safer-web": {
-          "sessions": 23,
+        "i-am-a-web-developer-and-here-is-why-i-dont-use-typescript": {
+          "sessions": 41,
           "channels": {
             "direct": 23,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 24,
-          "engagedSecondsPerView": 4,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "i-am-a-web-developer-and-here-is-why-i-dont-use-typescript": {
-          "sessions": 40,
-          "channels": {
-            "direct": 22,
             "social": 13,
             "search": 0,
             "referral": 4,
@@ -976,8 +976,27 @@
             }
           ],
           "shortLinkVisits": 0,
-          "views": 49,
-          "engagedSecondsPerView": 14,
+          "views": 50,
+          "engagedSecondsPerView": 13,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
+        "strong-type-systems-are-required-for-a-safer-web": {
+          "sessions": 23,
+          "channels": {
+            "direct": 23,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 24,
+          "engagedSecondsPerView": 4,
           "shares": {
             "native": 0,
             "clipboard": 0,
