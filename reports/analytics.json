@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-12T11:01:28.721Z",
+  "generatedAt": "2026-12-13T11:01:36.385Z",
   "ranges": {
     "7": {
-      "startDate": "2026-12-06",
-      "endDate": "2026-12-12",
+      "startDate": "2026-12-07",
+      "endDate": "2026-12-13",
       "posts": {
         "coding-is-not-for-humans": {
           "sessions": 2,
@@ -18,6 +18,25 @@
           "shortLinkVisits": 0,
           "views": 2,
           "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
+        "why-every-desk-job-is-becoming-an-ai-apprenticeship": {
+          "sessions": 2,
+          "channels": {
+            "direct": 2,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 2,
+          "engagedSecondsPerView": 2,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -81,45 +100,7 @@
             "total": 0
           }
         },
-        "using-ai-to-automate-quality-content-delivery": {
-          "sessions": 1,
-          "channels": {
-            "direct": 1,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 1,
-          "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
         "when-two-ai-pipelines-meet--turning-curated-data-into-a-daily-api": {
-          "sessions": 1,
-          "channels": {
-            "direct": 1,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 1,
-          "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "why-every-desk-job-is-becoming-an-ai-apprenticeship": {
           "sessions": 1,
           "channels": {
             "direct": 1,
@@ -141,8 +122,8 @@
       }
     },
     "30": {
-      "startDate": "2026-11-13",
-      "endDate": "2026-12-12",
+      "startDate": "2026-11-14",
+      "endDate": "2026-12-13",
       "posts": {
         "filling-the-test-driven-development-gap-between-figma-and-your-component": {
           "sessions": 12,
@@ -168,6 +149,25 @@
             "total": 0
           }
         },
+        "why-every-desk-job-is-becoming-an-ai-apprenticeship": {
+          "sessions": 4,
+          "channels": {
+            "direct": 4,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 4,
+          "engagedSecondsPerView": 4,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
         "making-my-money-decisions-mechanical-with-ai-and-plain-text-accounting": {
           "sessions": 3,
           "channels": {
@@ -181,25 +181,6 @@
           "shortLinkVisits": 0,
           "views": 3,
           "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "why-every-desk-job-is-becoming-an-ai-apprenticeship": {
-          "sessions": 3,
-          "channels": {
-            "direct": 3,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 3,
-          "engagedSecondsPerView": 3,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -368,25 +349,6 @@
             "total": 0
           }
         },
-        "typescript-has-a-big-problem": {
-          "sessions": 1,
-          "channels": {
-            "direct": 1,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 1,
-          "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
         "using-ai-to-automate-quality-content-delivery": {
           "sessions": 1,
           "channels": {
@@ -428,8 +390,8 @@
       }
     },
     "90": {
-      "startDate": "2026-09-14",
-      "endDate": "2026-12-12",
+      "startDate": "2026-09-15",
+      "endDate": "2026-12-13",
       "posts": {
         "taking-responsibility-for-your-ai-generated-code": {
           "sessions": 37,
@@ -475,6 +437,25 @@
             "total": 2
           }
         },
+        "why-every-desk-job-is-becoming-an-ai-apprenticeship": {
+          "sessions": 11,
+          "channels": {
+            "direct": 11,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 11,
+          "engagedSecondsPerView": 3,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
         "filling-the-test-driven-development-gap-between-figma-and-your-component": {
           "sessions": 14,
           "channels": {
@@ -499,44 +480,6 @@
             "total": 0
           }
         },
-        "why-every-desk-job-is-becoming-an-ai-apprenticeship": {
-          "sessions": 10,
-          "channels": {
-            "direct": 10,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 10,
-          "engagedSecondsPerView": 3,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "strong-type-systems-are-required-for-a-safer-web": {
-          "sessions": 8,
-          "channels": {
-            "direct": 8,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 8,
-          "engagedSecondsPerView": 2,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
         "typescript-has-a-big-problem": {
           "sessions": 8,
           "channels": {
@@ -550,6 +493,25 @@
           "shortLinkVisits": 0,
           "views": 8,
           "engagedSecondsPerView": 1,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
+        "strong-type-systems-are-required-for-a-safer-web": {
+          "sessions": 6,
+          "channels": {
+            "direct": 6,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 6,
+          "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -792,27 +754,22 @@
       }
     },
     "prev7": {
-      "startDate": "2026-11-29",
-      "endDate": "2026-12-05",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-06",
       "posts": {
         "filling-the-test-driven-development-gap-between-figma-and-your-component": {
-          "sessions": 6,
+          "sessions": 5,
           "channels": {
             "direct": 5,
             "social": 0,
-            "search": 1,
+            "search": 0,
             "referral": 0,
             "other": 0
           },
-          "sources": [
-            {
-              "source": "google",
-              "sessions": 1
-            }
-          ],
+          "sources": [],
           "shortLinkVisits": 0,
-          "views": 7,
-          "engagedSecondsPerView": 0,
+          "views": 5,
+          "engagedSecondsPerView": 1,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -876,30 +833,6 @@
             "total": 0
           }
         },
-        "taking-responsibility-for-your-ai-generated-code": {
-          "sessions": 1,
-          "channels": {
-            "direct": 0,
-            "social": 0,
-            "search": 1,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [
-            {
-              "source": "google",
-              "sessions": 1
-            }
-          ],
-          "shortLinkVisits": 0,
-          "views": 3,
-          "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
         "the-reality-of-rescript-optimization-claims": {
           "sessions": 1,
           "channels": {
@@ -919,7 +852,7 @@
             "total": 0
           }
         },
-        "why-every-desk-job-is-becoming-an-ai-apprenticeship": {
+        "using-ai-to-automate-quality-content-delivery": {
           "sessions": 1,
           "channels": {
             "direct": 1,
@@ -931,7 +864,7 @@
           "sources": [],
           "shortLinkVisits": 0,
           "views": 1,
-          "engagedSecondsPerView": 5,
+          "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -942,7 +875,7 @@
     },
     "all": {
       "startDate": "2015-08-14",
-      "endDate": "2026-12-12",
+      "endDate": "2026-12-13",
       "posts": {
         "i-am-a-web-developer-and-here-is-why-i-dont-use-typescript": {
           "sessions": 41,
@@ -1003,29 +936,10 @@
             "total": 0
           }
         },
-        "typescript-has-a-big-problem": {
-          "sessions": 21,
-          "channels": {
-            "direct": 21,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 23,
-          "engagedSecondsPerView": 3,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
         "why-every-desk-job-is-becoming-an-ai-apprenticeship": {
-          "sessions": 26,
+          "sessions": 27,
           "channels": {
-            "direct": 21,
+            "direct": 22,
             "social": 4,
             "search": 0,
             "referral": 0,
@@ -1042,8 +956,27 @@
             }
           ],
           "shortLinkVisits": 0,
-          "views": 31,
+          "views": 32,
           "engagedSecondsPerView": 17,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
+        "typescript-has-a-big-problem": {
+          "sessions": 21,
+          "channels": {
+            "direct": 21,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 23,
+          "engagedSecondsPerView": 3,
           "shares": {
             "native": 0,
             "clipboard": 0,
