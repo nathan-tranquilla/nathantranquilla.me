@@ -15,9 +15,6 @@ filling-the-test-driven-development-gap-between-figma-and-your-component  (14 se
 why-every-desk-job-is-becoming-an-ai-apprenticeship  (11 sessions)
   100%  Direct              11   (direct) 11
 
-strong-type-systems-are-required-for-a-safer-web  (8 sessions)
-  100%  Direct               8   (direct) 8
-
 typescript-has-a-big-problem  (8 sessions)
   100%  Direct               8   (direct) 8
 
@@ -25,6 +22,9 @@ teach-claude-your-project-once-benefit-forever  (7 sessions)
    71%  Direct               5   (direct) 5
    14%  Organic Search       1   google 1
    14%  Referral             1   teams.public.onecdn.static.microsoft 1
+
+strong-type-systems-are-required-for-a-safer-web  (6 sessions)
+  100%  Direct               6   (direct) 6
 
 i-am-a-web-developer-and-here-is-why-i-dont-use-typescript  (5 sessions)
   100%  Direct               5   (direct) 5
@@ -59,10 +59,10 @@ the-4-pillars-of-next-gen-web-dev  (3 sessions)
 why-rescript-is-next-gen  (1 sessions)
   100%  Direct               1   (direct) 1
 
-All posts  (125 sessions)
-   78%  Direct              98
+All posts  (123 sessions)
+   78%  Direct              96
     7%  Organic Social       9
-    6%  Referral             8
+    7%  Referral             8
     5%  Organic Search       6
     2%  Unassigned           3
     1%  Organic Video        1
