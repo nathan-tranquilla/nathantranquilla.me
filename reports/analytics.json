@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-14T11:01:33.112Z",
+  "generatedAt": "2026-12-15T11:01:49.238Z",
   "ranges": {
     "7": {
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-14",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-15",
       "posts": {
         "coding-is-not-for-humans": {
           "sessions": 1,
@@ -25,44 +25,6 @@
           }
         },
         "i-am-a-web-developer-and-here-is-why-i-dont-use-typescript": {
-          "sessions": 1,
-          "channels": {
-            "direct": 1,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 1,
-          "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "teach-claude-your-project-once-benefit-forever": {
-          "sessions": 1,
-          "channels": {
-            "direct": 1,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 1,
-          "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "when-two-ai-pipelines-meet--turning-curated-data-into-a-daily-api": {
           "sessions": 1,
           "channels": {
             "direct": 1,
@@ -103,13 +65,13 @@
       }
     },
     "30": {
-      "startDate": "2026-11-15",
-      "endDate": "2026-12-14",
+      "startDate": "2026-11-16",
+      "endDate": "2026-12-15",
       "posts": {
         "filling-the-test-driven-development-gap-between-figma-and-your-component": {
-          "sessions": 12,
+          "sessions": 10,
           "channels": {
-            "direct": 8,
+            "direct": 6,
             "social": 0,
             "search": 4,
             "referral": 0,
@@ -122,7 +84,7 @@
             }
           ],
           "shortLinkVisits": 0,
-          "views": 14,
+          "views": 12,
           "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
@@ -131,9 +93,9 @@
           }
         },
         "why-every-desk-job-is-becoming-an-ai-apprenticeship": {
-          "sessions": 4,
+          "sessions": 3,
           "channels": {
-            "direct": 4,
+            "direct": 3,
             "social": 0,
             "search": 0,
             "referral": 0,
@@ -141,8 +103,8 @@
           },
           "sources": [],
           "shortLinkVisits": 0,
-          "views": 4,
-          "engagedSecondsPerView": 4,
+          "views": 3,
+          "engagedSecondsPerView": 3,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -169,25 +131,6 @@
           }
         },
         "coding-is-not-for-humans": {
-          "sessions": 2,
-          "channels": {
-            "direct": 2,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 2,
-          "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "making-my-money-decisions-mechanical-with-ai-and-plain-text-accounting": {
           "sessions": 2,
           "channels": {
             "direct": 2,
@@ -311,6 +254,25 @@
             "total": 0
           }
         },
+        "making-my-money-decisions-mechanical-with-ai-and-plain-text-accounting": {
+          "sessions": 1,
+          "channels": {
+            "direct": 1,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 1,
+          "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
         "strong-type-systems-are-required-for-a-safer-web": {
           "sessions": 1,
           "channels": {
@@ -371,8 +333,8 @@
       }
     },
     "90": {
-      "startDate": "2026-09-16",
-      "endDate": "2026-12-14",
+      "startDate": "2026-09-17",
+      "endDate": "2026-12-15",
       "posts": {
         "taking-responsibility-for-your-ai-generated-code": {
           "sessions": 37,
@@ -735,13 +697,13 @@
       }
     },
     "prev7": {
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-07",
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-08",
       "posts": {
         "filling-the-test-driven-development-gap-between-figma-and-your-component": {
-          "sessions": 3,
+          "sessions": 2,
           "channels": {
-            "direct": 3,
+            "direct": 2,
             "social": 0,
             "search": 0,
             "referral": 0,
@@ -749,7 +711,7 @@
           },
           "sources": [],
           "shortLinkVisits": 0,
-          "views": 3,
+          "views": 2,
           "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
@@ -777,25 +739,6 @@
           }
         },
         "5-ways-rescript-fixes-typescript": {
-          "sessions": 1,
-          "channels": {
-            "direct": 1,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 1,
-          "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "ai-powered-video-curation-from-naive-search-to-confident-matches": {
           "sessions": 1,
           "channels": {
             "direct": 1,
@@ -852,7 +795,45 @@
             "total": 0
           }
         },
+        "teach-claude-your-project-once-benefit-forever": {
+          "sessions": 1,
+          "channels": {
+            "direct": 1,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 1,
+          "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
         "using-ai-to-automate-quality-content-delivery": {
+          "sessions": 1,
+          "channels": {
+            "direct": 1,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 1,
+          "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
+        "when-two-ai-pipelines-meet--turning-curated-data-into-a-daily-api": {
           "sessions": 1,
           "channels": {
             "direct": 1,
@@ -894,7 +875,7 @@
     },
     "all": {
       "startDate": "2015-08-14",
-      "endDate": "2026-12-14",
+      "endDate": "2026-12-15",
       "posts": {
         "i-am-a-web-developer-and-here-is-why-i-dont-use-typescript": {
           "sessions": 41,
