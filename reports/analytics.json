@@ -1,29 +1,10 @@
 {
-  "generatedAt": "2026-12-15T11:01:49.238Z",
+  "generatedAt": "2026-12-16T11:01:32.724Z",
   "ranges": {
     "7": {
-      "startDate": "2026-12-09",
-      "endDate": "2026-12-15",
+      "startDate": "2026-12-10",
+      "endDate": "2026-12-16",
       "posts": {
-        "coding-is-not-for-humans": {
-          "sessions": 1,
-          "channels": {
-            "direct": 1,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 1,
-          "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
         "i-am-a-web-developer-and-here-is-why-i-dont-use-typescript": {
           "sessions": 1,
           "channels": {
@@ -65,8 +46,8 @@
       }
     },
     "30": {
-      "startDate": "2026-11-16",
-      "endDate": "2026-12-15",
+      "startDate": "2026-11-17",
+      "endDate": "2026-12-16",
       "posts": {
         "filling-the-test-driven-development-gap-between-figma-and-your-component": {
           "sessions": 10,
@@ -142,30 +123,6 @@
           "sources": [],
           "shortLinkVisits": 0,
           "views": 2,
-          "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "taking-responsibility-for-your-ai-generated-code": {
-          "sessions": 3,
-          "channels": {
-            "direct": 2,
-            "social": 0,
-            "search": 1,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [
-            {
-              "source": "google",
-              "sessions": 1
-            }
-          ],
-          "shortLinkVisits": 0,
-          "views": 7,
           "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
@@ -292,6 +249,30 @@
             "total": 0
           }
         },
+        "taking-responsibility-for-your-ai-generated-code": {
+          "sessions": 2,
+          "channels": {
+            "direct": 1,
+            "social": 0,
+            "search": 1,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [
+            {
+              "source": "google",
+              "sessions": 1
+            }
+          ],
+          "shortLinkVisits": 0,
+          "views": 6,
+          "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
         "using-ai-to-automate-quality-content-delivery": {
           "sessions": 1,
           "channels": {
@@ -333,8 +314,8 @@
       }
     },
     "90": {
-      "startDate": "2026-09-17",
-      "endDate": "2026-12-15",
+      "startDate": "2026-09-18",
+      "endDate": "2026-12-16",
       "posts": {
         "taking-responsibility-for-your-ai-generated-code": {
           "sessions": 37,
@@ -697,10 +678,10 @@
       }
     },
     "prev7": {
-      "startDate": "2026-12-02",
-      "endDate": "2026-12-08",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-09",
       "posts": {
-        "filling-the-test-driven-development-gap-between-figma-and-your-component": {
+        "coding-is-not-for-humans": {
           "sessions": 2,
           "channels": {
             "direct": 2,
@@ -757,7 +738,7 @@
             "total": 0
           }
         },
-        "coding-is-not-for-humans": {
+        "filling-the-test-driven-development-gap-between-figma-and-your-component": {
           "sessions": 1,
           "channels": {
             "direct": 1,
@@ -875,7 +856,7 @@
     },
     "all": {
       "startDate": "2015-08-14",
-      "endDate": "2026-12-15",
+      "endDate": "2026-12-16",
       "posts": {
         "i-am-a-web-developer-and-here-is-why-i-dont-use-typescript": {
           "sessions": 41,
