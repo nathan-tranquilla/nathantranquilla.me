@@ -3,7 +3,8 @@
 // questions and answers as FAQPage JSON-LD: this plugin reads them off the
 // list into the post's frontmatter as `faq`, and src/layouts/Blog.astro emits
 // the script. One source, so the visible list and the structured data cannot
-// drift apart. Posts without the marker are left alone.
+// drift apart. A `data-faq-more` link inside an answer is left out of it.
+// Posts without the marker are left alone.
 //
 // A list written as HTML inside markdown is still a "raw" node here (Astro
 // parses raw HTML after every user plugin), so raw nodes are parsed on the side
@@ -17,7 +18,12 @@ const visit = (node, fn) => {
   for (const child of node.children ?? []) visit(child, fn);
 };
 
-const text = (node) => (node.type === "text" ? node.value : (node.children ?? []).map(text).join(""));
+// An answer's "See more" link (data-faq-more) points to its section; it is not
+// part of the answer, so its text is left out.
+const isMore = (node) => node.type === "element" && node.properties?.dataFaqMore !== undefined;
+
+const text = (node) =>
+  node.type === "text" ? node.value : isMore(node) ? "" : (node.children ?? []).map(text).join("");
 
 const tidy = (s) => s.replace(/\s+/g, " ").trim();
 

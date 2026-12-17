@@ -1,11 +1,13 @@
 import { test, expect, type Page } from "@playwright/test";
 
 // Intent (2026-12-17): the Summary at the top of the Eucharist post is a
-// semantic Q&A list (a dl marked data-faq). Each question links to its
-// section, and the page carries the same Q&A as FAQPage JSON-LD, derived at
-// build time from the dl (src/utils/rehype-faq.mjs), so the two cannot drift.
-// It looks like the numbered summary list it replaced: the only visible change
-// is the bold text, now the full question, and a link.
+// semantic Q&A list (a dl marked data-faq). Each answer ends with a visible
+// "See more" link to its section, styled like any other link in the post; the
+// question itself is plain bold text. The page carries the same Q&A as FAQPage
+// JSON-LD, derived at build time from the dl (src/utils/rehype-faq.mjs), so
+// the two cannot drift; the "See more" link is not part of the answer there.
+// It looks like the numbered summary list it replaced: the visible changes are
+// the bold text, now the full question, and the "See more" link.
 const POST = "/blogs/the-eucharist-six-questions-with-patristic-sources/";
 
 const QUESTIONS = [
@@ -38,6 +40,23 @@ const summaryPairs = (page: Page) =>
         })),
       })),
       dds: [...(dl?.querySelectorAll("dd") ?? [])].map((dd) => dd.textContent ?? ""),
+      // each answer's text without its "See more" link
+      answers: [...(dl?.querySelectorAll("dd") ?? [])].map((dd) => {
+        const copy = dd.cloneNode(true) as Element;
+        copy.querySelectorAll("[data-faq-more]").forEach((a) => a.remove());
+        return copy.textContent ?? "";
+      }),
+      more: [...(dl?.querySelectorAll("dd") ?? [])].map((dd) =>
+        [...dd.querySelectorAll("a")].map((a) => ({
+          more: a.hasAttribute("data-faq-more"),
+          href: a.getAttribute("href"),
+          target: a.getAttribute("target"),
+          label: a.getAttribute("aria-label"),
+          text: a.textContent ?? "",
+          last: dd.lastElementChild === a && !(a.nextSibling?.textContent ?? "").trim(),
+          spaced: /\s$/.test(a.previousSibling?.textContent ?? ""),
+        }))
+      ),
     };
   });
 
@@ -62,7 +81,7 @@ test.describe("the Eucharist summary as an FAQ", () => {
 
   test("keeps each summary answer as it was, without the short bold label", async ({ page }) => {
     await page.goto(POST);
-    const { dds } = await summaryPairs(page);
+    const { answers: dds } = await summaryPairs(page);
     expect(norm(dds[0])).toBe(
       "The sources I checked, from Paul to about AD 350, call it the body and blood of Christ. None describes it only as a memorial. They do not explain how."
     );
@@ -71,19 +90,52 @@ test.describe("the Eucharist summary as an FAQ", () => {
     expect(dds.join(" ")).not.toContain("What the Fathers believed about the Eucharist.");
   });
 
-  test("each question links to its section, in the same tab", async ({ page }) => {
+  test("the question is plain bold text, with no link in it", async ({ page }) => {
     await page.goto(POST);
     const { dts } = await summaryPairs(page);
     expect(dts).toHaveLength(6);
-    for (const [i, dt] of dts.entries()) {
-      expect(dt.links).toEqual([{ href: `#question-${i + 1}`, target: null, text: dt.text }]);
+    for (const dt of dts) expect(dt.links).toEqual([]);
+  });
+
+  test("each answer ends with a See more link to its section, in the same tab", async ({ page }) => {
+    await page.goto(POST);
+    const { more } = await summaryPairs(page);
+    expect(more).toHaveLength(6);
+    for (const [i, links] of more.entries()) {
+      expect(links).toEqual([
+        {
+          more: true,
+          href: `#question-${i + 1}`,
+          target: null,
+          label: `See more: Question ${i + 1}`,
+          text: "See more",
+          last: true,
+          spaced: true,
+        },
+      ]);
       await expect(page.locator(`.blog-body h2#question-${i + 1}`)).toHaveCount(1);
     }
   });
 
+  test("See more on item 4 goes to Question 4, below the sticky header", async ({ page }) => {
+    await page.setViewportSize({ width: 1280, height: 900 });
+    await page.goto(POST);
+    await page.evaluate(() => document.fonts.ready);
+    await page.locator(".blog-body dl[data-faq] > div").nth(3).locator("a[data-faq-more]").click();
+    await expect(page).toHaveURL(/#question-4$/);
+    const place = () =>
+      page.evaluate(() => {
+        const header = document.querySelector("body > header, header.sticky")!.getBoundingClientRect().bottom;
+        const heading = document.getElementById("question-4")!.getBoundingClientRect().top;
+        return header > 0 && heading >= header && heading < innerHeight / 2;
+      });
+    // the jump may scroll smoothly; wait for it to land
+    await expect.poll(place).toBe(true);
+  });
+
   test("the page carries the same Q&A as FAQPage JSON-LD", async ({ page }) => {
     await page.goto(POST);
-    const { dts, dds } = await summaryPairs(page);
+    const { dts, answers: dds } = await summaryPairs(page);
     const faq = (await servedSchemas(page, POST)).filter((s) => s["@type"] === "FAQPage");
     expect(faq).toHaveLength(1);
     expect(faq[0]["@context"]).toBe("https://schema.org");
@@ -94,6 +146,7 @@ test.describe("the Eucharist summary as an FAQ", () => {
         acceptedAnswer: { "@type": "Answer", text: norm(dds[i]) },
       }))
     );
+    for (const q of faq[0].mainEntity) expect(q.acceptedAnswer.text).not.toContain("See more");
   });
 
   test("a post without the marker has no FAQPage JSON-LD", async ({ page }) => {
@@ -131,7 +184,9 @@ test.describe("the FAQ looks like the numbered summary list", () => {
           strong: pick(strong, "font-weight", "color", "font-family", "font-size"),
           dts: [...dl.querySelectorAll("dt")].map((dt) => pick(dt, "display", "font-weight", "color", "font-family", "font-size")),
           dds: [...dl.querySelectorAll("dd")].map((dd) => pick(dd, "display", "margin-left", "font-weight")),
-          links: [...dl.querySelectorAll("dt a")].map((a) => pick(a, "color", "text-decoration-line")),
+          more: [...dl.querySelectorAll("dd a[data-faq-more]")].map((a) => pick(a, "color", "text-decoration-line")),
+          // an ordinary link elsewhere in the post body (a Source link)
+          plain: pick([...document.querySelectorAll(".blog-body p a[href^='http']")][0]!, "color", "text-decoration-line"),
         };
         ol.remove();
         return out;
@@ -141,23 +196,10 @@ test.describe("the FAQ looks like the numbered summary list", () => {
       for (const item of look.items) expect(item).toEqual(look.li);
       for (const dt of look.dts) expect(dt).toEqual({ display: "inline", ...look.strong });
       for (const dd of look.dds) expect(dd).toEqual({ display: "inline", "margin-left": "0px", "font-weight": "400" });
-      for (const a of look.links) expect(a).toEqual({ color: look.strong.color, "text-decoration-line": "none" });
+      expect(look.more).toHaveLength(6);
+      expect(look.plain["text-decoration-line"]).toBe("underline");
+      expect(look.plain.color).not.toBe(look.strong.color);
+      for (const a of look.more) expect(a).toEqual(look.plain);
     });
   }
-
-  test("the question link underlines on hover and on keyboard focus", async ({ page }) => {
-    await page.setViewportSize({ width: 1280, height: 900 });
-    await page.goto(POST);
-    const link = page.locator(".blog-body dl[data-faq] dt a").first();
-    const line = () => link.evaluate((a) => getComputedStyle(a).textDecorationLine);
-    expect(await line()).toBe("none");
-    await link.hover();
-    expect(await line()).toBe("underline");
-    await page.mouse.move(0, 0);
-    expect(await line()).toBe("none");
-    await link.focus();
-    await page.keyboard.press("Shift+Tab");
-    await page.keyboard.press("Tab");
-    expect(await line()).toBe("underline");
-  });
 });
