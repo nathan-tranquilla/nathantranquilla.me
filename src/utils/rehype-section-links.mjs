@@ -1,5 +1,7 @@
-// Section links: every h2 and h3 in a post ends in a small "#" link to itself,
-// so a reader can copy a link to that section. Posts only (src/pages/blogs/);
+// Section links: every h2 and h3 in a post is wholly a link to itself, so a
+// reader can copy a link to that section by tapping or clicking the heading.
+// The link's accessible name is the heading's own text; the "#" hint is drawn
+// by CSS (::after), so it is not part of that text. Posts only (src/pages/blogs/);
 // guides and other markdown are left alone.
 //
 // It needs heading ids, so astro.config.mjs runs Astro's own rehypeHeadingIds
@@ -9,20 +11,13 @@
 // look is in src/components/ui/prose.css.
 import rehypeAutolinkHeadings from "rehype-autolink-headings";
 
-const text = (node) =>
-  node.type === "text" ? node.value : (node.children ?? []).map(text).join("");
-
 const isPost = (file) => /[\\/]src[\\/]pages[\\/]blogs[\\/]/.test(file.path ?? file.history?.[0] ?? "");
 
 export default function rehypeSectionLinks() {
   const autolink = rehypeAutolinkHeadings({
-    behavior: "append",
+    behavior: "wrap",
     test: ["h2", "h3"],
-    properties: (heading) => ({
-      dataSectionLink: "",
-      ariaLabel: `Link to section: ${text(heading).trim()}`,
-    }),
-    content: { type: "element", tagName: "span", properties: { ariaHidden: "true" }, children: [{ type: "text", value: "#" }] },
+    properties: { dataSectionLink: "" },
   });
   return (tree, file) => {
     if (isPost(file)) autolink(tree, file);

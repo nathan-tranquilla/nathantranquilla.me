@@ -167,7 +167,7 @@
 }
 
 /* Links. A UI-library button is a control, not prose, so it opts out, and so
-   does a heading's "#" section link (below). */
+   does a heading's section link (below). */
 .blog-body a:not([data-ui="button"], [data-section-link]) {
   color: var(--accent-strong);
   text-decoration: underline;
@@ -184,33 +184,52 @@
   text-decoration-color: var(--accent-strong);
 }
 
-/* Section links. Every post h2 and h3 ends in a small "#" linking to itself
+/* Section links. Every post h2 and h3 is wholly a link to itself
    (src/utils/rehype-section-links.mjs); Blog.astro copies its URL on click.
-   Chrome, so mono and muted. On a phone it always shows; where there is a
-   pointer that can hover, it waits for the heading to be hovered or for the
-   link to take keyboard focus. */
+   The heading keeps its own colour, face and size. A block, so a tap anywhere
+   across the heading's width counts. The "#" is drawn here, in mono (chrome),
+   at the heading's size: on a phone it is always there, faint, as the tap
+   hint; where a pointer can hover, it and an underline wait for the heading
+   to be hovered or the link to take keyboard focus. */
 .blog-body a[data-section-link] {
-  margin-left: 0.4em;
-  color: var(--text-muted);
-  font-family: var(--font-mono);
-  font-size: 0.7em;
-  font-weight: 400;
+  display: block;
+  color: inherit;
   text-decoration: none;
-  transition: opacity 0.15s ease, color 0.15s ease;
+  text-underline-offset: 0.2em;
+  text-decoration-thickness: 1px;
 }
 
-.blog-body a[data-section-link]:hover,
-.blog-body a[data-section-link]:focus {
-  color: var(--accent-strong);
+.blog-body a[data-section-link]::after {
+  content: "#";
+  /* empty alt text: the link's accessible name stays the heading's words */
+  content: "#" / "";
+  /* inline-block keeps the hover underline off the "#" itself */
+  display: inline-block;
+  margin-left: 0.3em;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-weight: 400;
+  opacity: 0.45;
+  transition: opacity 0.15s ease;
+}
+
+.blog-body a[data-section-link]:focus-visible {
+  outline: 2px solid var(--accent-strong);
+  outline-offset: 4px;
 }
 
 @media (hover: hover) and (min-width: 768px) {
-  .blog-body a[data-section-link] {
+  .blog-body a[data-section-link]::after {
     opacity: 0;
   }
 
   .blog-body :is(h2, h3):hover > a[data-section-link],
-  .blog-body a[data-section-link]:focus {
+  .blog-body a[data-section-link]:focus-visible {
+    text-decoration-line: underline;
+  }
+
+  .blog-body :is(h2, h3):hover > a[data-section-link]::after,
+  .blog-body a[data-section-link]:focus-visible::after {
     opacity: 1;
   }
 }

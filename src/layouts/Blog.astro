@@ -195,7 +195,7 @@ try {
     }
   });
 
-  // Section links: each post heading's "#" (src/utils/rehype-section-links.mjs).
+  // Section links: each post heading is a link to itself (src/utils/rehype-section-links.mjs).
   // Without JS it is a plain anchor; with it, a click copies the section's full
   // URL and updates the address bar without the jump to the anchor.
   for (const link of document.querySelectorAll<HTMLAnchorElement>(".blog-body a[data-section-link]")) {

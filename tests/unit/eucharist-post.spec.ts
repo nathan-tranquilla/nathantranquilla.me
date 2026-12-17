@@ -8,14 +8,9 @@ test.describe("The Eucharist post", () => {
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(
       "The Eucharist: Six Questions With Patristic Sources"
     );
-    // The heading's own words: each ends in a "#" section link, which is not part of its text.
-    const h2s = await page.locator(".blog-body h2").evaluateAll((hs) =>
-      hs.map((h) => {
-        const words = h.cloneNode(true) as HTMLElement;
-        words.querySelectorAll("[data-section-link]").forEach((a) => a.remove());
-        return words.textContent ?? "";
-      })
-    );
+    // The heading's own words. Each heading is a section link; its "#" is
+    // drawn by CSS, so it is not part of the text.
+    const h2s = await page.locator(".blog-body h2").evaluateAll((hs) => hs.map((h) => h.textContent ?? ""));
     expect(h2s.map((t) => t.trim())).toEqual([
       "Summary",
       ...[1, 2, 3, 4, 5, 6].map((n) => `Question ${n}`),
@@ -52,9 +47,7 @@ test.describe("The Eucharist post", () => {
     const counts = await page.evaluate(() => {
       const out: Record<string, number> = {};
       for (const h2 of document.querySelectorAll(".blog-body h2")) {
-        const words = h2.cloneNode(true) as HTMLElement;
-        words.querySelectorAll("[data-section-link]").forEach((a) => a.remove());
-        const name = words.textContent?.trim() ?? "";
+        const name = h2.textContent?.trim() ?? "";
         if (!name.startsWith("Question")) continue;
         let n = 0;
         for (let el = h2.nextElementSibling; el && el.tagName !== "H2"; el = el.nextElementSibling) {
@@ -181,7 +174,7 @@ test.describe("links that leave the site", () => {
     await page.goto(URL);
     const all: Link[] = await links(page);
     const internal = all.filter((l) => !isExternal(l, new globalThis.URL(baseURL!).origin));
-    expect(internal.length).toBeGreaterThan(20); // the "#" on every heading
+    expect(internal.length).toBeGreaterThan(20); // every heading is a section link
     expect(internal.filter((l) => l.target !== null || l.rel !== null)).toEqual([]);
   });
 
