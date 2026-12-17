@@ -28,11 +28,15 @@ test("every page titles with the domain spelled correctly", async ({ request }) 
   expect(wrong).toEqual([]);
 });
 
+// #16 kept theology out of the title while the site had no theology posts.
+// From 2026-12-17 it does, and the title names both subjects it writes on.
+// Book reviews still have no posts, so they stay out.
 test("the homepage title says what the site is about", async ({ request }) => {
   const html = await (await request.get("/")).text();
   const title = html.match(/<title>([^<]*)<\/title>/)?.[1] ?? "";
-  expect(title).not.toMatch(/theology|books/i);
-  expect(title).toMatch(/type safety/i);
+  expect(title).not.toMatch(/books/i);
+  expect(title).toMatch(/software/i);
+  expect(title).toMatch(/Christian faith/i);
 });
 
 // Google shows about 60 characters of a title. With the domain first, a
