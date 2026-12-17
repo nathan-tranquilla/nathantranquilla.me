@@ -117,7 +117,7 @@ const breadcrumbSchema = {
         <meta property="article:author" content={articleMeta.author} />
         <meta property="article:published_time" content={articleMeta.publishedTime} />
         <meta property="article:modified_time" content={articleMeta.modifiedTime} />
-        <meta property="article:section" content="Web Development" />
+        {articleMeta.tags?.[0] && <meta property="article:section" content={articleMeta.tags[0]} />}
         {articleMeta.tags.map((tag: string) => (
           <meta property="article:tag" content={tag} />
         ))}

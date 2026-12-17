@@ -423,3 +423,12 @@ test.describe("SEO - Blog index", () => {
     await expect(page.locator("main").getByText(tagline, { exact: true })).toBeVisible();
   });
 });
+
+test.describe("SEO - article:section", () => {
+  test("follows the post's first tag, not a fixed section", async ({ page }) => {
+    await page.goto("/blogs/making-my-money-decisions-mechanical-with-ai-and-plain-text-accounting/");
+    const section = page.locator('meta[property="article:section"]');
+    await expect(section).toHaveCount(1);
+    await expect(section).toHaveAttribute("content", "AI");
+  });
+});
