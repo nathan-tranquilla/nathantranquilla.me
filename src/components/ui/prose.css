@@ -12,13 +12,24 @@
    Callout's attribute selectors out-rank them on specificity, so a callout
    inside a post keeps its own look. */
 
+/* The heading scale. Each level is at least 1.3 times the one below it, at
+   both breakpoints, so a question (h2) never reads as the same size as a
+   source (h3), and the title stays clearly above both:
+
+               phone   desktop  face
+     h1 title  32px    44px     Literata, semibold
+     h2        24px    30px     Literata, bold, hairline rule above
+     h3        18px    20px     Source Serif, bold
+
+   tests/unit/post-typography.spec.ts holds the ratios. */
+
 /* Post title: the h1 in the post header. A class rather than a descendant
    rule so the /ui sample and the post share it, not a hand copy. */
 .post-title {
   margin-bottom: 0.75rem;
   color: var(--text-primary);
   font-family: var(--font-serif);
-  font-size: 1.875rem;
+  font-size: 2rem;
   font-weight: 600;
   line-height: 1.25;
   text-wrap: wrap;
@@ -26,18 +37,22 @@
 
 @media (min-width: 768px) {
   .post-title {
-    font-size: 2.25rem;
+    font-size: 2.75rem;
   }
 }
 
-/* Headings */
+/* Headings. An h2 opens a section: the display face, and a hairline rule
+   above in the scheme's rule colour, with room before it. */
 .blog-post article h2 {
-  margin-top: 3rem;
+  margin-top: 3.5rem;
   margin-bottom: 1rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border-primary);
   color: var(--text-primary);
-  font-family: var(--font-sans);
-  font-size: 1.25rem;
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
   font-weight: 700;
+  line-height: 1.25;
 }
 
 .blog-post article h3 {
@@ -51,7 +66,7 @@
 
 @media (min-width: 768px) {
   .blog-post article h2 {
-    font-size: 1.5rem;
+    font-size: 1.875rem;
   }
 
   .blog-post article h3 {

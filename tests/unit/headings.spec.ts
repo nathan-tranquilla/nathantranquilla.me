@@ -19,11 +19,11 @@ test("post headings descend without skipping a level", async ({ request }) => {
   expect(bad).toEqual([]);
 });
 
-test("section headings keep their existing weight and size", async ({ page }) => {
+test("section headings are bold, at the heading scale's desktop size", async ({ page }) => {
   await page.goto("/blogs/coding-is-not-for-humans/");
   const h = page.locator("article h2").first();
   await expect(h).toBeVisible();
   await expect(h).toHaveCSS("font-weight", "700");
-  // 1.5rem at the desktop breakpoint, as h3 was before the shift
-  await expect(h).toHaveCSS("font-size", "24px");
+  // 1.875rem at the desktop breakpoint; see the scale in src/components/ui/prose.css
+  await expect(h).toHaveCSS("font-size", "30px");
 });
