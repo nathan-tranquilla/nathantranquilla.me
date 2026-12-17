@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-16T11:01:32.724Z",
+  "generatedAt": "2026-12-17T11:01:31.806Z",
   "ranges": {
     "7": {
-      "startDate": "2026-12-10",
-      "endDate": "2026-12-16",
+      "startDate": "2026-12-11",
+      "endDate": "2026-12-17",
       "posts": {
         "i-am-a-web-developer-and-here-is-why-i-dont-use-typescript": {
           "sessions": 1,
@@ -46,8 +46,8 @@
       }
     },
     "30": {
-      "startDate": "2026-11-17",
-      "endDate": "2026-12-16",
+      "startDate": "2026-11-18",
+      "endDate": "2026-12-17",
       "posts": {
         "filling-the-test-driven-development-gap-between-figma-and-your-component": {
           "sessions": 10,
@@ -314,8 +314,8 @@
       }
     },
     "90": {
-      "startDate": "2026-09-18",
-      "endDate": "2026-12-16",
+      "startDate": "2026-09-19",
+      "endDate": "2026-12-17",
       "posts": {
         "taking-responsibility-for-your-ai-generated-code": {
           "sessions": 37,
@@ -678,8 +678,8 @@
       }
     },
     "prev7": {
-      "startDate": "2026-12-03",
-      "endDate": "2026-12-09",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-10",
       "posts": {
         "coding-is-not-for-humans": {
           "sessions": 2,
@@ -713,25 +713,6 @@
           "shortLinkVisits": 0,
           "views": 2,
           "engagedSecondsPerView": 1,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "5-ways-rescript-fixes-typescript": {
-          "sessions": 1,
-          "channels": {
-            "direct": 1,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 1,
-          "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -856,7 +837,7 @@
     },
     "all": {
       "startDate": "2015-08-14",
-      "endDate": "2026-12-16",
+      "endDate": "2026-12-17",
       "posts": {
         "i-am-a-web-developer-and-here-is-why-i-dont-use-typescript": {
           "sessions": 41,
