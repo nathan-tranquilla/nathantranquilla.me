@@ -19,185 +19,360 @@ The Lord's table is among the apostolic traditions. I had questions about its na
 5. **How often the early Church gathered.** The sources show a regular gathering to break bread. Acts shows daily gatherings early and a first-day-of-the-week gathering later. The Didache and Justin make it every Lord's Day.
 6. **Denominations that moved from the table to the sermon.** The sources show a clear drop in how often the Supper is held in Reformed, Anglican and Southern Baptist churches. None shows the sermon replacing the table, and more megachurches now hold communion at every service.
 
-## Question 1. What did the early Church Fathers believe about the nature of the Eucharist: truly the body and blood of Christ, or merely a memorial?
+## Question 1
+
+*What did the early Church Fathers believe about the nature of the Eucharist: truly the body and blood of Christ, or merely a memorial?*
 
 Short answer: The sources I checked, from Paul to about AD 350, call it the body and blood of Christ. None describes it only as a memorial. They do not explain how.
 
-- *Paul (about 55), 1 Corinthians 10:16*
-  - Summary: The cup and the bread are a real sharing in Christ's blood and body.
-  - Excerpt (KJV): "The cup of blessing which we bless, is it not the communion of the blood of Christ? The bread which we break, is it not the communion of the body of Christ?"
-  - Link: <https://biblehub.com/encyclopedia/1_corinthians/10-16.htm>
-- *Ignatius of Antioch (about 110), Smyrnaeans 6*
-  - Summary: He warns against teachers who refuse the Eucharist because they deny it is Christ's flesh.
-  - Excerpt (Lightfoot): "They abstain from eucharist (thanksgiving) and prayer, because they allow not that the eucharist is the flesh of our Savior Jesus Christ, which flesh suffered for our sins, and which the Father of His goodness raised up."
-  - Link: <https://ccel.org/ccel/lightfoot/fathers.ii.viii.html>
-- *Ignatius, Romans 7*
-  - Summary: Partly figurative, since he is speaking of his own death.
-  - Excerpt (Roberts-Donaldson): "I desire the bread of God, the heavenly bread, the bread of life, which is the flesh of Jesus Christ, the Son of God."
-  - Link: <https://bkv.unifr.ch/works/cpg-1025/versions/epistles-of-ignatius/divisions/61/>
-- *Justin Martyr (about 155), First Apology 66*
-  - Summary: The food is not common bread and drink but the flesh and blood of Jesus, in the way Christ became flesh.
-  - Excerpt (Roberts-Donaldson): "For not as common bread and common drink do we receive these; but in like manner as Jesus Christ our Saviour, having been made flesh by the Word of God, had both flesh and blood for our salvation, so likewise have we been taught that the food which is blessed by the prayer of His word, and from which our blood and flesh by transmutation are nourished, is the flesh and blood of that Jesus who was made flesh."
-  - Link: <https://bkv.unifr.ch/en/works/cpg-1073a/versions/the-first-apology-of-justin/divisions/67>
-- *Irenaeus (about 180), Against Heresies 4.18.5*
-  - Summary: He argues against Gnostics that bodies nourished by the Eucharist have hope of resurrection.
-  - Excerpt (Roberts-Donaldson): "For as the bread, which is produced from the earth, when it receives the invocation of God, is no longer common bread, but the Eucharist, consisting of two realities, earthly and heavenly; so also our bodies, when they receive the Eucharist, are no longer corruptible, having the hope of the resurrection to eternity."
-  - Link: <https://www.newadvent.org/fathers/0103418.htm>
-- *Cyril of Jerusalem (about 350), Catechetical Lecture 22*
-  - Summary: He tells the newly baptized to trust Christ's words over taste and sight.
-  - Excerpt (NPNF): "Wherefore with full assurance let us partake as of the Body and Blood of Christ: for in the figure of Bread is given to thee His Body, and in the figure of Wine His Blood."
-  - Link: <https://www.catholicculture.org/culture/library/fathers/view.cfm?recnum=2430>
+### Paul (about 55), 1 Corinthians 10:16
 
-## Question 2. When and how does the bread and wine become the body and blood of Christ?
+The cup and the bread are a real sharing in Christ's blood and body.
+
+> The cup of blessing which we bless, is it not the communion of the blood of Christ? The bread which we break, is it not the communion of the body of Christ?
+
+Source: [biblehub.com](https://biblehub.com/encyclopedia/1_corinthians/10-16.htm) (KJV translation)
+
+### Ignatius of Antioch (about 110), Smyrnaeans 6
+
+He warns against teachers who refuse the Eucharist because they deny it is Christ's flesh.
+
+> They abstain from eucharist (thanksgiving) and prayer, because they allow not that the eucharist is the flesh of our Savior Jesus Christ, which flesh suffered for our sins, and which the Father of His goodness raised up.
+
+Source: [ccel.org](https://ccel.org/ccel/lightfoot/fathers.ii.viii.html) (Lightfoot translation)
+
+### Ignatius, Romans 7
+
+Partly figurative, since he is speaking of his own death.
+
+> I desire the bread of God, the heavenly bread, the bread of life, which is the flesh of Jesus Christ, the Son of God.
+
+Source: [bkv.unifr.ch](https://bkv.unifr.ch/works/cpg-1025/versions/epistles-of-ignatius/divisions/61/) (Roberts-Donaldson translation)
+
+### Justin Martyr (about 155), First Apology 66
+
+The food is not common bread and drink but the flesh and blood of Jesus, in the way Christ became flesh.
+
+> For not as common bread and common drink do we receive these; but in like manner as Jesus Christ our Saviour, having been made flesh by the Word of God, had both flesh and blood for our salvation, so likewise have we been taught that the food which is blessed by the prayer of His word, and from which our blood and flesh by transmutation are nourished, is the flesh and blood of that Jesus who was made flesh.
+
+Source: [bkv.unifr.ch](https://bkv.unifr.ch/en/works/cpg-1073a/versions/the-first-apology-of-justin/divisions/67) (Roberts-Donaldson translation)
+
+### Irenaeus (about 180), Against Heresies 4.18.5
+
+He argues against Gnostics that bodies nourished by the Eucharist have hope of resurrection.
+
+> For as the bread, which is produced from the earth, when it receives the invocation of God, is no longer common bread, but the Eucharist, consisting of two realities, earthly and heavenly; so also our bodies, when they receive the Eucharist, are no longer corruptible, having the hope of the resurrection to eternity.
+
+Source: [newadvent.org](https://www.newadvent.org/fathers/0103418.htm) (Roberts-Donaldson translation)
+
+### Cyril of Jerusalem (about 350), Catechetical Lecture 22
+
+He tells the newly baptized to trust Christ's words over taste and sight.
+
+> Wherefore with full assurance let us partake as of the Body and Blood of Christ: for in the figure of Bread is given to thee His Body, and in the figure of Wine His Blood.
+
+Source: [catholicculture.org](https://www.catholicculture.org/culture/library/fathers/view.cfm?recnum=2430) (NPNF translation)
+
+## Question 2
+
+*When and how does the bread and wine become the body and blood of Christ?*
 
 Short answer: In the Fathers I checked, the change is tied to a prayer or invocation in the liturgy. Before that, it is ordinary bread and wine. They do not explain how.
 
-- *Irenaeus (about 180), Against Heresies 4.18.5*
-  - Summary: The bread from the earth is ordinary until it receives the invocation of God. After that, he says it has two parts, an earthly one and a heavenly one.
-  - Excerpt (Roberts-Donaldson): "when it receives the invocation of God, is no longer common bread, but the Eucharist, consisting of two realities, earthly and heavenly."
-  - Link: <https://www.newadvent.org/fathers/0103418.htm>
-  - Note: The earthly and heavenly realities interest me because they mirror the nature of Christ himself. Irenaeus does not make that comparison in this passage.
-- *Justin Martyr (about 155), First Apology 66*
-  - Summary: The food is blessed "by the prayer of His word." Justin compares it to Christ taking flesh and blood: as Christ was made flesh, so the blessed food is the flesh and blood of that same Jesus.
-  - Excerpt (Roberts-Donaldson): "For not as common bread and common drink do we receive these; but in like manner as Jesus Christ our Saviour, having been made flesh by the Word of God, had both flesh and blood for our salvation, so likewise have we been taught that the food which is blessed by the prayer of His word, and from which our blood and flesh by transmutation are nourished, is the flesh and blood of that Jesus who was made flesh."
-  - Link: <https://bkv.unifr.ch/en/works/cpg-1073a/versions/the-first-apology-of-justin/divisions/67>
-- *Cyril of Jerusalem (about 350), Mystagogical Catechesis 3, as quoted by Bishop Cosin in an NPNF editor's footnote*
-  - Summary: Cyril warns that the holy ointment is not just ointment. He compares it to the Eucharist: after the invocation of the Holy Spirit, the bread is no longer ordinary bread but the body of Christ.
-  - Excerpt: "Take heed thou dost not think that this is a mere ointment only. For as the bread of the Eucharist after the invocation of the Holy Ghost is no longer ordinary bread, but is the body of Christ; so this holy ointment is no longer a bare common ointment after it is consecrated."
-  - Link: <https://www.ccel.org/ccel/schaff/npnf207.ii.iii.vii.html> (the Cosin quotation itself does not name the lecture; a nearby line on the page is cited to "Mystag. iii. § 3")
-- *Ambrose of Milan (about 380s), On the Mysteries 9, sections 52 and 54*
-  - Summary: He credits the words of Christ. If Elijah's word could call down fire, and God's word made the world from nothing, then Christ's word can change the elements.
-  - Excerpt (section 52): "We observe, then, that grace has more power than nature, and yet so far we have only spoken of the grace of a prophet's blessing. But if the blessing of man had such power as to change nature, what are we to say of that divine consecration where the very words of the Lord and Saviour operate? For that sacrament which you receive is made what it is by the word of Christ. But if the word of Elijah had such power as to bring down fire from heaven, shall not the word of Christ have power to change the nature of the elements? You read concerning the making of the whole world: 'He spake and they were made, He commanded and they were created.' Shall not the word of Christ, which was able to make out of nothing that which was not, be able to change things which already are into what they were not? For it is not less to give a new nature to things than to change them."
-  - Excerpt (section 54): "Before the blessing of the heavenly words another nature is spoken of, after the consecration the Body is signified."
-  - Link: <https://biblehub.com/library/ambrose/works_and_letters_of_st_ambrose/chapter_ix_in_order_that.htm>
-- *John of Damascus (700s), Exact Exposition of the Orthodox Faith 4.13*
-  - Summary: He answers "how" by pointing to the Holy Spirit, beyond reason.
-  - Excerpt: "And now you ask, how the bread became Christ's body and the wine and water Christ's blood. And I say unto thee, 'The Holy Spirit is present and does those things which surpass reason and thought.'"
-  - Link: <https://ccel.org/ccel/schaff/npnf209.iii.iv.iv.xiii.html> (Chapter XIII; the page does not name the book)
+### Irenaeus (about 180), Against Heresies 4.18.5
 
-## Question 3. What did the Fathers believe communion accomplished for them, and why was it central to worship?
+The bread from the earth is ordinary until it receives the invocation of God. After that, he says it has two parts, an earthly one and a heavenly one.
+
+> when it receives the invocation of God, is no longer common bread, but the Eucharist, consisting of two realities, earthly and heavenly.
+
+Source: [newadvent.org](https://www.newadvent.org/fathers/0103418.htm) (Roberts-Donaldson translation)
+
+Note: The earthly and heavenly realities interest me because they mirror the nature of Christ himself. Irenaeus does not make that comparison in this passage.
+
+### Justin Martyr (about 155), First Apology 66
+
+The food is blessed "by the prayer of His word." Justin compares it to Christ taking flesh and blood: as Christ was made flesh, so the blessed food is the flesh and blood of that same Jesus.
+
+> For not as common bread and common drink do we receive these; but in like manner as Jesus Christ our Saviour, having been made flesh by the Word of God, had both flesh and blood for our salvation, so likewise have we been taught that the food which is blessed by the prayer of His word, and from which our blood and flesh by transmutation are nourished, is the flesh and blood of that Jesus who was made flesh.
+
+Source: [bkv.unifr.ch](https://bkv.unifr.ch/en/works/cpg-1073a/versions/the-first-apology-of-justin/divisions/67) (Roberts-Donaldson translation)
+
+### Cyril of Jerusalem (about 350), Mystagogical Catechesis 3, as quoted by Bishop Cosin in an NPNF editor's footnote
+
+Cyril warns that the holy ointment is not just ointment. He compares it to the Eucharist: after the invocation of the Holy Spirit, the bread is no longer ordinary bread but the body of Christ.
+
+> Take heed thou dost not think that this is a mere ointment only. For as the bread of the Eucharist after the invocation of the Holy Ghost is no longer ordinary bread, but is the body of Christ; so this holy ointment is no longer a bare common ointment after it is consecrated.
+
+Source: [ccel.org](https://www.ccel.org/ccel/schaff/npnf207.ii.iii.vii.html) (the Cosin quotation itself does not name the lecture; a nearby line on the page is cited to "Mystag. iii. § 3")
+
+### Ambrose of Milan (about 380s), On the Mysteries 9, sections 52 and 54
+
+He credits the words of Christ. If Elijah's word could call down fire, and God's word made the world from nothing, then Christ's word can change the elements.
+
+Section 52:
+
+> We observe, then, that grace has more power than nature, and yet so far we have only spoken of the grace of a prophet's blessing. But if the blessing of man had such power as to change nature, what are we to say of that divine consecration where the very words of the Lord and Saviour operate? For that sacrament which you receive is made what it is by the word of Christ. But if the word of Elijah had such power as to bring down fire from heaven, shall not the word of Christ have power to change the nature of the elements? You read concerning the making of the whole world: 'He spake and they were made, He commanded and they were created.' Shall not the word of Christ, which was able to make out of nothing that which was not, be able to change things which already are into what they were not? For it is not less to give a new nature to things than to change them.
+
+Section 54:
+
+> Before the blessing of the heavenly words another nature is spoken of, after the consecration the Body is signified.
+
+Source: [biblehub.com](https://biblehub.com/library/ambrose/works_and_letters_of_st_ambrose/chapter_ix_in_order_that.htm)
+
+### John of Damascus (700s), Exact Exposition of the Orthodox Faith 4.13
+
+He answers "how" by pointing to the Holy Spirit, beyond reason.
+
+> And now you ask, how the bread became Christ's body and the wine and water Christ's blood. And I say unto thee, 'The Holy Spirit is present and does those things which surpass reason and thought.'
+
+Source: [ccel.org](https://ccel.org/ccel/schaff/npnf209.iii.iv.iv.xiii.html) (Chapter XIII; the page does not name the book)
+
+## Question 3
+
+*What did the Fathers believe communion accomplished for them, and why was it central to worship?*
 
 Short answer: In the sources I checked, communion gives eternal life and protection from death (Didache, Ignatius, Irenaeus). It unites the believer to Christ (Cyril). It is also tied to forgiveness of sins (Clement, Chrysostom, Ambrose). The sources before 200 say less about forgiveness than the later ones. Clement is the only explicit one.
 
-- *Didache 10:3 (first or early second century; the date is debated)*
-  - Summary: The thanksgiving after communion praises God for spiritual food, drink and eternal life.
-  - Excerpt (Roberts-Donaldson): "but to us Thou didst freely give spiritual food and drink and life eternal through Thy Servant."
-  - Link: <https://bkv.unifr.ch/works/cpg-1753/versions/the-teaching-of-the-twelve-apostles/divisions/11> (the page does not name a translator)
-- *Ignatius of Antioch (about 110), Ephesians 20*
-  - Summary: The shared bread is a remedy against death and a cleansing from evil.
-  - Excerpt (Roberts-Donaldson): "breaking one and the same bread, which is the medicine of immortality, and the antidote which prevents us from dying, but a cleansing remedy driving away evil, [which causes] that we should live in God through Jesus Christ."
-  - Link: <https://bkv.unifr.ch/works/cpg-1025/versions/epistles-of-ignatius/divisions/22/>
-- *Justin Martyr (about 155), Dialogue with Trypho 41*
-  - Summary: The Eucharist is kept in remembrance of Christ's suffering for those purified from iniquity. This ties communion to cleansing, but it does not say communion itself forgives.
-  - Excerpt: "was a type of the bread of the Eucharist, the celebration of which our Lord Jesus Christ prescribed" and "in remembrance of the suffering which He endured on behalf of those who are purified in soul from all iniquity."
-  - Link: <https://bkv.unifr.ch/works/cpg-1076/versions/dialogue-of-justin-philosopher-and-martyr-with-trypho-a-jew/divisions/42> (the page does not name a translator)
-- *Irenaeus (about 180), Against Heresies 5.2.2 to 5.2.3*
-  - Summary: The Eucharist nourishes the body, and the nourished flesh is raised.
-  - Excerpt (section 2, Roberts-Donaldson): "He has acknowledged the cup (which is a part of the creation) as His own blood, from which He bedews our blood; and the bread (also a part of the creation) He has established as His own body, from which He gives increase to our bodies."
-  - Excerpt (section 3): "that [flesh] which is nourished by the cup which is His blood, and receives increase from the bread which is His body."
-  - Link: <https://www.newadvent.org/fathers/0103502.htm>
-- *Clement of Alexandria (about 190 to 200), The Instructor*
-  - Summary: He says Jesus called the cup his blood and figuratively calls the Word "shed for many, for the remission of sins."
-  - Excerpt (Roberts-Donaldson): "And He blessed the wine, saying, "Take, drink: this is my blood"--the blood of the vine. He figuratively calls the Word "shed for many, for the remission of sins"--the holy stream of gladness."
-  - Link: <https://www.ellopos.net/elpenor/greek-texts/fathers/clement-alexandria/instructor.asp?pg=104> (the page shows no book or chapter)
-- *Cyril of Jerusalem (about 350), Catechetical Lecture 22 (Mystagogical 4), section 3*
-  - Summary: Receiving the body and blood makes the believer one with Christ and a sharer in the divine nature.
-  - Excerpt (NPNF): "that thou by partaking of the Body and Blood of Christ, mayest be made of the same body and the same blood with Him." The same section says "we became partakers of the divine nature."
-  - Link: <https://www.catholicculture.org/culture/library/fathers/view.cfm?recnum=2430>
-- *John Chrysostom (about 390), Homily 82 on Matthew*
-  - Summary: Commenting on "shed for the remission of sins," he says the Eucharist works remission of sins, so the old rite is no longer needed.
-  - Excerpt (NPNF): "For if this works remission of sins, as it surely does work it, the other is now superfluous."
-  - Link: <https://www.newadvent.org/fathers/200182.htm>
-- *Ambrose of Milan (about 390), De Sacramentis IV.28*
-  - Summary: Since the blood is shed for the remission of sins, he says he should always receive it, because he always sins.
-  - Excerpt: "I who always sin, ought always to have the medicine."
-  - Link: <https://updatedworks.com/ambrose-of-milan/de-sacramentis/> (a modern English translation from Migne's Latin, no translator named; the page says authorship was long debated but is now generally accepted as Ambrose's)
+### Didache 10:3 (first or early second century; the date is debated)
+
+The thanksgiving after communion praises God for spiritual food, drink and eternal life.
+
+> but to us Thou didst freely give spiritual food and drink and life eternal through Thy Servant.
+
+Source: [bkv.unifr.ch](https://bkv.unifr.ch/works/cpg-1753/versions/the-teaching-of-the-twelve-apostles/divisions/11) (Roberts-Donaldson translation) (the page does not name a translator)
+
+### Ignatius of Antioch (about 110), Ephesians 20
+
+The shared bread is a remedy against death and a cleansing from evil.
+
+> breaking one and the same bread, which is the medicine of immortality, and the antidote which prevents us from dying, but a cleansing remedy driving away evil, [which causes] that we should live in God through Jesus Christ.
+
+Source: [bkv.unifr.ch](https://bkv.unifr.ch/works/cpg-1025/versions/epistles-of-ignatius/divisions/22/) (Roberts-Donaldson translation)
+
+### Justin Martyr (about 155), Dialogue with Trypho 41
+
+The Eucharist is kept in remembrance of Christ's suffering for those purified from iniquity. This ties communion to cleansing, but it does not say communion itself forgives.
+
+> "was a type of the bread of the Eucharist, the celebration of which our Lord Jesus Christ prescribed" and "in remembrance of the suffering which He endured on behalf of those who are purified in soul from all iniquity."
+
+Source: [bkv.unifr.ch](https://bkv.unifr.ch/works/cpg-1076/versions/dialogue-of-justin-philosopher-and-martyr-with-trypho-a-jew/divisions/42) (the page does not name a translator)
+
+### Irenaeus (about 180), Against Heresies 5.2.2 to 5.2.3
+
+The Eucharist nourishes the body, and the nourished flesh is raised.
+
+Section 2:
+
+> He has acknowledged the cup (which is a part of the creation) as His own blood, from which He bedews our blood; and the bread (also a part of the creation) He has established as His own body, from which He gives increase to our bodies.
+
+Section 3:
+
+> that [flesh] which is nourished by the cup which is His blood, and receives increase from the bread which is His body.
+
+Source: [newadvent.org](https://www.newadvent.org/fathers/0103502.htm) (Roberts-Donaldson translation)
+
+### Clement of Alexandria (about 190 to 200), The Instructor
+
+He says Jesus called the cup his blood and figuratively calls the Word "shed for many, for the remission of sins."
+
+> And He blessed the wine, saying, "Take, drink: this is my blood"--the blood of the vine. He figuratively calls the Word "shed for many, for the remission of sins"--the holy stream of gladness.
+
+Source: [ellopos.net](https://www.ellopos.net/elpenor/greek-texts/fathers/clement-alexandria/instructor.asp?pg=104) (Roberts-Donaldson translation) (the page shows no book or chapter)
+
+### Cyril of Jerusalem (about 350), Catechetical Lecture 22 (Mystagogical 4), section 3
+
+Receiving the body and blood makes the believer one with Christ and a sharer in the divine nature.
+
+> that thou by partaking of the Body and Blood of Christ, mayest be made of the same body and the same blood with Him.
+
+The same section says "we became partakers of the divine nature."
+
+Source: [catholicculture.org](https://www.catholicculture.org/culture/library/fathers/view.cfm?recnum=2430) (NPNF translation)
+
+### John Chrysostom (about 390), Homily 82 on Matthew
+
+Commenting on "shed for the remission of sins," he says the Eucharist works remission of sins, so the old rite is no longer needed.
+
+> For if this works remission of sins, as it surely does work it, the other is now superfluous.
+
+Source: [newadvent.org](https://www.newadvent.org/fathers/200182.htm) (NPNF translation)
+
+### Ambrose of Milan (about 390), De Sacramentis IV.28
+
+Since the blood is shed for the remission of sins, he says he should always receive it, because he always sins.
+
+> I who always sin, ought always to have the medicine.
+
+Source: [updatedworks.com](https://updatedworks.com/ambrose-of-milan/de-sacramentis/) (a modern English translation from Migne's Latin, no translator named; the page says authorship was long debated but is now generally accepted as Ambrose's)
 
 Note: Several of these sources say the Eucharist is tied to the remission, or forgiveness, of sins. I don't yet understand what the Fathers mean by that in the context of the Eucharist. I have included the sources, but I'm not drawing a conclusion from them.
 
-## Question 4. Which churches today hold that the Eucharist is only a memorial, and not truly the body and blood of Christ?
+## Question 4
 
-Short answer: Several branches do, but not all of Protestantism. R.C. Sproul writes that there is major "agreement among Roman Catholics, Lutherans, Anglicans, and the Reformed that Christ is truly present." The remaining debate among them is about the mode of that presence. Not every evangelical group says "only a memorial," either: some affirm a spiritual presence, and one leaves the question open. Link: <https://learn.ligonier.org/articles/battle-table> ("The Battle for the Table," R.C. Sproul, Ligonier Ministries)
+*Which churches today hold that the Eucharist is only a memorial, and not truly the body and blood of Christ?*
 
-- *Southern Baptists*
-  - Summary: Their 2000 confession calls the Supper a symbolic ordinance.
-  - Excerpt: "a symbolic act of obedience through which believers memorialize the death of Jesus."
-  - Link: <https://mbcpathway.com/?p=44815> (a commentary quoting Article VII of the Baptist Faith & Message 2000)
-- *General Baptists (early, 1600s)*
-  - Summary: A Baptist renewal essay describes the theologian Thomas Grantham as a memorialist, though it argues his memorialism was "robust."
-  - Excerpt: "Grantham was primarily a memorialist who usually discussed the ordinances in terms of ecclesiology."
-  - Link: <https://centerforbaptistrenewal.com/blog/2024/7/11/thomas-granthams-robust-memorialism>
-- *Plymouth Brethren*
-  - Summary: A Brethren site says the Lord intended the Supper as a memorial of Himself.
-  - Excerpt: "intended the Lord's Supper to be a memorial of Himself."
-  - Link: <https://plymouthbrethren.org/node/12072>
-- *Pentecostals (Assemblies of God)*
-  - Summary: An AG discipleship handout calls communion a commemoration.
-  - Excerpt: "commemorates what Jesus Christ did on the cross for us."
-  - Link: [AG, The Ordinances of the Church](https://men.ag.org/-/media/Men/DiscipleshipResources/16-Fundamental-Truths-revised/6-Ordances-of-the-Church---revised.pdf)
-- *Mennonites (a mixed case)*
-  - Summary: Their confession calls it a sign, but also says it re-presents Christ's presence.
-  - Excerpt: "The Lord's Supper is a sign by which the church thankfully remembers." "The supper re-presents the presence of the risen Christ in the church."
-  - Link: <https://anabaptistworld.org/confession-faith-roundtable-lords-supper/>
-- *Saddleback Church (a large evangelical church)*
-  - Summary: Its small-group guide treats the elements as simple symbols to remind people of the cross.
-  - Excerpt: "We just observe the elements…the bread and the juice."
-  - Link: [Saddleback, Celebrating the Lord's Supper](https://sb-web.s3-us-west-1.amazonaws.com/saddleback.com/connect/smallgroups/downloads/Celebrating+The+Lord_s+Supper+in+your+Small+Group.pdf)
-- *Calvary Chapel Chino Hills*
-  - Summary: It calls communion a memorial and says the bread and cup symbolize Christ's body and blood.
-  - Excerpt: "The bread symbolizes Christ's body, which was beaten and broken for us"
-  - Link: <https://calvarycch.org/what-we-believe/communion/>
-- *Eagle Brook Church (not pure memorialism)*
-  - Summary: It affirms a spiritual presence and rejects the view that the elements physically become Christ's body and blood.
-  - Excerpt: "Christ is spiritually, but not physically present in the bread and juice."
-  - Link: <https://www.eaglebrookchurch.com/questions-about-communion/>
-- *Evangelical Free Church of America (EFCA)*
-  - Summary: A denominational official denies transubstantiation and denies that the ordinances automatically convey grace. The precise manner of Christ's presence is left open.
-  - Excerpt: The signs "must be distinguished from what they signify."
-  - Link: <https://blogs.efca.org/strands-of-thought/posts/the-ordinances-and-the-efca-what-we-affirm-what-we-deny>
+Short answer: Several branches do, but not all of Protestantism. R.C. Sproul writes that there is major "agreement among Roman Catholics, Lutherans, Anglicans, and the Reformed that Christ is truly present." The remaining debate among them is about the mode of that presence. Not every evangelical group says "only a memorial," either: some affirm a spiritual presence, and one leaves the question open.
 
-## Question 5. How often did the early Church gather around the Lord's table?
+Source: ["The Battle for the Table," R.C. Sproul, Ligonier Ministries](https://learn.ligonier.org/articles/battle-table)
+
+### Southern Baptists
+
+Their 2000 confession calls the Supper a symbolic ordinance.
+
+> a symbolic act of obedience through which believers memorialize the death of Jesus.
+
+Source: [mbcpathway.com](https://mbcpathway.com/?p=44815) (a commentary quoting Article VII of the Baptist Faith & Message 2000)
+
+### General Baptists (early, 1600s)
+
+A Baptist renewal essay describes the theologian Thomas Grantham as a memorialist, though it argues his memorialism was "robust."
+
+> Grantham was primarily a memorialist who usually discussed the ordinances in terms of ecclesiology.
+
+Source: [centerforbaptistrenewal.com](https://centerforbaptistrenewal.com/blog/2024/7/11/thomas-granthams-robust-memorialism)
+
+### Plymouth Brethren
+
+A Brethren site says the Lord intended the Supper as a memorial of Himself.
+
+> intended the Lord's Supper to be a memorial of Himself.
+
+Source: [plymouthbrethren.org](https://plymouthbrethren.org/node/12072)
+
+### Pentecostals (Assemblies of God)
+
+An AG discipleship handout calls communion a commemoration.
+
+> commemorates what Jesus Christ did on the cross for us.
+
+Source: [AG, The Ordinances of the Church](https://men.ag.org/-/media/Men/DiscipleshipResources/16-Fundamental-Truths-revised/6-Ordances-of-the-Church---revised.pdf)
+
+### Mennonites (a mixed case)
+
+Their confession calls it a sign, but also says it re-presents Christ's presence.
+
+> The Lord's Supper is a sign by which the church thankfully remembers.
+
+> The supper re-presents the presence of the risen Christ in the church.
+
+Source: [anabaptistworld.org](https://anabaptistworld.org/confession-faith-roundtable-lords-supper/)
+
+### Saddleback Church (a large evangelical church)
+
+Its small-group guide treats the elements as simple symbols to remind people of the cross.
+
+> We just observe the elements…the bread and the juice.
+
+Source: [Saddleback, Celebrating the Lord's Supper](https://sb-web.s3-us-west-1.amazonaws.com/saddleback.com/connect/smallgroups/downloads/Celebrating+The+Lord_s+Supper+in+your+Small+Group.pdf)
+
+### Calvary Chapel Chino Hills
+
+It calls communion a memorial and says the bread and cup symbolize Christ's body and blood.
+
+> The bread symbolizes Christ's body, which was beaten and broken for us
+
+Source: [calvarycch.org](https://calvarycch.org/what-we-believe/communion/)
+
+### Eagle Brook Church (not pure memorialism)
+
+It affirms a spiritual presence and rejects the view that the elements physically become Christ's body and blood.
+
+> Christ is spiritually, but not physically present in the bread and juice.
+
+Source: [eaglebrookchurch.com](https://www.eaglebrookchurch.com/questions-about-communion/)
+
+### Evangelical Free Church of America (EFCA)
+
+A denominational official denies transubstantiation and denies that the ordinances automatically convey grace. The precise manner of Christ's presence is left open.
+
+The signs "must be distinguished from what they signify."
+
+Source: [blogs.efca.org](https://blogs.efca.org/strands-of-thought/posts/the-ordinances-and-the-efca-what-we-affirm-what-we-deny)
+
+## Question 5
+
+*How often did the early Church gather around the Lord's table?*
 
 Short answer: The sources I checked show a regular gathering to break bread. Acts shows daily gatherings early on and a first-day-of-the-week gathering later. The Didache and Justin make it every Lord's Day. Acts does not say outright that every breaking of bread was the Eucharist, so I treat those lines as the New Testament pattern, not as proof.
 
-- *Luke, Acts 2:42 and 2:46*
-  - Summary: The first believers kept the breaking of bread alongside the apostles' teaching, and did it daily.
-  - Excerpt (KJV): "And they continued stedfastly in the apostles' doctrine and fellowship, and in breaking of bread, and in prayers." "And they, continuing daily with one accord in the temple, and breaking bread from house to house, did eat their meat with gladness and singleness of heart."
-  - Links: [Acts 2:42](https://bible.com/bible/1/ACT.2.42,46-47) and [Acts 2:46](https://www.biblestudytools.com/concordances/treasury-of-scripture-knowledge/acts-2-46.html)
-- *Luke, Acts 20:7*
-  - Summary: At Troas the disciples gathered on the first day of the week to break bread, and Paul preached then.
-  - Excerpt (KJV): "And upon the first day of the week, when the disciples came together to break bread, Paul preached unto them, ready to depart on the morrow; and continued his speech until midnight."
-  - Link: <https://www.bible.com/bible/1/act.20.7>
-- *Didache 14:1 (first or early second century; the date is debated)*
-  - Summary: Every Lord's Day the community is to gather, break bread, and give thanks, after confessing sins.
-  - Excerpt: "But every Lord's day do ye gather yourselves together, and break bread, and give thanksgiving after having confessed your transgressions, that your sacrifice may be pure."
-  - Link: <https://bkv.unifr.ch/works/cpg-1753/versions/the-teaching-of-the-twelve-apostles/divisions/15/> (the page does not name a translator)
-  - Note: This interests me because the Orthodox Church holds confession before the liturgy. I'm not claiming the Didache describes the same practice.
-- *Justin Martyr (about 155), First Apology 67*
-  - Summary: Weekly Sunday worship has readings, the president's instruction, prayers, and a distribution of the eucharistic bread and wine. Deacons carry portions to absent members. The table follows the sermon in the same gathering.
-  - Excerpt (Roberts-Donaldson): "And on the day called Sunday, all who live in cities or in the country gather together to one place, and the memoirs of the apostles or the writings of the prophets are read, as long as time permits; then, when the reader has ceased, the president verbally instructs, and exhorts to the imitation of these good things." The text continues: "and there is a distribution to each, and a participation of that over which thanks have been given."
-  - Link: <https://logoslibrary.org/justin/apology1/67.html>
+### Luke, Acts 2:42 and 2:46
 
-## Question 6. Which denominations have moved from the table to the preacher and sermon as the center of the gathering?
+The first believers kept the breaking of bread alongside the apostles' teaching, and did it daily.
+
+> And they continued stedfastly in the apostles' doctrine and fellowship, and in breaking of bread, and in prayers.
+
+> And they, continuing daily with one accord in the temple, and breaking bread from house to house, did eat their meat with gladness and singleness of heart.
+
+Sources: [Acts 2:42](https://bible.com/bible/1/ACT.2.42,46-47) and [Acts 2:46](https://www.biblestudytools.com/concordances/treasury-of-scripture-knowledge/acts-2-46.html) (KJV translation)
+
+### Luke, Acts 20:7
+
+At Troas the disciples gathered on the first day of the week to break bread, and Paul preached then.
+
+> And upon the first day of the week, when the disciples came together to break bread, Paul preached unto them, ready to depart on the morrow; and continued his speech until midnight.
+
+Source: [bible.com](https://www.bible.com/bible/1/act.20.7) (KJV translation)
+
+### Didache 14:1 (first or early second century; the date is debated)
+
+Every Lord's Day the community is to gather, break bread, and give thanks, after confessing sins.
+
+> But every Lord's day do ye gather yourselves together, and break bread, and give thanksgiving after having confessed your transgressions, that your sacrifice may be pure.
+
+Source: [bkv.unifr.ch](https://bkv.unifr.ch/works/cpg-1753/versions/the-teaching-of-the-twelve-apostles/divisions/15/) (the page does not name a translator)
+
+Note: This interests me because the Orthodox Church holds confession before the liturgy. I'm not claiming the Didache describes the same practice.
+
+### Justin Martyr (about 155), First Apology 67
+
+Weekly Sunday worship has readings, the president's instruction, prayers, and a distribution of the eucharistic bread and wine. Deacons carry portions to absent members. The table follows the sermon in the same gathering.
+
+> And on the day called Sunday, all who live in cities or in the country gather together to one place, and the memoirs of the apostles or the writings of the prophets are read, as long as time permits; then, when the reader has ceased, the president verbally instructs, and exhorts to the imitation of these good things.
+
+The text continues:
+
+> and there is a distribution to each, and a participation of that over which thanks have been given.
+
+Source: [logoslibrary.org](https://logoslibrary.org/justin/apology1/67.html) (Roberts-Donaldson translation)
+
+## Question 6
+
+*Which denominations have moved from the table to the preacher and sermon as the center of the gathering?*
 
 Short answer: The sources I checked show a clear drop in how often the Supper is held. That includes the Reformed churches from the 1500s, the Anglican communion after the Reformation, and most Southern Baptist churches today. None of them shows the sermon replacing the table. I also found that more megachurches now hold communion at every service, not fewer.
 
-- *Reformed churches (Zurich, then Geneva), 1500s*
-  - Summary: Calvin wanted weekly communion. Geneva's magistrates refused, so Geneva settled on infrequent communion and some services without the Supper. The Zurich pattern of quarterly communion was already in place before Calvin arrived.
-  - Excerpt (Calvin, Institutes IV.XVII.46, as quoted on the Reformed Worship page): the Lord's Table should have been spread "at least once a week."
-  - Excerpt (PCUSA page): "The Zwinglian pattern of Communion once every three months" was already established when Calvin arrived.
-  - Links: [Reformed Worship](https://reformedworship.org/resource/lords-supper-how-often) and [PCUSA, Calvin's Objective: Lord's Supper Each Lord's Day](https://centernet.pcusa.org/wp-content/uploads/geneva1.pdf) (the two pages differ on how often Geneva settled on)
-- *Anglican communion, after the Reformation*
-  - Summary: A public-domain encyclopedia says the 1215 Lateran Council limited required communion to once a year, at Easter. After the Reformation, Anglican administration fell in most places to four times a year, or at most once a month, until a nineteenth-century revival raised it.
-  - Link: [Schaff-Herzog Encyclopedia, Requirements for Communicants](https://ccel.org/ccel/schaff/encyc07/htm/ii.v.xlii.iv.iii.htm) (paraphrased, no verbatim excerpt)
-- *Southern Baptists, 2012 LifeWay survey*
-  - Summary: 57% of Southern Baptist churches observe the Lord's Supper quarterly, 18% monthly, and 8% less than four times a year. The survey covered 1,066 pastors, April 1 to May 11, 2012.
-  - Link: <https://wordandway.org/2012/09/21/closed-communion-not-in-most-southern-baptist-churches/>
-- *Megachurches (a counterpoint)*
-  - Summary: A Leadership Network and Hartford Institute survey found 57% of megachurches took communion at every worship service in 2015, up from 51% in 2010.
-  - Excerpt: "More megachurches took Communion during every worship service in 2015."
-  - Link: <https://www.christianitytoday.com/?p=20237>
-- *Observation (Fredericton)*
-  - I saw the Lord's table observed at the Anglican and Catholic churches I visited. I did not see it observed at about a dozen Protestant churches.
+### Reformed churches (Zurich, then Geneva), 1500s
+
+Calvin wanted weekly communion. Geneva's magistrates refused, so Geneva settled on infrequent communion and some services without the Supper. The Zurich pattern of quarterly communion was already in place before Calvin arrived.
+
+Calvin, Institutes IV.XVII.46, as quoted on the Reformed Worship page: the Lord's Table should have been spread "at least once a week."
+
+PCUSA page: "The Zwinglian pattern of Communion once every three months" was already established when Calvin arrived.
+
+Sources: [Reformed Worship](https://reformedworship.org/resource/lords-supper-how-often) and [PCUSA, Calvin's Objective: Lord's Supper Each Lord's Day](https://centernet.pcusa.org/wp-content/uploads/geneva1.pdf) (the two pages differ on how often Geneva settled on)
+
+### Anglican communion, after the Reformation
+
+A public-domain encyclopedia says the 1215 Lateran Council limited required communion to once a year, at Easter. After the Reformation, Anglican administration fell in most places to four times a year, or at most once a month, until a nineteenth-century revival raised it.
+
+Source: [Schaff-Herzog Encyclopedia, Requirements for Communicants](https://ccel.org/ccel/schaff/encyc07/htm/ii.v.xlii.iv.iii.htm) (paraphrased, no verbatim excerpt)
+
+### Southern Baptists, 2012 LifeWay survey
+
+57% of Southern Baptist churches observe the Lord's Supper quarterly, 18% monthly, and 8% less than four times a year. The survey covered 1,066 pastors, April 1 to May 11, 2012.
+
+Source: [wordandway.org](https://wordandway.org/2012/09/21/closed-communion-not-in-most-southern-baptist-churches/)
+
+### Megachurches (a counterpoint)
+
+A Leadership Network and Hartford Institute survey found 57% of megachurches took communion at every worship service in 2015, up from 51% in 2010.
+
+> More megachurches took Communion during every worship service in 2015.
+
+Source: [christianitytoday.com](https://www.christianitytoday.com/?p=20237)
+
+### Observation (Fredericton)
+
+I saw the Lord's table observed at the Anglican and Catholic churches I visited. I did not see it observed at about a dozen Protestant churches.
 
 *Limits.* This is a sample, not a full list, and churches often differ from their denomination's confession. I found no source showing the sermon replaced the table, and none from a church that calls itself non-denominational. Every link was opened and checked against its excerpt.
