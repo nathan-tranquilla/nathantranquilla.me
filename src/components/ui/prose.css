@@ -167,6 +167,11 @@
   font-weight: 700;
 }
 
+/* "See" / "more" split over two lines reads as broken text. */
+.blog-post article dl[data-faq] a[data-faq-more] {
+  white-space: nowrap;
+}
+
 /* Images */
 .blog-post article img {
   width: 100%;

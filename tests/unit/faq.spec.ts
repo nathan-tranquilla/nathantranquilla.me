@@ -117,6 +117,18 @@ test.describe("the Eucharist summary as an FAQ", () => {
     }
   });
 
+  // A "See" at the end of one line and "more" at the start of the next reads
+  // as broken text, not a link.
+  test("See more never breaks across two lines on a phone", async ({ page }) => {
+    await page.setViewportSize({ width: 375, height: 812 });
+    await page.goto(POST);
+    await page.evaluate(() => document.fonts.ready);
+    const lines = await page
+      .locator(".blog-body dl[data-faq] a[data-faq-more]")
+      .evaluateAll((links) => links.map((a) => a.getClientRects().length));
+    expect(lines).toEqual([1, 1, 1, 1, 1, 1]);
+  });
+
   test("See more on item 4 goes to Question 4, below the sticky header", async ({ page }) => {
     await page.setViewportSize({ width: 1280, height: 900 });
     await page.goto(POST);
