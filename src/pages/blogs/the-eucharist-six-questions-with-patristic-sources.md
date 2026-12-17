@@ -15,7 +15,7 @@ The Lord's table is among the apostolic traditions. I had questions about its na
 
 1. **What the Fathers believed about the Eucharist.** The sources I checked, from Paul to about AD 350, call it the body and blood of Christ. None describes it only as a memorial. They do not explain how.
 2. **When and how the change happens.** The Fathers I checked tie it to a prayer or invocation in the liturgy. Before that, it is ordinary bread and wine. They do not explain how.
-3. **What communion accomplished for them.** Eternal life and protection from death (Didache, Ignatius, Irenaeus), union with Christ (Cyril), and a tie to forgiveness of sins (Clement, Chrysostom, Ambrose). Before 200, Clement is the only explicit source on forgiveness. I don't yet understand what "remission" means here.
+3. **What communion accomplished for them.** Eternal life and protection from death (Didache, Ignatius, Irenaeus), union with Christ (Cyril), and a tie to forgiveness of sins (Clement, Chrysostom, Ambrose). Before 200, Clement is the only explicit source on forgiveness.
 4. **Churches today that hold it is only a memorial.** Several do, but not all of Protestantism. Catholics, Lutherans, Anglicans and the Reformed broadly agree that Christ is truly present, and they differ on how. Some evangelical groups affirm a spiritual presence, and one leaves the question open.
 5. **How often the early Church gathered.** The sources show a regular gathering to break bread. Acts shows daily gatherings early and a first-day-of-the-week gathering later. The Didache and Justin make it every Lord's Day.
 6. **Denominations that moved from the table to the sermon.** The sources show a clear drop in how often the Supper is held in Reformed, Anglican and Southern Baptist churches. None shows the sermon replacing the table, and more megachurches now hold communion at every service.
@@ -200,17 +200,15 @@ He reads the Last Supper against the Passover. As the Passover was kept in remem
 
 Source: [newadvent.org](https://www.newadvent.org/fathers/200182.htm) (NPNF translation)
 
-Note: The context is the new rites that supersede the Passover. Chrysostom says the old rite preserved the firstborn and the new one is for "the remission of the sins of the whole world." I still don't understand what remission means here, but this is the setting he puts it in.
+Note: The context is the new rites that supersede the Passover. Chrysostom says the old rite preserved the firstborn and the new one is for "the remission of the sins of the whole world."
 
 ### Ambrose of Milan (about 390), De Sacramentis IV.28
 
 Since the blood is shed for the remission of sins, he says he should always receive it, because he always sins.
 
-> I who always sin, ought always to have the medicine.
+> Therefore, as often as you receive, what does the Apostle say to you? As often as we receive, we proclaim the death of the Lord. If we proclaim his death, we proclaim the remission of sins. If, as often as blood is poured out, it is poured out for the remission of sins, I ought always to receive it, that my sins may always be forgiven me. I who always sin, ought always to have the medicine.
 
 Source: [updatedworks.com](https://updatedworks.com/ambrose-of-milan/de-sacramentis/) (a modern English translation from Migne's Latin, no translator named; the page says authorship was long debated but is now generally accepted as Ambrose's)
-
-Note: Several of these sources say the Eucharist is tied to the remission, or forgiveness, of sins. I don't yet understand what the Fathers mean by that in the context of the Eucharist. I have included the sources, but I'm not drawing a conclusion from them.
 
 ## Question 4
 
