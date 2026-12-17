@@ -13,12 +13,14 @@ The Lord's table is among the apostolic traditions. I had questions about its na
 
 ## Summary
 
-1. **What the Fathers believed about the Eucharist.** The sources I checked, from Paul to about AD 350, call it the body and blood of Christ. None describes it only as a memorial. They do not explain how.
-2. **When and how the change happens.** The Fathers I checked tie it to a prayer or invocation in the liturgy. Before that, it is ordinary bread and wine. They do not explain how.
-3. **What communion accomplished for them.** Eternal life and protection from death (Didache, Ignatius, Irenaeus), union with Christ (Cyril), and a tie to forgiveness of sins (Clement, Chrysostom, Ambrose). Before 200, Clement is the only explicit source on forgiveness.
-4. **Churches today that hold it is only a memorial.** Several do, but not all of Protestantism. Catholics, Lutherans, Anglicans and the Reformed broadly agree that Christ is truly present, and they differ on how. Some evangelical groups affirm a spiritual presence, and one leaves the question open.
-5. **How often the early Church gathered.** The sources show a regular gathering to break bread. Acts shows daily gatherings early and a first-day-of-the-week gathering later. The Didache and Justin make it every Lord's Day.
-6. **Denominations that moved from the table to the sermon.** The sources show a clear drop in how often the Supper is held in Reformed, Anglican and Southern Baptist churches. None shows the sermon replacing the table, and more megachurches now hold communion at every service.
+<dl data-faq>
+<div><dt><a href="#question-1">What did the early Church Fathers believe about the nature of the Eucharist: truly the body and blood of Christ, or merely a memorial?</a></dt> <dd>The sources I checked, from Paul to about AD 350, call it the body and blood of Christ. None describes it only as a memorial. They do not explain how.</dd></div>
+<div><dt><a href="#question-2">When and how does the bread and wine become the body and blood of Christ?</a></dt> <dd>The Fathers I checked tie it to a prayer or invocation in the liturgy. Before that, it is ordinary bread and wine. They do not explain how.</dd></div>
+<div><dt><a href="#question-3">What did the Fathers believe communion accomplished for them, and why was it central to worship?</a></dt> <dd>Eternal life and protection from death (Didache, Ignatius, Irenaeus), union with Christ (Cyril), and a tie to forgiveness of sins (Clement, Chrysostom, Ambrose). Before 200, Clement is the only explicit source on forgiveness.</dd></div>
+<div><dt><a href="#question-4">Which churches today hold that the Eucharist is only a memorial, and not truly the body and blood of Christ?</a></dt> <dd>Several do, but not all of Protestantism. Catholics, Lutherans, Anglicans and the Reformed broadly agree that Christ is truly present, and they differ on how. Some evangelical groups affirm a spiritual presence, and one leaves the question open.</dd></div>
+<div><dt><a href="#question-5">How often did the early Church gather around the Lord’s table?</a></dt> <dd>The sources show a regular gathering to break bread. Acts shows daily gatherings early and a first-day-of-the-week gathering later. The Didache and Justin make it every Lord’s Day.</dd></div>
+<div><dt><a href="#question-6">Which denominations have moved from the table to the preacher and sermon as the center of the gathering?</a></dt> <dd>The sources show a clear drop in how often the Supper is held in Reformed, Anglican and Southern Baptist churches. None shows the sermon replacing the table, and more megachurches now hold communion at every service.</dd></div>
+</dl>
 
 ## Question 1
 

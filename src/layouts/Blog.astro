@@ -85,6 +85,18 @@ try {
         "@id": articleUrl
       }
     })} />
+    {frontmatter.faq?.length > 0 && (
+      <script type="application/ld+json" set:html={JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        // Read off the post's <dl data-faq> at build time (src/utils/rehype-faq.mjs).
+        "mainEntity": frontmatter.faq.map(({ question, answer }: { question: string; answer: string }) => ({
+          "@type": "Question",
+          "name": question,
+          "acceptedAnswer": { "@type": "Answer", "text": answer },
+        })),
+      })} />
+    )}
     <article>
       <header
         class="mb-12 border-b border-[var(--border-primary)] pb-8 md:pb-12"

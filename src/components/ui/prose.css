@@ -137,6 +137,49 @@
   color: var(--text-secondary);
 }
 
+/* FAQ list: a dl marked data-faq (src/utils/rehype-faq.mjs reads it into
+   FAQPage JSON-LD). It reads as the numbered list above: each dt/dd pair sits
+   in a div numbered like an ol item, the question in bold where a bold label
+   would be, its answer following on the same line. The question links to its
+   section in the text colour, underlined only on hover or keyboard focus. */
+.blog-post article dl[data-faq] {
+  margin: 2rem 0;
+  padding-left: 1.5rem;
+}
+
+.blog-post article dl[data-faq] > div {
+  display: list-item;
+  list-style: decimal;
+  margin-bottom: 0.75rem;
+  padding-left: 0.5rem;
+  line-height: 1.7;
+  color: var(--text-secondary);
+}
+
+.blog-post article dl[data-faq] dt,
+.blog-post article dl[data-faq] dd {
+  display: inline;
+  margin: 0;
+}
+
+.blog-post article dl[data-faq] dt {
+  color: var(--text-primary);
+  font-weight: 700;
+}
+
+.blog-body dl[data-faq] dt a {
+  color: inherit;
+  text-decoration: none;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 2px;
+}
+
+.blog-body dl[data-faq] dt a:hover,
+.blog-body dl[data-faq] dt a:focus-visible {
+  color: inherit;
+  text-decoration-line: underline;
+}
+
 /* Images */
 .blog-post article img {
   width: 100%;
