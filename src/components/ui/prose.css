@@ -12,6 +12,24 @@
    Callout's attribute selectors out-rank them on specificity, so a callout
    inside a post keeps its own look. */
 
+/* Post title: the h1 in the post header. A class rather than a descendant
+   rule so the /ui sample and the post share it, not a hand copy. */
+.post-title {
+  margin-bottom: 0.75rem;
+  color: var(--text-primary);
+  font-family: var(--font-serif);
+  font-size: 1.875rem;
+  font-weight: 600;
+  line-height: 1.25;
+  text-wrap: wrap;
+}
+
+@media (min-width: 768px) {
+  .post-title {
+    font-size: 2.25rem;
+  }
+}
+
 /* Headings */
 .blog-post article h2 {
   margin-top: 3rem;

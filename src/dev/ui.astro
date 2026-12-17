@@ -11,6 +11,7 @@ import PostMeta from "../components/ui/PostMeta.astro";
 import PostEntry from "../components/ui/PostEntry.astro";
 import FilterRow from "../components/ui/FilterRow.astro";
 import FilterBar from "../components/ui/FilterBar.astro";
+import "../components/ui/prose.css";
 import { getPosts } from "../utils/posts";
 import { tagCounts } from "../utils/tags";
 
@@ -132,6 +133,48 @@ const surfaces = [
         </p>
         <div class="border border-[var(--border-primary)] px-4">
           <FilterBar counts={counts} selected={["AI"]} />
+        </div>
+      </section>
+
+      <section class="mt-12">
+        <h2 class="mb-2 font-serif text-2xl text-[var(--text-primary)]">Post typography</h2>
+        <p class="mb-4 font-mono text-xs text-[var(--text-muted)]">
+          prose.css, inside the same wrappers a post uses (.blog-post › article › header h1.post-title + .blog-body).
+          Narrow this window below 768px to see the phone scale.
+        </p>
+        <div data-ui-section="prose" class="border border-[var(--border-primary)] px-4 py-8 md:px-6">
+          <div class="blog-post font-sans">
+            <article>
+              <header>
+                <h1 class="post-title">The Eucharist: Six Questions With Patristic Sources</h1>
+              </header>
+              <section class="blog-body">
+                <p>The Lord's table is among the apostolic traditions. I had questions about its nature, so I did a deep dive into the early Church Fathers. Here is what I found.</p>
+                <h2>Question 1</h2>
+                <p><em>What did the early Church Fathers believe about the nature of the Eucharist: truly the body and blood of Christ, or merely a memorial?</em></p>
+                <p>Short answer: the sources I checked call it the body and blood of Christ. None describes it only as a memorial.</p>
+                <h3>Paul (about 55), 1 Corinthians 10:16</h3>
+                <p>The cup and the bread are a real sharing in Christ's blood and body.</p>
+                <blockquote>
+                  <p>The cup of blessing which we bless, is it not the communion of the blood of Christ? The bread which we break, is it not the communion of the body of Christ?</p>
+                </blockquote>
+                <p>Source: <a href="#">biblehub.com</a> (KJV translation)</p>
+                <ul>
+                  <li>A point in a list, with <strong>strong text</strong> and <code>inline code</code>.</li>
+                  <li>A point with a nested list:
+                    <ul>
+                      <li>A nested point sits under its parent's text.</li>
+                    </ul>
+                  </li>
+                </ul>
+                <ol>
+                  <li>The first step.</li>
+                  <li>The second step.</li>
+                </ol>
+                <p>A bare URL breaks rather than widening the page: <a href="#">https://bkv.unifr.ch/en/works/cpg-1073a/versions/the-first-apology-of-justin/divisions/67</a></p>
+              </section>
+            </article>
+          </div>
         </div>
       </section>
 

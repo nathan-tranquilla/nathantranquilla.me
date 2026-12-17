@@ -1,0 +1,35 @@
+import { test, expect } from "@playwright/test";
+
+// UI library: Prose (src/components/ui/prose.css). The /ui page renders a
+// sample post inside the same wrappers a post uses, so the post typography
+// can be judged in one place, in both colour schemes.
+const POST = "/blogs/the-eucharist-six-questions-with-patristic-sources/";
+const SECTION = '[data-ui-section="prose"]';
+
+test("the /ui showcase has a post typography sample", async ({ page }) => {
+  await page.goto("/ui");
+  const prose = page.locator(SECTION);
+  await expect(prose).toHaveCount(1);
+  for (const sel of [".blog-post article > header h1", ".blog-body h2", ".blog-body h3", ".blog-body blockquote"]) {
+    await expect(prose.locator(sel).first(), sel).toBeVisible();
+  }
+});
+
+// The sample's title must come from the library, not a hand copy of the
+// post's classes: the two look the same at both breakpoints.
+for (const width of [375, 1280]) {
+  test(`the sample title looks like a post title at ${width}px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 900 });
+    const look = (el: Element) => {
+      const c = getComputedStyle(el);
+      return [c.fontFamily, c.fontSize, c.fontWeight, c.lineHeight, c.color, c.marginBottom];
+    };
+    await page.goto("/ui");
+    await expect(page.locator(`${SECTION} article > header h1`)).toHaveCount(1);
+    const fromUi = await page.locator(`${SECTION} article > header h1`).evaluate(look);
+    await page.goto(POST);
+    const fromPost = await page.locator("article > header h1").evaluate(look);
+    expect(fromUi).toEqual(fromPost);
+    expect(await page.locator("article > header h1").getAttribute("class")).toContain("post-title");
+  });
+}
