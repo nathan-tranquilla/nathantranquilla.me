@@ -8,6 +8,14 @@ test.describe("RSS feed", () => {
     expect(res.headers()["content-type"]).toMatch(/xml/);
   });
 
+  test("describes the channel with the site tagline", async ({ request }) => {
+    const xml = await (await request.get("/rss.xml")).text();
+    const channel = xml.split("<item>")[0];
+    expect(channel).toContain(
+      "<description>Writing on software, AI, and the Christian faith.</description>"
+    );
+  });
+
   test("carries every published post, and no drafts", async ({ request }) => {
     const xml = await (await request.get("/rss.xml")).text();
     const items = [...xml.matchAll(/<item>/g)].length;

@@ -14,7 +14,7 @@ test.describe("Homepage hero", () => {
 
     // string matching normalises whitespace; an anchored regex would not
     const tagline = page.getByText(
-      "Type safety and AI in software development, and the seam where they meet.",
+      "Writing on software, AI, and the Christian faith.",
       { exact: true }
     );
     await expect(tagline).toBeVisible();

@@ -6,9 +6,14 @@ test.describe("SEO - Homepage", () => {
     await page.waitForLoadState("networkidle");
 
     // Basic meta tags
-    await expect(page).toHaveTitle(/nathantranquilla\.me/);
+    await expect(page).toHaveTitle(
+      "nathantranquilla.me | Writing on Software, AI, and the Christian Faith"
+    );
     const description = await page.locator('meta[name="description"]');
-    await expect(description).toHaveAttribute("content", /type safety and AI in software development/i);
+    await expect(description).toHaveAttribute(
+      "content",
+      "Nathan Tranquilla writes on software, AI, and the Christian faith."
+    );
 
     const author = await page.locator('meta[name="author"]');
     await expect(author).toHaveAttribute("content", "Nathan Tranquilla");
@@ -16,7 +21,7 @@ test.describe("SEO - Homepage", () => {
     const keywords = await page.locator('meta[name="keywords"]');
     await expect(keywords).toHaveAttribute(
       "content",
-      /type safety.*AI/i
+      /type safety.*AI.*Christian faith/i
     );
 
     const robots = await page.locator('meta[name="robots"]');
@@ -222,7 +227,7 @@ test.describe("SEO - About Page", () => {
     const description = await page.locator('meta[name="description"]');
     await expect(description).toHaveAttribute(
       "content",
-      /type safety and AI in software development/i
+      /writing on software, AI, and the Christian faith/i
     );
   });
 
@@ -408,4 +413,13 @@ test.describe("SEO - Breadcrumb schema", () => {
       expect(items.at(-1).item).toBe(canonical);
     });
   }
+});
+
+test.describe("SEO - Blog index", () => {
+  test("describes the blog with the site tagline", async ({ page }) => {
+    await page.goto("/blogs/");
+    const tagline = "Writing on software, AI, and the Christian faith.";
+    await expect(page.locator('meta[name="description"]')).toHaveAttribute("content", tagline);
+    await expect(page.locator("main").getByText(tagline, { exact: true })).toBeVisible();
+  });
 });

@@ -9,8 +9,7 @@ const SITE = "https://nathantranquilla.me";
 export const GET: APIRoute = (context) =>
   rss({
     title: "nathantranquilla.me",
-    description:
-      "Type safety and AI in software development, and the seam where they meet.",
+    description: "Writing on software, AI, and the Christian faith.",
     site: context.site?.toString() ?? SITE,
     items: getPosts().map((post) => ({
       title: post.frontmatter.title,

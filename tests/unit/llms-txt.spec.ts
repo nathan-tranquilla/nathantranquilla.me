@@ -18,7 +18,8 @@ test.describe("llms.txt", () => {
   test("states what the site is about", async ({ request }) => {
     const body = await (await request.get("/llms.txt")).text();
     expect(body).toContain("Nathan Tranquilla");
-    expect(body).toMatch(/type safety and AI in software development/i);
+    expect(body).toContain("> Nathan Tranquilla writes on software, AI, and the Christian faith.");
+    expect(body).toMatch(/theology/i);
   });
 
   test("lists every published post with an absolute URL", async ({ request }) => {
