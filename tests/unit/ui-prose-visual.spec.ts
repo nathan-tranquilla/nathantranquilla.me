@@ -13,6 +13,12 @@ import { test, expect } from "@playwright/test";
 //
 // They were generated on Linux; another OS (or another font rasteriser)
 // renders text differently and needs its own baselines.
+//
+// They run locally only. `rake ship` runs the suite on this machine before
+// every push; the deploy workflow's runner draws text slightly differently and
+// would fail a pixel comparison with nothing actually wrong.
+test.skip(!!process.env.CI, "visual baselines are local-only; see comment above");
+
 for (const width of [375, 1280]) {
   for (const colorScheme of ["light", "dark"] as const) {
     test(`post typography at ${width}px, ${colorScheme}`, async ({ page }) => {
