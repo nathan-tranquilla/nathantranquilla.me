@@ -8,7 +8,14 @@ test.describe("The Eucharist post", () => {
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(
       "The Eucharist: Six Questions With Patristic Sources"
     );
-    const h2s = await page.locator(".blog-body h2").allTextContents();
+    // The heading's own words: each ends in a "#" section link, which is not part of its text.
+    const h2s = await page.locator(".blog-body h2").evaluateAll((hs) =>
+      hs.map((h) => {
+        const words = h.cloneNode(true) as HTMLElement;
+        words.querySelectorAll("[data-section-link]").forEach((a) => a.remove());
+        return words.textContent ?? "";
+      })
+    );
     expect(h2s.map((t) => t.trim())).toEqual([
       "Summary",
       ...[1, 2, 3, 4, 5, 6].map((n) => `Question ${n}`),
@@ -45,7 +52,9 @@ test.describe("The Eucharist post", () => {
     const counts = await page.evaluate(() => {
       const out: Record<string, number> = {};
       for (const h2 of document.querySelectorAll(".blog-body h2")) {
-        const name = h2.textContent?.trim() ?? "";
+        const words = h2.cloneNode(true) as HTMLElement;
+        words.querySelectorAll("[data-section-link]").forEach((a) => a.remove());
+        const name = words.textContent?.trim() ?? "";
         if (!name.startsWith("Question")) continue;
         let n = 0;
         for (let el = h2.nextElementSibling; el && el.tagName !== "H2"; el = el.nextElementSibling) {
@@ -137,5 +146,61 @@ test.describe("The Eucharist post", () => {
       .replace(/[\u2018\u2019]/g, "'")
       .replace(/[\u201C\u201D]/g, '"');
     expect(EXCERPTS.filter((e) => !quoted.includes(e))).toEqual([]);
+  });
+});
+
+// Intent (2026-12-17): the Eucharist post's source links open in a new tab,
+// so a reader checking a source keeps their place. Opt-in per post with the
+// frontmatter flag externalLinksInNewTab, applied at build time
+// (src/utils/rehype-external-links-new-tab.mjs). Other posts are unchanged.
+test.describe("links that leave the site", () => {
+  type Link = { href: string; target: string | null; rel: string | null };
+  const links = (page: import("@playwright/test").Page, filter = "") =>
+    page.locator(`.blog-body a${filter}`).evaluateAll((els) =>
+      els.map((a) => ({
+        href: (a as HTMLAnchorElement).href,
+        target: a.getAttribute("target"),
+        rel: a.getAttribute("rel"),
+      }))
+    );
+  const isExternal = (l: Link, origin: string) =>
+    /^https?:/.test(l.href) && new globalThis.URL(l.href).origin !== origin;
+
+  test("every source link in the Eucharist post opens in a new tab, safely", async ({ page, baseURL }) => {
+    await page.goto(URL);
+    const all: Link[] = await links(page);
+    const external = all.filter((l) => isExternal(l, new globalThis.URL(baseURL!).origin));
+    expect(external.length).toBeGreaterThan(20);
+    const wrong = external.filter(
+      (l) => l.target !== "_blank" || !/\bnoopener\b/.test(l.rel ?? "") || !/\bnoreferrer\b/.test(l.rel ?? "")
+    );
+    expect(wrong).toEqual([]);
+  });
+
+  test("its section links and same-site links stay in the tab", async ({ page, baseURL }) => {
+    await page.goto(URL);
+    const all: Link[] = await links(page);
+    const internal = all.filter((l) => !isExternal(l, new globalThis.URL(baseURL!).origin));
+    expect(internal.length).toBeGreaterThan(20); // the "#" on every heading
+    expect(internal.filter((l) => l.target !== null || l.rel !== null)).toEqual([]);
+  });
+
+  test("a post without the flag keeps its links as they were", async ({ page }) => {
+    // eight external links, none with a target today
+    await page.goto("/blogs/the-reality-of-rescript-optimization-claims/");
+    const plain: Link[] = await links(page);
+    expect(plain.filter((l) => /^https?:/.test(l.href) && !l.href.includes("localhost")).length).toBeGreaterThan(5);
+    expect(plain.filter((l) => l.target !== null || l.rel !== null)).toEqual([]);
+
+    // two hand-written new-tab links, exactly as published; its markdown links stay plain.
+    // (Its quote-of-the-day embed injects a link of its own, a different one each
+    // day, so the embed's container is left out.)
+    await page.goto("/blogs/when-two-ai-pipelines-meet--turning-curated-data-into-a-daily-api/");
+    const mixed: Link[] = (await links(page, ":not([data-office-qotd] a)"));
+    expect(mixed.filter((l) => l.target !== null || l.rel !== null)).toEqual([
+      { href: "https://theofficelines.com/quote/03_15_3", target: "_blank", rel: null },
+      { href: "https://theofficelines.com/quote/03_15_3", target: "_blank", rel: null },
+    ]);
+    expect(mixed.filter((l) => l.href.startsWith("https://theofficelines.com/api")).length).toBeGreaterThan(0);
   });
 });

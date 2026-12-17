@@ -194,4 +194,21 @@ try {
       showToast("Link copied");
     }
   });
+
+  // Section links: each post heading's "#" (src/utils/rehype-section-links.mjs).
+  // Without JS it is a plain anchor; with it, a click copies the section's full
+  // URL and updates the address bar without the jump to the anchor.
+  for (const link of document.querySelectorAll<HTMLAnchorElement>(".blog-body a[data-section-link]")) {
+    link.addEventListener("click", async (event) => {
+      event.preventDefault();
+      const url = `${location.origin}${location.pathname}${link.hash}`;
+      history.replaceState(history.state, "", link.hash);
+      try {
+        await navigator.clipboard.writeText(url);
+        showToast("Link copied");
+      } catch {
+        // clipboard refused (permissions, insecure context): the address bar still has the link
+      }
+    });
+  }
 </script>

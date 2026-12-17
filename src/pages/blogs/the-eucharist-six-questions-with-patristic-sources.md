@@ -6,6 +6,7 @@ description: "What the early Church Fathers believed about the Lord's table, fro
 author: Nathan Tranquilla
 date: "2026/12/17"
 tags: ["Theology"]
+externalLinksInNewTab: true
 ---
 
 The Lord's table is among the apostolic traditions. I had questions about its nature, and about the Eucharist in particular, so I did a deep dive into the early Church Fathers and the churches of today. Here is what I found.
