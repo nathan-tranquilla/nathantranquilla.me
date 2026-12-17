@@ -192,11 +192,15 @@ Source: [catholicculture.org](https://www.catholicculture.org/culture/library/fa
 
 ### John Chrysostom (about 390), Homily 82 on Matthew
 
-Commenting on "shed for the remission of sins," he says the Eucharist works remission of sins, so the old rite is no longer needed.
+He reads the Last Supper against the Passover. As the Passover was kept in remembrance of the miracles in Egypt, the Eucharist is kept in remembrance of Christ, and it takes the place of the old rite. The remission of sins is his reason the old rite is no longer needed.
 
-> For if this works remission of sins, as it surely does work it, the other is now superfluous.
+> Do you see how He removes and draws them off from Jewish customs. For like as you did that, He says, in remembrance of the miracles in Egypt, so do this likewise in remembrance of me. That was shed for the preservation of the firstborn, this for the remission of the sins of the whole world. For, This, says He, is my blood, which is shed for the remission of sins. But this He said, indicating thereby, that His passion and His cross are a mystery, by this too again comforting His disciples. And like as Moses says, This shall be to you for an everlasting memorial, Exodus 12:14 so He too, in remembrance of me, until I come. Therefore also He says, With desire I have desired to eat this passover, Luke 22:15 that is, to deliver you the new rites, and to give a passover, by which I am to make you spiritual.
+>
+> And He Himself drank of it. For lest on hearing this, they should say, What then? Do we drink blood, and eat flesh? And then be perplexed (for when He began to discourse concerning these things, even at the very sayings many were offended), therefore lest they should be troubled then likewise, He first did this Himself, leading them to the calm participation of the mysteries. Therefore He Himself drank His own blood. What then must we observe that other ancient rite also? Some one may say. By no means. For on this account He said, Do this, that He might withdraw them from the other. For if this works remission of sins, as it surely does work it, the other is now superfluous.
 
 Source: [newadvent.org](https://www.newadvent.org/fathers/200182.htm) (NPNF translation)
+
+Note: The context is the new rites that supersede the Passover. Chrysostom says the old rite preserved the firstborn and the new one is for "the remission of the sins of the whole world." I still don't understand what remission means here, but this is the setting he puts it in.
 
 ### Ambrose of Milan (about 390), De Sacramentis IV.28
 
