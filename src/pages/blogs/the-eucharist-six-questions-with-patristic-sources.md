@@ -110,13 +110,19 @@ Cyril warns that the holy ointment is not just ointment. He compares it to the E
 
 Source: [newadvent.org](https://www.newadvent.org/fathers/310121.htm) (NPNF translation)
 
-### Ambrose of Milan (about 380s), On the Mysteries 9, sections 52 and 54
+### Ambrose of Milan (about 380s), On the Mysteries 9, sections 51, 52 and 54
 
-He credits the words of Christ. If Elijah's word could call down fire, and God's word made the world from nothing, then Christ's word can change the elements.
+He credits the words of Christ. First he lists times a prophet's blessing changed the nature of things: Moses' rod became a serpent, the Nile turned to blood, the sea parted, the Jordan ran backward, the rock gave water, Marah's bitter water turned sweet, and Elisha's axe head floated.
+
+Section 51:
+
+> Moses was holding a rod, he cast it down and it became a serpent. Again, he took hold of the tail of the serpent and it returned to the nature of a rod. […] The streams of Egypt were running with a pure flow of water; of a sudden from the veins of the sources blood began to burst forth, and none could drink of the river. Again, at the prophet's prayer the blood ceased, and the nature of water returned.
+
+Then he argues from the lesser to the greater. If Elijah's word could call down fire, and God's word made the world from nothing, then Christ's word can change the elements.
 
 Section 52:
 
-> But if the blessing of man had such power as to change nature, what are we to say of that divine consecration where the very words of the Lord and Saviour operate? For that sacrament which you receive is made what it is by the word of Christ. But if the word of Elijah had such power as to bring down fire from heaven, shall not the word of Christ have power to change the nature of the elements? […] Shall not the word of Christ, which was able to make out of nothing that which was not, be able to change things which already are into what they were not?
+> We observe, then, that grace has more power than nature, and yet so far we have only spoken of the grace of a prophet's blessing. But if the blessing of man had such power as to change nature, what are we to say of that divine consecration where the very words of the Lord and Saviour operate? For that sacrament which you receive is made what it is by the word of Christ. But if the word of Elijah had such power as to bring down fire from heaven, shall not the word of Christ have power to change the nature of the elements? […] Shall not the word of Christ, which was able to make out of nothing that which was not, be able to change things which already are into what they were not?
 
 Section 54:
 
