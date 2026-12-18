@@ -68,9 +68,13 @@ He argues against Gnostics that bodies nourished by the Eucharist have hope of r
 
 Source: [newadvent.org](https://www.newadvent.org/fathers/0103418.htm) (Roberts-Donaldson translation)
 
-### Cyril of Jerusalem (about 350), Catechetical Lecture 22
+### Cyril of Jerusalem (about 350), Catechetical Lecture 22 (Mystagogical 4), sections 1 and 3
 
-He tells the newly baptized to trust Christ's words over taste and sight.
+He tells the newly baptized to trust Christ's words over taste and sight. He begins with Christ's own words at the Last Supper and asks who could doubt them.
+
+> Even of itself the teaching of the Blessed Paul is sufficient to give you a full assurance concerning those Divine Mysteries, of which having been deemed worthy, ye are become of the same body and blood with Christ. […] Since then He Himself declared and said of the Bread, This is My Body, who shall dare to doubt any longer? And since He has Himself affirmed and said, This is My Blood, who shall ever hesitate, saying, that it is not His blood?
+
+Then he draws the conclusion.
 
 > Wherefore with full assurance let us partake as of the Body and Blood of Christ: for in the figure of Bread is given to thee His Body, and in the figure of Wine His Blood.
 
