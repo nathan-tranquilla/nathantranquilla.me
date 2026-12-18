@@ -216,8 +216,6 @@ He reads the Last Supper against the Passover. As the Passover was kept in remem
 
 Source: [newadvent.org](https://www.newadvent.org/fathers/200182.htm) (NPNF translation)
 
-Note: The context is the new rites that supersede the Passover. Chrysostom says the old rite preserved the firstborn and the new one is for "the remission of the sins of the whole world."
-
 ### Ambrose of Milan (about 390), De Sacramentis IV.28
 
 Since the blood is shed for the remission of sins, he says he should always receive it, because he always sins.
