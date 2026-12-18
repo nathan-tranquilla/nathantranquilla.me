@@ -390,4 +390,4 @@ Source: [christianitytoday.com](https://www.christianitytoday.com/?p=20237)
 
 I saw the Lord's table observed at the Anglican and Catholic churches I visited. I did not see it observed at about a dozen Protestant churches.
 
-*Limits.* This is a sample, not a full list, and churches often differ from their denomination's confession. I found no source showing the sermon replaced the table, and none from a church that calls itself non-denominational. Every link was opened and checked against its excerpt.
+*Limits.* This is a sample, not a full list, and churches often differ from their denomination's confession. I found no source showing the sermon replaced the table, and none from a church that calls itself non-denominational.
