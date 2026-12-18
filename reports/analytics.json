@@ -1,22 +1,27 @@
 {
-  "generatedAt": "2026-12-17T11:01:31.806Z",
+  "generatedAt": "2026-12-18T11:01:43.955Z",
   "ranges": {
     "7": {
-      "startDate": "2026-12-11",
-      "endDate": "2026-12-17",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-18",
       "posts": {
-        "i-am-a-web-developer-and-here-is-why-i-dont-use-typescript": {
-          "sessions": 1,
+        "the-eucharist-six-questions-with-patristic-sources": {
+          "sessions": 2,
           "channels": {
-            "direct": 1,
+            "direct": 0,
             "social": 0,
             "search": 0,
-            "referral": 0,
+            "referral": 2,
             "other": 0
           },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 1,
+          "sources": [
+            {
+              "source": "share",
+              "sessions": 2
+            }
+          ],
+          "shortLinkVisits": 2,
+          "views": 2,
           "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
@@ -46,8 +51,8 @@
       }
     },
     "30": {
-      "startDate": "2026-11-18",
-      "endDate": "2026-12-17",
+      "startDate": "2026-11-19",
+      "endDate": "2026-12-18",
       "posts": {
         "filling-the-test-driven-development-gap-between-figma-and-your-component": {
           "sessions": 10,
@@ -130,24 +135,24 @@
             "total": 0
           }
         },
-        "teach-claude-your-project-once-benefit-forever": {
-          "sessions": 3,
+        "the-eucharist-six-questions-with-patristic-sources": {
+          "sessions": 2,
           "channels": {
-            "direct": 2,
+            "direct": 0,
             "social": 0,
-            "search": 1,
-            "referral": 0,
+            "search": 0,
+            "referral": 2,
             "other": 0
           },
           "sources": [
             {
-              "source": "google",
-              "sessions": 1
+              "source": "share",
+              "sessions": 2
             }
           ],
-          "shortLinkVisits": 0,
-          "views": 4,
-          "engagedSecondsPerView": 14,
+          "shortLinkVisits": 2,
+          "views": 2,
+          "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -211,25 +216,6 @@
             "total": 0
           }
         },
-        "making-my-money-decisions-mechanical-with-ai-and-plain-text-accounting": {
-          "sessions": 1,
-          "channels": {
-            "direct": 1,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 1,
-          "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
         "strong-type-systems-are-required-for-a-safer-web": {
           "sessions": 1,
           "channels": {
@@ -250,6 +236,30 @@
           }
         },
         "taking-responsibility-for-your-ai-generated-code": {
+          "sessions": 1,
+          "channels": {
+            "direct": 0,
+            "social": 0,
+            "search": 1,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [
+            {
+              "source": "google",
+              "sessions": 1
+            }
+          ],
+          "shortLinkVisits": 0,
+          "views": 5,
+          "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
+        "teach-claude-your-project-once-benefit-forever": {
           "sessions": 2,
           "channels": {
             "direct": 1,
@@ -265,8 +275,8 @@
             }
           ],
           "shortLinkVisits": 0,
-          "views": 6,
-          "engagedSecondsPerView": 0,
+          "views": 3,
+          "engagedSecondsPerView": 18,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -314,8 +324,8 @@
       }
     },
     "90": {
-      "startDate": "2026-09-19",
-      "endDate": "2026-12-17",
+      "startDate": "2026-09-20",
+      "endDate": "2026-12-18",
       "posts": {
         "taking-responsibility-for-your-ai-generated-code": {
           "sessions": 37,
@@ -489,25 +499,6 @@
             "total": 0
           }
         },
-        "the-reality-of-rescript-optimization-claims": {
-          "sessions": 5,
-          "channels": {
-            "direct": 5,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 5,
-          "engagedSecondsPerView": 1,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
         "typescript-has-a-big-problem": {
           "sessions": 5,
           "channels": {
@@ -564,6 +555,25 @@
           "shortLinkVisits": 1,
           "views": 5,
           "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
+        "the-reality-of-rescript-optimization-claims": {
+          "sessions": 4,
+          "channels": {
+            "direct": 4,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 4,
+          "engagedSecondsPerView": 1,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -656,6 +666,30 @@
             "total": 0
           }
         },
+        "the-eucharist-six-questions-with-patristic-sources": {
+          "sessions": 2,
+          "channels": {
+            "direct": 0,
+            "social": 0,
+            "search": 0,
+            "referral": 2,
+            "other": 0
+          },
+          "sources": [
+            {
+              "source": "share",
+              "sessions": 2
+            }
+          ],
+          "shortLinkVisits": 2,
+          "views": 2,
+          "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
         "why-rescript-is-next-gen": {
           "sessions": 1,
           "channels": {
@@ -678,8 +712,8 @@
       }
     },
     "prev7": {
-      "startDate": "2026-12-04",
-      "endDate": "2026-12-10",
+      "startDate": "2026-12-05",
+      "endDate": "2026-12-11",
       "posts": {
         "coding-is-not-for-humans": {
           "sessions": 2,
@@ -694,25 +728,6 @@
           "shortLinkVisits": 0,
           "views": 2,
           "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "the-reality-of-rescript-optimization-claims": {
-          "sessions": 2,
-          "channels": {
-            "direct": 2,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 2,
-          "engagedSecondsPerView": 1,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -738,7 +753,7 @@
             "total": 0
           }
         },
-        "strong-type-systems-are-required-for-a-safer-web": {
+        "i-am-a-web-developer-and-here-is-why-i-dont-use-typescript": {
           "sessions": 1,
           "channels": {
             "direct": 1,
@@ -770,6 +785,25 @@
           "shortLinkVisits": 0,
           "views": 1,
           "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
+        "the-reality-of-rescript-optimization-claims": {
+          "sessions": 1,
+          "channels": {
+            "direct": 1,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 1,
+          "engagedSecondsPerView": 2,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -837,7 +871,7 @@
     },
     "all": {
       "startDate": "2015-08-14",
-      "endDate": "2026-12-17",
+      "endDate": "2026-12-18",
       "posts": {
         "i-am-a-web-developer-and-here-is-why-i-dont-use-typescript": {
           "sessions": 41,
@@ -1264,6 +1298,30 @@
           "sources": [],
           "shortLinkVisits": 0,
           "views": 5,
+          "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
+        "the-eucharist-six-questions-with-patristic-sources": {
+          "sessions": 2,
+          "channels": {
+            "direct": 0,
+            "social": 0,
+            "search": 0,
+            "referral": 2,
+            "other": 0
+          },
+          "sources": [
+            {
+              "source": "share",
+              "sessions": 2
+            }
+          ],
+          "shortLinkVisits": 2,
+          "views": 2,
           "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
