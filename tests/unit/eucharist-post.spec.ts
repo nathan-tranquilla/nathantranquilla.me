@@ -118,6 +118,7 @@ test.describe("The Eucharist post", () => {
     "But beware of supposing this to be plain ointment",
     "Moses was holding a rod, he cast it down and it became a serpent",
     "Shall not the word of Christ, which was able to make out of nothing",
+    "Why do you seek the order of nature in the Body of Christ",
     "The Holy Spirit is present and does those things which surpass reason",
     "medicine of immortality",
     "from which He bedews our blood",

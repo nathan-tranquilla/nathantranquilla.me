@@ -110,7 +110,7 @@ Cyril warns that the holy ointment is not just ointment. He compares it to the E
 
 Source: [newadvent.org](https://www.newadvent.org/fathers/310121.htm) (NPNF translation)
 
-### Ambrose of Milan (about 380s), On the Mysteries 9, sections 51, 52 and 54
+### Ambrose of Milan (about 380s), On the Mysteries 9, sections 51 to 54
 
 He credits the words of Christ. First he lists times a prophet's blessing changed the nature of things: Moses' rod became a serpent, the Nile turned to blood, the sea parted, the Jordan ran backward, the rock gave water, Marah's bitter water turned sweet, and Elisha's axe head floated.
 
@@ -123,6 +123,12 @@ Then he argues from the lesser to the greater. If Elijah's word could call down 
 Section 52:
 
 > We observe, then, that grace has more power than nature, and yet so far we have only spoken of the grace of a prophet's blessing. But if the blessing of man had such power as to change nature, what are we to say of that divine consecration where the very words of the Lord and Saviour operate? For that sacrament which you receive is made what it is by the word of Christ. But if the word of Elijah had such power as to bring down fire from heaven, shall not the word of Christ have power to change the nature of the elements? […] Shall not the word of Christ, which was able to make out of nothing that which was not, be able to change things which already are into what they were not?
+
+Then he sets argument aside and points to the Incarnation. Christ's body was born of a virgin, outside the order of nature, so the order of nature is the wrong measure for the sacrament of that body.
+
+Section 53:
+
+> But why make use of arguments? Let us use the examples He gives, and by the example of the Incarnation prove the truth of the mystery. Did the course of nature proceed as usual when the Lord Jesus was born of Mary? If we look to the usual course, a woman ordinarily conceives after connection with a man. And this body which we make is that which was born of the Virgin. Why do you seek the order of nature in the Body of Christ, seeing that the Lord Jesus Himself was born of a Virgin, not according to nature? It is the true Flesh of Christ which crucified and buried, this is then truly the Sacrament of His Body.
 
 Section 54:
 
