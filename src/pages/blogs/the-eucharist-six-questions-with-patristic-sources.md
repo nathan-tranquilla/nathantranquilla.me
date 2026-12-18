@@ -94,8 +94,6 @@ The bread from the earth is ordinary until it receives the invocation of God. Af
 
 Source: [newadvent.org](https://www.newadvent.org/fathers/0103418.htm) (Roberts-Donaldson translation)
 
-Note: The earthly and heavenly realities interest me because they mirror the nature of Christ himself. Irenaeus does not make that comparison in this passage.
-
 ### Justin Martyr (about 155), First Apology 66
 
 The food is blessed "by the prayer of His word." Justin compares it to Christ taking flesh and blood: as Christ was made flesh, so the blessed food is the flesh and blood of that same Jesus.
@@ -104,13 +102,13 @@ The food is blessed "by the prayer of His word." Justin compares it to Christ ta
 
 Source: [bkv.unifr.ch](https://bkv.unifr.ch/en/works/cpg-1073a/versions/the-first-apology-of-justin/divisions/67) (Roberts-Donaldson translation)
 
-### Cyril of Jerusalem (about 350), Mystagogical Catechesis 3, as quoted by Bishop Cosin in an NPNF editor's footnote
+### Cyril of Jerusalem (about 350), Catechetical Lecture 21 (Mystagogical 3), section 3
 
 Cyril warns that the holy ointment is not just ointment. He compares it to the Eucharist: after the invocation of the Holy Spirit, the bread is no longer ordinary bread but the body of Christ.
 
-> Take heed thou dost not think that this is a mere ointment only. For as the bread of the Eucharist after the invocation of the Holy Ghost is no longer ordinary bread, but is the body of Christ; so this holy ointment is no longer a bare common ointment after it is consecrated.
+> But beware of supposing this to be plain ointment. For as the Bread of the Eucharist, after the invocation of the Holy Ghost, is mere bread no longer, but the Body of Christ, so also this holy ointment is no more simple ointment, nor (so to say) common, after invocation, but it is Christ's gift of grace, and, by the advent of the Holy Ghost, is made fit to impart His Divine Nature.
 
-Source: [ccel.org](https://www.ccel.org/ccel/schaff/npnf207.ii.iii.vii.html) (the Cosin quotation itself does not name the lecture; a nearby line on the page is cited to "Mystag. iii. § 3")
+Source: [newadvent.org](https://www.newadvent.org/fathers/310121.htm) (NPNF translation)
 
 ### Ambrose of Milan (about 380s), On the Mysteries 9, sections 52 and 54
 
@@ -118,7 +116,7 @@ He credits the words of Christ. If Elijah's word could call down fire, and God's
 
 Section 52:
 
-> We observe, then, that grace has more power than nature, and yet so far we have only spoken of the grace of a prophet's blessing. But if the blessing of man had such power as to change nature, what are we to say of that divine consecration where the very words of the Lord and Saviour operate? For that sacrament which you receive is made what it is by the word of Christ. But if the word of Elijah had such power as to bring down fire from heaven, shall not the word of Christ have power to change the nature of the elements? You read concerning the making of the whole world: 'He spake and they were made, He commanded and they were created.' Shall not the word of Christ, which was able to make out of nothing that which was not, be able to change things which already are into what they were not? For it is not less to give a new nature to things than to change them.
+> But if the blessing of man had such power as to change nature, what are we to say of that divine consecration where the very words of the Lord and Saviour operate? For that sacrament which you receive is made what it is by the word of Christ. But if the word of Elijah had such power as to bring down fire from heaven, shall not the word of Christ have power to change the nature of the elements? […] Shall not the word of Christ, which was able to make out of nothing that which was not, be able to change things which already are into what they were not?
 
 Section 54:
 
