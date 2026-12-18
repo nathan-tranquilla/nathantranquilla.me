@@ -16,7 +16,7 @@ The Lord's table is among the apostolic traditions. I had questions about its na
 <dl data-faq>
 <div><dt>What did the early Church Fathers believe about the nature of the Eucharist: truly the body and blood of Christ, or merely a memorial?</dt> <dd>The sources I checked, from Paul to about AD 350, call it the body and blood of Christ. None describes it only as a memorial. They do not explain how. <a href="#question-1" data-faq-more aria-label="See more: Question 1">See more</a></dd></div>
 <div><dt>When and how does the bread and wine become the body and blood of Christ?</dt> <dd>The Fathers I checked tie it to a prayer or invocation in the liturgy. Before that, it is ordinary bread and wine. They do not explain how. <a href="#question-2" data-faq-more aria-label="See more: Question 2">See more</a></dd></div>
-<div><dt>What did the Fathers believe communion accomplished for them, and why was it central to worship?</dt> <dd>Eternal life and protection from death (Didache, Ignatius, Irenaeus), union with Christ (Cyril), and a tie to forgiveness of sins (Clement, Chrysostom, Ambrose). Before 200, Clement is the only explicit source on forgiveness. <a href="#question-3" data-faq-more aria-label="See more: Question 3">See more</a></dd></div>
+<div><dt>What did the Fathers believe communion accomplished for them, and why was it central to worship?</dt> <dd>Eternal life and protection from death (Didache, Ignatius, Irenaeus), union with Christ (Cyril), and a tie to remission of sins (Clement, Chrysostom, Ambrose). Before 200, Clement is the only explicit source on remission. <a href="#question-3" data-faq-more aria-label="See more: Question 3">See more</a></dd></div>
 <div><dt>Which churches today hold that the Eucharist is only a memorial, and not truly the body and blood of Christ?</dt> <dd>Several do, but not all of Protestantism. Catholics, Lutherans, Anglicans and the Reformed broadly agree that Christ is truly present, and they differ on how. Some evangelical groups affirm a spiritual presence, and one leaves the question open. <a href="#question-4" data-faq-more aria-label="See more: Question 4">See more</a></dd></div>
 <div><dt>How often did the early Church gather around the Lord’s table?</dt> <dd>The sources show a regular gathering to break bread. Acts shows daily gatherings early and a first-day-of-the-week gathering later. The Didache and Justin make it every Lord’s Day. <a href="#question-5" data-faq-more aria-label="See more: Question 5">See more</a></dd></div>
 <div><dt>Which denominations have moved from the table to the preacher and sermon as the center of the gathering?</dt> <dd>The sources show a clear drop in how often the Supper is held in Reformed, Anglican and Southern Baptist churches. None shows the sermon replacing the table, and more megachurches now hold communion at every service. <a href="#question-6" data-faq-more aria-label="See more: Question 6">See more</a></dd></div>
@@ -148,7 +148,7 @@ Source: [ccel.org](https://ccel.org/ccel/schaff/npnf209.iii.iv.iv.xiii.html) (Ch
 
 *What did the Fathers believe communion accomplished for them, and why was it central to worship?*
 
-Short answer: In the sources I checked, communion gives eternal life and protection from death (Didache, Ignatius, Irenaeus). It unites the believer to Christ (Cyril). It is also tied to forgiveness of sins (Clement, Chrysostom, Ambrose). The sources before 200 say less about forgiveness than the later ones. Clement is the only explicit one.
+Short answer: In the sources I checked, communion gives eternal life and protection from death (Didache, Ignatius, Irenaeus). It unites the believer to Christ (Cyril). It is also tied to remission of sins (Clement, Chrysostom, Ambrose). The sources before 200 say less about remission than the later ones. Clement is the only explicit one.
 
 ### Didache 10:3 (first or early second century; the date is debated)
 
@@ -337,8 +337,6 @@ Every Lord's Day the community is to gather, break bread, and give thanks, after
 > But every Lord's day do ye gather yourselves together, and break bread, and give thanksgiving after having confessed your transgressions, that your sacrifice may be pure.
 
 Source: [bkv.unifr.ch](https://bkv.unifr.ch/works/cpg-1753/versions/the-teaching-of-the-twelve-apostles/divisions/15/) (the page does not name a translator)
-
-Note: This interests me because the Orthodox Church holds confession before the liturgy. I'm not claiming the Didache describes the same practice.
 
 ### Justin Martyr (about 155), First Apology 67
 
