@@ -87,7 +87,7 @@ test.describe("The Eucharist post", () => {
     "https://men.ag.org/-/media/Men/DiscipleshipResources/16-Fundamental-Truths-revised/6-Ordances-of-the-Church---revised.pdf",
     "https://plymouthbrethren.org/node/12072",
     "https://reformedworship.org/resource/lords-supper-how-often",
-    "https://sb-web.s3-us-west-1.amazonaws.com/saddleback.com/connect/smallgroups/downloads/Celebrating+The+Lord_s+Supper+in+your+Small+Group.pdf",
+    "https://web.archive.org/web/20190922183139/https://sb-web.s3-us-west-1.amazonaws.com/saddleback.com/connect/smallgroups/downloads/Celebrating+The+Lord_s+Supper+in+your+Small+Group.pdf",
     "https://updatedworks.com/ambrose-of-milan/de-sacramentis/",
     "https://wordandway.org/2012/09/21/closed-communion-not-in-most-southern-baptist-churches/",
     "https://www.bible.com/bible/1/act.20.7",

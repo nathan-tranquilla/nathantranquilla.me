@@ -280,7 +280,7 @@ Its small-group guide treats the elements as simple symbols to remind people of 
 
 > We just observe the elements…the bread and the juice.
 
-Source: [Saddleback, Celebrating the Lord's Supper](https://sb-web.s3-us-west-1.amazonaws.com/saddleback.com/connect/smallgroups/downloads/Celebrating+The+Lord_s+Supper+in+your+Small+Group.pdf)
+Source: [Saddleback, Celebrating the Lord's Supper](https://web.archive.org/web/20190922183139/https://sb-web.s3-us-west-1.amazonaws.com/saddleback.com/connect/smallgroups/downloads/Celebrating+The+Lord_s+Supper+in+your+Small+Group.pdf) (archived copy, 2019)
 
 ### Calvary Chapel Chino Hills
 
