@@ -243,7 +243,6 @@ test.describe("quote sources", () => {
   // quote, stay plain paragraphs. (The intent listed five; the Reformed
   // churches' "Sources:" line under the PCUSA summary is a sixth.)
   const AFTER_SUMMARY = [
-    "The same section says",
     "Short answer: Several branches do",
     "The signs",
     "PCUSA page:",
@@ -320,15 +319,7 @@ test.describe("quote sources", () => {
   // The link names the document, not the website; the site follows as plain
   // text, its hostname without "www.". A few sources have no document title
   // in the post yet, so their link is still the hostname (PENDING_TITLES).
-  const PENDING_TITLES = [
-    "mbcpathway.com",
-    "centerforbaptistrenewal.com",
-    "plymouthbrethren.org",
-    "anabaptistworld.org",
-    "calvarycch.org",
-    "eaglebrookchurch.com",
-    "christianitytoday.com",
-  ];
+  const PENDING_TITLES: string[] = [];
 
   test("a caption links the document and names the site in plain text", async ({ page }) => {
     await page.goto(URL);

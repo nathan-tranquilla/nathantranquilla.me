@@ -217,8 +217,6 @@ Source: Cyril of Jerusalem, [*Catechetical Lecture* 22 (Mystagogical 4), section
 
 The same section says "we became partakers of the divine nature."
 
-Source: [catholicculture.org](https://www.catholicculture.org/culture/library/fathers/view.cfm?recnum=2430) (NPNF translation)
-
 ### John Chrysostom (about 390), Homily 82 on Matthew
 
 He reads the Last Supper against the Passover. As the Passover was kept in remembrance of the miracles in Egypt, the Eucharist is kept in remembrance of Christ, and it takes the place of the old rite. The remission of sins is his reason the old rite is no longer needed.
@@ -251,7 +249,7 @@ Their 2000 confession calls the Supper a symbolic ordinance.
 
 > a symbolic act of obedience through which believers memorialize the death of Jesus.
 
-Source: Southern Baptists, [mbcpathway.com](https://mbcpathway.com/?p=44815) (a commentary quoting Article VII of the Baptist Faith & Message 2000)
+Source: Southern Baptists, [*BFM Article VII: Baptism, Lord's Supper*](https://mbcpathway.com/?p=44815) (a commentary quoting Article VII of the Baptist Faith & Message 2000, mbcpathway.com)
 
 ### General Baptists (early, 1600s)
 
@@ -259,7 +257,7 @@ A Baptist renewal essay describes the theologian Thomas Grantham as a memorialis
 
 > Grantham was primarily a memorialist who usually discussed the ordinances in terms of ecclesiology.
 
-Source: General Baptists, [centerforbaptistrenewal.com](https://centerforbaptistrenewal.com/blog/2024/7/11/thomas-granthams-robust-memorialism)
+Source: General Baptists, [*Thomas Grantham's Robust Memorialism*](https://centerforbaptistrenewal.com/blog/2024/7/11/thomas-granthams-robust-memorialism) (centerforbaptistrenewal.com)
 
 ### Plymouth Brethren
 
@@ -267,7 +265,7 @@ A Brethren site says the Lord intended the Supper as a memorial of Himself.
 
 > intended the Lord's Supper to be a memorial of Himself.
 
-Source: Plymouth Brethren, [plymouthbrethren.org](https://plymouthbrethren.org/node/12072)
+Source: Plymouth Brethren, [*The Marks of a Healthy, Scriptural Assembly: The Breaking of Bread*](https://plymouthbrethren.org/node/12072) (plymouthbrethren.org)
 
 ### Pentecostals (Assemblies of God)
 
@@ -283,11 +281,11 @@ Their confession calls it a sign, but also says it re-presents Christ's presence
 
 > The Lord's Supper is a sign by which the church thankfully remembers.
 
-Source: Mennonites, [anabaptistworld.org](https://anabaptistworld.org/confession-faith-roundtable-lords-supper/)
+Source: Mennonites, [*Confession of Faith roundtable: Lord's Supper*](https://anabaptistworld.org/confession-faith-roundtable-lords-supper/) (anabaptistworld.org)
 
 > The supper re-presents the presence of the risen Christ in the church.
 
-Source: Mennonites, [anabaptistworld.org](https://anabaptistworld.org/confession-faith-roundtable-lords-supper/)
+Source: Mennonites, [*Confession of Faith roundtable: Lord's Supper*](https://anabaptistworld.org/confession-faith-roundtable-lords-supper/) (anabaptistworld.org)
 
 ### Saddleback Church (a large evangelical church)
 
@@ -303,7 +301,7 @@ It calls communion a memorial and says the bread and cup symbolize Christ's body
 
 > The bread symbolizes Christ's body, which was beaten and broken for us
 
-Source: Calvary Chapel Chino Hills, [calvarycch.org](https://calvarycch.org/what-we-believe/communion/)
+Source: Calvary Chapel Chino Hills, [*What We Believe: Communion*](https://calvarycch.org/what-we-believe/communion/) (calvarycch.org)
 
 ### Eagle Brook Church (not pure memorialism)
 
@@ -311,7 +309,7 @@ It affirms a spiritual presence and rejects the view that the elements physicall
 
 > Christ is spiritually, but not physically present in the bread and juice.
 
-Source: Eagle Brook Church, [eaglebrookchurch.com](https://www.eaglebrookchurch.com/questions-about-communion/)
+Source: Eagle Brook Church, [*Questions About Communion*](https://www.eaglebrookchurch.com/questions-about-communion/) (eaglebrookchurch.com)
 
 ### Evangelical Free Church of America (EFCA)
 
@@ -403,7 +401,7 @@ A Leadership Network and Hartford Institute survey found 57% of megachurches too
 
 > More megachurches took Communion during every worship service in 2015.
 
-Source: [christianitytoday.com](https://www.christianitytoday.com/?p=20237)
+Source: Christianity Today, [*Researchers Reveal Recent Shifts Among American Megachurches*](https://www.christianitytoday.com/?p=20237) (christianitytoday.com)
 
 ### Observation (Fredericton)
 
