@@ -2,10 +2,20 @@
 // `quoteSources: true` in its frontmatter, and a Theology post opts out with
 // `quoteSources: false`. Where it is on, a block quote and the "Source:" (or
 // "Sources:") paragraph written straight after it become one figure, so the
-// source reads inside the quote. The figure itself
-// (caption, Share button, share text, quote_version) is built by the UI
-// library, src/components/ui/quote.mjs, which Quote.astro also uses, so a
-// markdown quote and a hand-built one are the same markup.
+// source reads inside the quote. In a post, write:
+//
+//   > Even of itself the teaching of the Blessed Paul is sufficient…
+//
+//   Source: Cyril of Jerusalem, [*Catechetical Lecture* 22, section 1](https://…) (Church translation, catholicculture.org)
+//
+// The author is optional; the link is required (Share sends its URL); the
+// closing parenthetical shows on the page and is left out of the shared
+// citation. A hand-built page uses src/components/ui/Quote.astro instead;
+// the guide on /ui shows both.
+//
+// The figure itself (caption, Share button, share text, quote_version) is
+// built by the UI library, src/components/ui/quote.mjs, which Quote.astro
+// also uses, so a markdown quote and a hand-built one are the same markup.
 //
 // The label is only the pairing marker in the markdown; it is stripped, so
 // the caption is the citation alone. A Source paragraph that follows anything

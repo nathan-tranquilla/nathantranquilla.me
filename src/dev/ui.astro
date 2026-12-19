@@ -11,6 +11,8 @@ import PostMeta from "../components/ui/PostMeta.astro";
 import PostEntry from "../components/ui/PostEntry.astro";
 import FilterRow from "../components/ui/FilterRow.astro";
 import FilterBar from "../components/ui/FilterBar.astro";
+import Quote from "../components/ui/Quote.astro";
+import SectionHeading from "../components/ui/SectionHeading.astro";
 import "../components/ui/prose.css";
 import { getPosts } from "../utils/posts";
 import { tagCounts } from "../utils/tags";
@@ -23,6 +25,26 @@ const samplePost = {
   frontmatter: { title: "A Sample Post Title", author: "Nathan Tranquilla", date: "2026/10/01", tags: ["AI", "Finance"], hash: "uidemo" },
   rawContent: () => "A made-up post. ".repeat(400),
 };
+
+// The quote guide's examples, shown as code.
+const quoteMarkdown = `> Even of itself the teaching of the Blessed Paul is sufficient
+> to give you a full assurance concerning those Divine Mysteries.
+
+Source: Cyril of Jerusalem, [*Catechetical Lecture* 22 (Mystagogical 4), section 1](https://www.catholicculture.org/culture/library/fathers/view.cfm?recnum=2430) (Church translation, catholicculture.org)`;
+
+const quoteAstro = `<SectionHeading level={2}>Question 1</SectionHeading>
+<SectionHeading level={3} id="cyril-lecture-22">Cyril of Jerusalem, Lecture 22</SectionHeading>
+
+<Quote
+  author="Cyril of Jerusalem"
+  work="Catechetical Lecture"
+  section="22 (Mystagogical 4), section 1"
+  href="https://www.catholicculture.org/culture/library/fathers/view.cfm?recnum=2430"
+  note="Church translation, catholicculture.org"
+>
+  Even of itself the teaching of the Blessed Paul is sufficient to give you
+  a full assurance concerning those Divine Mysteries.
+</Quote>`;
 
 const surfaces = [
   { variant: "primary", surface: "bg-[var(--bg-primary)]", note: "Default. On paper and the page ground." },
@@ -177,6 +199,48 @@ const surfaces = [
               </section>
             </article>
           </div>
+        </div>
+      </section>
+
+      <section class="mt-12" data-ui-section="quote">
+        <h2 class="mb-2 font-serif text-2xl text-[var(--text-primary)]">Quote and SectionHeading</h2>
+        <p class="mb-4 font-mono text-xs text-[var(--text-muted)]">
+          Quote.astro and SectionHeading.astro, outside the post wrappers, as on a hand-built page. A markdown post
+          renders the same markup (quote.mjs, rehype-quote-sources.mjs, rehype-section-links.mjs). Share copies on
+          desktop; a heading click copies its section link.
+        </p>
+        <div class="border border-[var(--border-primary)] px-4 py-8 md:px-6">
+          <SectionHeading level={2} id="ui-section-heading-h2">A section heading (h2)</SectionHeading>
+          <Quote
+            author="Cyril of Jerusalem"
+            work="Catechetical Lecture"
+            section="22 (Mystagogical 4), section 1"
+            href="https://www.catholicculture.org/culture/library/fathers/view.cfm?recnum=2430"
+            note="Church translation, catholicculture.org"
+          >
+            Even of itself the teaching of the Blessed Paul is sufficient to give you a full assurance concerning those Divine Mysteries.
+          </Quote>
+          <SectionHeading level={3} id="ui-section-heading-h3">A source heading (h3)</SectionHeading>
+          <Quote work="Didache" section="10:3" href="https://bkv.unifr.ch/works/cpg-1753/versions/the-teaching-of-the-twelve-apostles/divisions/11">
+            but to us Thou didst freely give spiritual food and drink and life eternal through Thy Servant.
+          </Quote>
+        </div>
+
+        <div data-ui-guide="quote" class="mt-6 font-mono text-xs leading-relaxed text-[var(--text-secondary)]">
+          <h3 class="mb-2 font-mono text-sm font-semibold text-[var(--text-primary)]">How to write a quote in a post</h3>
+          <p class="mb-2">
+            In a markdown post tagged Theology, write the quote as a block quote, and the very next paragraph as a
+            "Source: " line. Any other post opts in with <code>quoteSources: true</code> in its frontmatter; a
+            Theology post opts out with <code>quoteSources: false</code>.
+          </p>
+          <pre class="mb-2 overflow-x-auto border border-[var(--border-primary)] p-3 whitespace-pre-wrap">{quoteMarkdown}</pre>
+          <ul class="mb-4 list-disc pl-5">
+            <li>The author is optional (an anonymous work starts with the link). The link is required: Share sends its URL.</li>
+            <li>The closing parenthetical (translation, host) shows on the page and is left out of the shared citation.</li>
+            <li>Every ## and ### heading in a post becomes a section link by itself.</li>
+          </ul>
+          <p class="mb-2">On a hand-built page, use the components; the markup, look and Share behaviour are the same.</p>
+          <pre class="overflow-x-auto border border-[var(--border-primary)] p-3">{quoteAstro}</pre>
         </div>
       </section>
 
