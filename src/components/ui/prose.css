@@ -43,7 +43,7 @@
 
 /* Headings. An h2 opens a section: the display face, and a hairline rule
    above in the scheme's rule colour, with room before it. */
-.blog-post article h2 {
+:is(.blog-post article h2, h2:has(> a[data-section-link])) {
   margin-top: 3.5rem;
   margin-bottom: 1rem;
   padding-top: 1.25rem;
@@ -55,7 +55,7 @@
   line-height: 1.25;
 }
 
-.blog-post article h3 {
+:is(.blog-post article h3, h3:has(> a[data-section-link])) {
   margin-top: 2rem;
   margin-bottom: 1rem;
   color: var(--text-primary);
@@ -65,17 +65,17 @@
 }
 
 @media (min-width: 768px) {
-  .blog-post article h2 {
+  :is(.blog-post article h2, h2:has(> a[data-section-link])) {
     font-size: 1.875rem;
   }
 
-  .blog-post article h3 {
+  :is(.blog-post article h3, h3:has(> a[data-section-link])) {
     font-size: 1.25rem;
   }
 }
 
 /* Paragraphs */
-.blog-body p {
+:is(.blog-body, [data-quote]) p {
   margin-top: 1.5rem;
   margin-bottom: 1.5rem;
   line-height: 1.8;
@@ -187,7 +187,7 @@
 }
 
 /* Blockquotes: a hairline rule and the reading serif. Square, flat. */
-.blog-post article blockquote {
+:is(.blog-post article, [data-quote]) blockquote {
   margin: 2rem 0;
   padding: 0.25rem 0 0.25rem 1.25rem;
   border-left: 3px solid var(--border-primary);
@@ -200,19 +200,19 @@
    from the blockquote to the figure around it, so the caption sits inside the
    rule too, smaller, in mono (chrome). Overrides the image figcaption below,
    which is centred and italic. Unwrapped quotes keep the look above. */
-.blog-post article figure[data-quote] {
+:is(.blog-post article, body) figure[data-quote] {
   margin: 2rem 0;
   padding: 0.25rem 0 0.25rem 1.25rem;
   border-left: 3px solid var(--border-primary);
 }
 
-.blog-post article figure[data-quote] > blockquote {
+:is(.blog-post article, body) figure[data-quote] > blockquote {
   margin: 0;
   padding: 0;
   border-left: 0;
 }
 
-.blog-post article figure[data-quote] > figcaption {
+:is(.blog-post article, body) figure[data-quote] > figcaption {
   margin: 0.25rem 0 0.75rem;
   font-family: var(--font-mono);
   font-size: 0.75rem;
@@ -229,7 +229,7 @@
    pointer can hover, it waits for the quote to be hovered or the button to
    take keyboard focus. A library control: it carries data-ui="quote-share"
    and is demoed on /ui. */
-.blog-post article figure[data-quote] button[data-quote-share] {
+:is(.blog-post article, body) figure[data-quote] button[data-quote-share] {
   /* One underline under the word and its icon: a bottom border on the
      button, since a text decoration stops at the word. */
   display: inline-flex;
@@ -253,44 +253,44 @@
 
 /* The share icon after the word (Lucide's square-arrow-out-up-right, ISC), a
    cap high on the baseline, as the post's own Share button draws its arrow. */
-.blog-post article figure[data-quote] button[data-quote-share] svg {
+:is(.blog-post article, body) figure[data-quote] button[data-quote-share] svg {
   display: inline-block;
   width: 1cap;
   height: 1cap;
 }
 
-.blog-post article figure[data-quote] button[data-quote-share][hidden] {
+:is(.blog-post article, body) figure[data-quote] button[data-quote-share][hidden] {
   display: none;
 }
 
-.blog-post article figure[data-quote] button[data-quote-share]:hover {
+:is(.blog-post article, body) figure[data-quote] button[data-quote-share]:hover {
   color: var(--accent-strong);
 }
 
-.blog-post article figure[data-quote] button[data-quote-share]:focus-visible {
+:is(.blog-post article, body) figure[data-quote] button[data-quote-share]:focus-visible {
   outline: 2px solid var(--accent-strong);
   outline-offset: 2px;
 }
 
 @media (hover: hover) and (min-width: 768px) {
-  .blog-post article figure[data-quote] button[data-quote-share] {
+  :is(.blog-post article, body) figure[data-quote] button[data-quote-share] {
     opacity: 0;
   }
 
-  .blog-post article figure[data-quote]:hover button[data-quote-share],
-  .blog-post article figure[data-quote] button[data-quote-share]:focus-visible {
+  :is(.blog-post article, body) figure[data-quote]:hover button[data-quote-share],
+  :is(.blog-post article, body) figure[data-quote] button[data-quote-share]:focus-visible {
     opacity: 1;
   }
 }
 
-.blog-body blockquote p {
+:is(.blog-body, [data-quote]) blockquote p {
   margin: 0.75rem 0;
   color: inherit;
 }
 
 /* Links. A UI-library button is a control, not prose, so it opts out, and so
    does a heading's section link (below). */
-.blog-body a:not([data-ui="button"], [data-section-link]) {
+:is(.blog-body, [data-quote]) a:not([data-ui="button"], [data-section-link]) {
   color: var(--accent-strong);
   text-decoration: underline;
   text-decoration-color: var(--text-accent);
@@ -301,7 +301,7 @@
   overflow-wrap: anywhere;
 }
 
-.blog-body a:not([data-ui="button"], [data-section-link]):hover {
+:is(.blog-body, [data-quote]) a:not([data-ui="button"], [data-section-link]):hover {
   color: var(--text-accent-hover);
   text-decoration-color: var(--accent-strong);
 }
@@ -313,7 +313,7 @@
    at the heading's size: on a phone it is always there, faint, as the tap
    hint; where a pointer can hover, it and an underline wait for the heading
    to be hovered or the link to take keyboard focus. */
-.blog-body a[data-section-link] {
+:is(.blog-body, h2, h3) a[data-section-link] {
   display: block;
   color: inherit;
   text-decoration: none;
@@ -321,7 +321,7 @@
   text-decoration-thickness: 1px;
 }
 
-.blog-body a[data-section-link]::after {
+:is(.blog-body, h2, h3) a[data-section-link]::after {
   content: "#";
   /* empty alt text: the link's accessible name stays the heading's words */
   content: "#" / "";
@@ -335,30 +335,31 @@
   transition: opacity 0.15s ease;
 }
 
-.blog-body a[data-section-link]:focus-visible {
+:is(.blog-body, h2, h3) a[data-section-link]:focus-visible {
   outline: 2px solid var(--accent-strong);
   outline-offset: 4px;
 }
 
 @media (hover: hover) and (min-width: 768px) {
-  .blog-body a[data-section-link]::after {
+  :is(.blog-body, h2, h3) a[data-section-link]::after {
     opacity: 0;
   }
 
-  .blog-body :is(h2, h3):hover > a[data-section-link],
-  .blog-body a[data-section-link]:focus-visible {
+  :is(.blog-body, body) :is(h2, h3):hover > a[data-section-link],
+  :is(.blog-body, h2, h3) a[data-section-link]:focus-visible {
     text-decoration-line: underline;
   }
 
-  .blog-body :is(h2, h3):hover > a[data-section-link]::after,
-  .blog-body a[data-section-link]:focus-visible::after {
+  :is(.blog-body, body) :is(h2, h3):hover > a[data-section-link]::after,
+  :is(.blog-body, h2, h3) a[data-section-link]:focus-visible::after {
     opacity: 1;
   }
 }
 
 /* Opening a section URL lands with the heading clear of the sticky header. */
 .blog-body h2[id],
-.blog-body h3[id] {
+.blog-body h3[id],
+:is(h2, h3):has(> a[data-section-link]) {
   scroll-margin-top: calc(var(--nav-height) + 1rem);
 }
 
@@ -374,7 +375,7 @@
 }
 
 /* Figcaptions */
-.blog-post article figcaption {
+:is(.blog-post article, [data-quote]) figcaption {
   font-size: 0.875rem;
   color: var(--text-muted);
   font-style: italic;

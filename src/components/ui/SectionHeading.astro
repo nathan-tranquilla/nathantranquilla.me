@@ -1,0 +1,40 @@
+---
+// UI library: SectionHeading. An h2 or h3 that is wholly a link to itself, so
+// a reader can copy a link to the section by clicking or tapping it. The same
+// markup, look and behaviour as a ## or ### heading in a markdown post: the id
+// comes from Astro's own heading-id function and the link from the same
+// rehype-autolink-headings setup (src/utils/rehype-section-links.mjs).
+//
+//   <SectionHeading level={2}>Question 1</SectionHeading>
+//   <SectionHeading level={3} id="cyprian-epistle-39">Cyprian, Epistle 39</SectionHeading>
+//
+// Without an id the slug of the text is used, as markdown does. Two headings
+// with the same text on one page need an explicit id to keep them apart.
+import { toHtml } from "hast-util-to-html";
+import { rehypeHeadingIds } from "@astrojs/markdown-remark";
+import { sectionLinks } from "../../utils/rehype-section-links.mjs";
+import { fromSlot } from "./quote.mjs";
+import "./prose.css";
+
+export interface Props {
+  /** 2 for a section, 3 for a source within it. */
+  level: 2 | 3;
+  /** The fragment id; defaults to the slug of the heading text. */
+  id?: string;
+}
+const { level, id } = Astro.props;
+
+const slot = fromSlot(((await Astro.slots.render("default")) ?? "").trim());
+const heading = { type: "element", tagName: `h${level}`, properties: id ? { id } : {}, children: slot.children };
+const tree = { type: "root", children: [heading] } as any;
+const file = { data: {}, history: [] } as any;
+rehypeHeadingIds()(tree, file);
+sectionLinks()(tree, file);
+const html = toHtml(tree, { allowDangerousHtml: true });
+---
+
+<Fragment set:html={html} />
+
+<script>
+  import "./share";
+</script>

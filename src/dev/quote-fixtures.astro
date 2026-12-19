@@ -1,0 +1,66 @@
+---
+// Test fixtures for Quote and SectionHeading (tests/unit/ui-quote.spec.ts).
+// Dev only, like /ui: astro.config.mjs injects it under `astro dev` and
+// nowhere else, and the markdown it imports lives in src/dev/fixtures/, which
+// is not a route. The same quotes and headings are rendered from markdown,
+// inside the wrappers a post uses, and from the components, outside them, as
+// a hand-built page would.
+import "../styles/global.css";
+import "../components/ui/prose.css";
+import Quote from "../components/ui/Quote.astro";
+import SectionHeading from "../components/ui/SectionHeading.astro";
+import { Content as Drift } from "./fixtures/drift.md";
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Quote fixtures</title>
+  </head>
+  <body>
+    <main class="mx-auto w-full max-w-[900px] px-4 py-12">
+      <div data-fixture="markdown" class="blog-post font-sans">
+        <article>
+          <section class="blog-body">
+            <Drift />
+          </section>
+        </article>
+      </div>
+
+      <div data-fixture="component" class="font-sans">
+        <SectionHeading level={2}>The cup of blessing</SectionHeading>
+        <Quote
+          author="Cyril of Jerusalem"
+          work="Catechetical Lecture"
+          section="22 (Mystagogical 4), section 1"
+          href="https://www.catholicculture.org/culture/library/fathers/view.cfm?recnum=2430"
+          note="Church translation, catholicculture.org"
+        >
+          Even of itself the teaching of the Blessed Paul is sufficient to give you a full assurance concerning those Divine Mysteries.
+        </Quote>
+        <SectionHeading level={3}>A second quote</SectionHeading>
+        <Quote work="Didache" section="10:3" href="https://bkv.unifr.ch/works/cpg-1753/versions/the-teaching-of-the-twelve-apostles/divisions/11">
+          but to us Thou didst freely give spiritual food and drink and life eternal through Thy Servant.
+        </Quote>
+        <SectionHeading level={3}>Two paragraphs</SectionHeading>
+        <Quote
+          author="Ambrose of Milan"
+          work="On the Mysteries"
+          section="9.51"
+          href="https://biblehub.com/library/ambrose/works_and_letters_of_st_ambrose/chapter_ix_in_order_that.htm"
+          note="Schaff translation, biblehub.com"
+        >
+          <p>Moses was holding a rod, he cast it down and it became a <em>serpent</em>.</p>
+          <p>Again, at the prophet’s prayer the blood ceased.</p>
+        </Quote>
+      </div>
+
+      <div data-fixture="explicit-id" class="font-sans">
+        <SectionHeading level={3} id="my-own-id">Same words, own id</SectionHeading>
+      </div>
+    </main>
+  </body>
+</html>

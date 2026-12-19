@@ -43,15 +43,17 @@ const shortLinks = new Set(
     .map((hash) => `https://nathantranquilla.me/${hash}/`)
 );
 
-// Dev-only pages: the UI library showcase (/ui) and post analytics
-// (/analytics). They exist under `astro dev` (and so under the test suite,
-// which runs against the dev server) and never in a build.
+// Dev-only pages: the UI library showcase (/ui), its test fixtures
+// (/ui/quote-fixtures) and post analytics (/analytics). They exist under
+// `astro dev` (and so under the test suite, which runs against the dev
+// server) and never in a build.
 const devPages = {
   name: "dev-pages",
   hooks: {
     "astro:config:setup": ({ command, injectRoute }) => {
       if (command !== "dev") return;
       injectRoute({ pattern: "/ui", entrypoint: "./src/dev/ui.astro" });
+      injectRoute({ pattern: "/ui/quote-fixtures", entrypoint: "./src/dev/quote-fixtures.astro" });
       injectRoute({ pattern: "/analytics/[...data]", entrypoint: "./src/dev/analytics.astro" });
     },
   },

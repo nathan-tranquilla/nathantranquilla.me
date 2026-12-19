@@ -30,6 +30,22 @@
 // data-quote-version is the first 8 hex chars of SHA-256 of those exact
 // bytes, sent to analytics in place of the words themselves.
 import { createHash } from "node:crypto";
+import { fromHtml } from "hast-util-from-html";
+
+// A component's rendered slot as a hast fragment, for Quote.astro and
+// SectionHeading.astro. Under `astro dev` Astro marks slotted elements with
+// data-astro-source-* attributes, which markdown never has; they are dropped.
+export const fromSlot = (html) => {
+  const tree = fromHtml(html ?? "", { fragment: true });
+  const strip = (node) => {
+    if (node.properties) {
+      for (const key of Object.keys(node.properties)) if (key.startsWith("dataAstroSource")) delete node.properties[key];
+    }
+    (node.children ?? []).forEach(strip);
+  };
+  strip(tree);
+  return tree;
+};
 
 export const isElement = (node, tag) => node?.type === "element" && node.tagName === tag;
 

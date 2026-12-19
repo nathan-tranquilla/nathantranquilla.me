@@ -1,0 +1,77 @@
+---
+// UI library: Quote. A quote with its source, and a Share button that sends
+// the quote, its citation and the source's URL. The same markup, look and
+// behaviour as a quote in a markdown post, because both are built by
+// quote.mjs:
+//
+//   <Quote author="Cyril of Jerusalem" work="Catechetical Lecture"
+//          section="22 (Mystagogical 4), section 1"
+//          href="https://www.catholicculture.org/…"
+//          note="Church translation, catholicculture.org">
+//     Even of itself the teaching of the Blessed Paul is sufficient…
+//   </Quote>
+//
+// renders the caption "Author, <a><em>Work</em> section</a> (note)". The
+// slot is the quote: plain text for one paragraph, or <p> elements for
+// several. The note (translation, host) shows in the caption but is left out
+// of the shared citation.
+//
+// In a markdown post, write it as a block quote followed straight away by a
+// "Source:" line; see the guide on /ui and src/utils/rehype-quote-sources.mjs.
+import { toHtml } from "hast-util-to-html";
+import { fromSlot, quoteFigure } from "./quote.mjs";
+import { leavesSite } from "../../utils/rehype-external-links-new-tab.mjs";
+import "./prose.css";
+
+export interface Props {
+  /** Who wrote it, e.g. "Cyril of Jerusalem". Omit for an anonymous work. */
+  author?: string;
+  /** The work's title, set in italics, e.g. "Catechetical Lecture". */
+  work: string;
+  /** Where in the work, after the title, e.g. "22, section 1". */
+  section?: string;
+  /** The source's URL; the Share message sends it. */
+  href: string;
+  /** Translation and host, e.g. "Schaff translation, ccel.org". Shown, not shared. */
+  note?: string;
+}
+const { author, work, section, href, note } = Astro.props;
+
+const text = (value: string) => ({ type: "text", value });
+const el = (tagName: string, properties: Record<string, unknown>, children: unknown[]) => ({
+  type: "element",
+  tagName,
+  properties,
+  children,
+});
+
+// The quote, as markdown writes a block quote: one <p> per paragraph, each on
+// its own line.
+const slot = fromSlot(await Astro.slots.render("default"));
+const blocks = slot.children.filter((c: any) => c.type === "element" && c.tagName === "p");
+const trim = (children: any[]) => {
+  const out = [...children];
+  if (out[0]?.type === "text") out[0] = text(out[0].value.replace(/^\s+/, ""));
+  const last = out.length - 1;
+  if (out[last]?.type === "text") out[last] = text(out[last].value.replace(/\s+$/, ""));
+  return out.filter((c) => c.type !== "text" || c.value);
+};
+const paragraphs = (blocks.length ? blocks : [el("p", {}, slot.children)]).map((p: any) => el("p", {}, trim(p.children)));
+const blockquote = el("blockquote", {}, [text("\n"), ...paragraphs.flatMap((p: any) => [p, text("\n")])]);
+
+// The caption, as markdown writes "Author, [*Work* section](href) (note)".
+const link = el(
+  "a",
+  leavesSite(href) ? { href, target: "_blank", rel: ["noopener", "noreferrer"] } : { href },
+  [el("em", {}, [text(work)]), ...(section ? [text(` ${section}`)] : [])]
+);
+const caption = [...(author ? [text(`${author}, `)] : []), link, ...(note ? [text(` (${note})`)] : [])];
+
+const html = toHtml(quoteFigure(blockquote, caption) as any, { allowDangerousHtml: true });
+---
+
+<Fragment set:html={html} />
+
+<script>
+  import "./share";
+</script>

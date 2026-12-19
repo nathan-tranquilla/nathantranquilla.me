@@ -11,14 +11,20 @@
 // look is in src/components/ui/prose.css.
 import rehypeAutolinkHeadings from "rehype-autolink-headings";
 
-const isPost = (file) => /[\\/]src[\\/]pages[\\/]blogs[\\/]/.test(file.path ?? file.history?.[0] ?? "");
+// Posts, and the dev-only test fixtures that stand in for one (src/dev/fixtures/).
+const isPost = (file) => /[\\/]src[\\/](pages[\\/]blogs|dev[\\/]fixtures)[\\/]/.test(file.path ?? file.history?.[0] ?? "");
 
-export default function rehypeSectionLinks() {
-  const autolink = rehypeAutolinkHeadings({
+// Turns every h2 and h3 in a hast tree into a link to itself. Also used by
+// src/components/ui/SectionHeading.astro, so a hand-built heading is the same.
+export const sectionLinks = () =>
+  rehypeAutolinkHeadings({
     behavior: "wrap",
     test: ["h2", "h3"],
     properties: { dataSectionLink: "" },
   });
+
+export default function rehypeSectionLinks() {
+  const autolink = sectionLinks();
   return (tree, file) => {
     if (isPost(file)) autolink(tree, file);
   };

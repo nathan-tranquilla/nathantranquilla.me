@@ -5,7 +5,8 @@
 // nathantranquilla.me are left alone, and so is every post without the flag.
 const SITE_HOST = "nathantranquilla.me";
 
-const leavesSite = (href) => {
+// Also used by Quote.astro, so a hand-built quote's source opens the same way.
+export const leavesSite = (href) => {
   if (typeof href !== "string" || !/^https?:\/\//i.test(href)) return false;
   try {
     return new URL(href).hostname.replace(/^www\./, "") !== SITE_HOST;
