@@ -8,9 +8,9 @@ taking-responsibility-for-your-ai-generated-code  (37 sessions)
     3%  Organic Search       1   google 1
     3%  Organic Video        1   youtube.com 1
 
-filling-the-test-driven-development-gap-between-figma-and-your-component  (14 sessions)
-   71%  Direct              10   (direct) 10
-   29%  Organic Search       4   google 4
+filling-the-test-driven-development-gap-between-figma-and-your-component  (15 sessions)
+   73%  Direct              11   (direct) 11
+   27%  Organic Search       4   google 4
 
 why-every-desk-job-is-becoming-an-ai-apprenticeship  (11 sessions)
   100%  Direct              11   (direct) 11
@@ -29,9 +29,6 @@ i-am-a-web-developer-and-here-is-why-i-dont-use-typescript  (5 sessions)
 making-my-money-decisions-mechanical-with-ai-and-plain-text-accounting  (5 sessions)
   100%  Direct               5   (direct) 5
 
-the-reality-of-rescript-optimization-claims  (5 sessions)
-  100%  Direct               5   (direct) 5
-
 typescript-has-a-big-problem  (5 sessions)
   100%  Direct               5   (direct) 5
 
@@ -44,6 +41,9 @@ when-two-ai-pipelines-meet--turning-curated-data-into-a-daily-api  (5 sessions)
    20%  Organic Social       1   t.co 1
 
 ai-powered-video-curation-from-naive-search-to-confident-matches  (4 sessions)
+  100%  Direct               4   (direct) 4
+
+the-reality-of-rescript-optimization-claims  (4 sessions)
   100%  Direct               4   (direct) 4
 
 5-ways-rescript-fixes-typescript  (3 sessions)

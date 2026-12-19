@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-18T11:01:43.955Z",
+  "generatedAt": "2026-12-19T11:01:53.093Z",
   "ranges": {
     "7": {
-      "startDate": "2026-12-12",
-      "endDate": "2026-12-18",
+      "startDate": "2026-12-13",
+      "endDate": "2026-12-19",
       "posts": {
         "the-eucharist-six-questions-with-patristic-sources": {
           "sessions": 2,
@@ -21,7 +21,26 @@
             }
           ],
           "shortLinkVisits": 2,
-          "views": 2,
+          "views": 3,
+          "engagedSecondsPerView": 51,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
+        "filling-the-test-driven-development-gap-between-figma-and-your-component": {
+          "sessions": 1,
+          "channels": {
+            "direct": 1,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 1,
           "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
@@ -51,13 +70,13 @@
       }
     },
     "30": {
-      "startDate": "2026-11-19",
-      "endDate": "2026-12-18",
+      "startDate": "2026-11-20",
+      "endDate": "2026-12-19",
       "posts": {
         "filling-the-test-driven-development-gap-between-figma-and-your-component": {
-          "sessions": 10,
+          "sessions": 11,
           "channels": {
-            "direct": 6,
+            "direct": 7,
             "social": 0,
             "search": 4,
             "referral": 0,
@@ -70,7 +89,7 @@
             }
           ],
           "shortLinkVisits": 0,
-          "views": 12,
+          "views": 13,
           "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
@@ -151,8 +170,8 @@
             }
           ],
           "shortLinkVisits": 2,
-          "views": 2,
-          "engagedSecondsPerView": 0,
+          "views": 3,
+          "engagedSecondsPerView": 51,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -324,8 +343,8 @@
       }
     },
     "90": {
-      "startDate": "2026-09-20",
-      "endDate": "2026-12-18",
+      "startDate": "2026-09-21",
+      "endDate": "2026-12-19",
       "posts": {
         "taking-responsibility-for-your-ai-generated-code": {
           "sessions": 37,
@@ -371,29 +390,10 @@
             "total": 2
           }
         },
-        "why-every-desk-job-is-becoming-an-ai-apprenticeship": {
-          "sessions": 11,
+        "filling-the-test-driven-development-gap-between-figma-and-your-component": {
+          "sessions": 15,
           "channels": {
             "direct": 11,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 11,
-          "engagedSecondsPerView": 3,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "filling-the-test-driven-development-gap-between-figma-and-your-component": {
-          "sessions": 14,
-          "channels": {
-            "direct": 10,
             "social": 0,
             "search": 4,
             "referral": 0,
@@ -406,7 +406,26 @@
             }
           ],
           "shortLinkVisits": 0,
-          "views": 17,
+          "views": 18,
+          "engagedSecondsPerView": 3,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
+        "why-every-desk-job-is-becoming-an-ai-apprenticeship": {
+          "sessions": 10,
+          "channels": {
+            "direct": 10,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 10,
           "engagedSecondsPerView": 3,
           "shares": {
             "native": 0,
@@ -682,8 +701,8 @@
             }
           ],
           "shortLinkVisits": 2,
-          "views": 2,
-          "engagedSecondsPerView": 0,
+          "views": 3,
+          "engagedSecondsPerView": 51,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -712,8 +731,8 @@
       }
     },
     "prev7": {
-      "startDate": "2026-12-05",
-      "endDate": "2026-12-11",
+      "startDate": "2026-12-06",
+      "endDate": "2026-12-12",
       "posts": {
         "coding-is-not-for-humans": {
           "sessions": 2,
@@ -727,25 +746,6 @@
           "sources": [],
           "shortLinkVisits": 0,
           "views": 2,
-          "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "filling-the-test-driven-development-gap-between-figma-and-your-component": {
-          "sessions": 1,
-          "channels": {
-            "direct": 1,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 1,
           "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
@@ -871,7 +871,7 @@
     },
     "all": {
       "startDate": "2015-08-14",
-      "endDate": "2026-12-18",
+      "endDate": "2026-12-19",
       "posts": {
         "i-am-a-web-developer-and-here-is-why-i-dont-use-typescript": {
           "sessions": 41,
@@ -1263,9 +1263,9 @@
           }
         },
         "filling-the-test-driven-development-gap-between-figma-and-your-component": {
-          "sessions": 14,
+          "sessions": 15,
           "channels": {
-            "direct": 10,
+            "direct": 11,
             "social": 0,
             "search": 4,
             "referral": 0,
@@ -1278,7 +1278,7 @@
             }
           ],
           "shortLinkVisits": 0,
-          "views": 17,
+          "views": 18,
           "engagedSecondsPerView": 3,
           "shares": {
             "native": 0,
@@ -1321,8 +1321,8 @@
             }
           ],
           "shortLinkVisits": 2,
-          "views": 2,
-          "engagedSecondsPerView": 0,
+          "views": 3,
+          "engagedSecondsPerView": 51,
           "shares": {
             "native": 0,
             "clipboard": 0,
