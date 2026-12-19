@@ -219,21 +219,6 @@ test.describe("on a phone", () => {
 test.describe("sending", () => {
   test.use({ viewport: { width: 1280, height: 800 }, permissions: ["clipboard-read", "clipboard-write"] });
 
-  for (const q of [CYRIL, DIDACHE, AMBROSE]) {
-    test(`shares exactly the quote, citation and source URL: ${q.name}`, async ({ page, baseURL }) => {
-      await stub(page, "resolve");
-      await open(page);
-      await quoteButton(page, q.name).click();
-      const shared = await page.evaluate(() => (window as any).__shared);
-      expect(shared).toEqual([{ text: q.text }]);
-      expect(Object.keys(shared[0])).toEqual(["text"]);
-      const all = JSON.stringify(shared);
-      expect(all).not.toContain("nathantranquilla.me");
-      expect(all).not.toContain(new URL(baseURL!).host);
-      expect(await page.evaluate(() => (window as any).__copied)).toEqual([]);
-    });
-  }
-
   test("without navigator.share it copies the text and says Quote copied", async ({ page }) => {
     await stub(page, "none");
     await open(page);
@@ -242,19 +227,6 @@ test.describe("sending", () => {
     const toast = page.locator("[data-share-toast]");
     await expect(toast).toBeVisible();
     await expect(toast).toHaveText("Quote copied");
-  });
-
-  test("cancelling the share sheet neither copies nor shows a toast", async ({ page }) => {
-    const errors: Error[] = [];
-    page.on("pageerror", (e) => errors.push(e));
-    await stub(page, "abort");
-    await open(page);
-    await quoteButton(page, DIDACHE.name).click();
-    expect(await page.evaluate(() => (window as any).__shared)).toHaveLength(1);
-    await page.waitForTimeout(300);
-    expect(await page.evaluate(() => (window as any).__copied)).toEqual([]);
-    await expect(page.locator("[data-share-toast]")).toBeHidden();
-    expect(errors).toEqual([]);
   });
 
   test("sends a GA4 share event marked as a quote, keyed on its citation, without the quote's words", async ({ page }) => {
@@ -279,6 +251,54 @@ test.describe("sending", () => {
     expect(events[0][2].quote_version).toMatch(/^[0-9a-f]{8}$/);
     expect(JSON.stringify(events)).not.toMatch(/Blessed Paul|Divine Mysteries|catholicculture/);
   });
+
+  test("on desktop it copies even where navigator.share exists, and never opens the share sheet", async ({ page }) => {
+    await stub(page, "resolve");
+    await open(page);
+    await quoteButton(page, CYRIL.name).click();
+    expect(await page.evaluate(() => navigator.clipboard.readText())).toBe(CYRIL.text);
+    expect(await page.evaluate(() => (window as any).__shared)).toEqual([]);
+    await expect(page.locator("[data-share-toast]")).toHaveText("Quote copied");
+    const events = await shareEvents(page);
+    expect(events.map((e: any[]) => e[2].method)).toEqual(["clipboard"]);
+  });
+
+});
+
+// The native share sheet is for touch devices only (pointer: coarse), the
+// same rule as the post's own Share button in Blog.astro.
+test.describe("sending on a touch device", () => {
+  test.use({ viewport: { width: 375, height: 800 }, hasTouch: true, isMobile: true, permissions: ["clipboard-read", "clipboard-write"] });
+
+  for (const q of [CYRIL, DIDACHE, AMBROSE]) {
+    test(`shares exactly the quote, citation and source URL: ${q.name}`, async ({ page, baseURL }) => {
+      await stub(page, "resolve");
+      await open(page);
+      await quoteButton(page, q.name).click();
+      const shared = await page.evaluate(() => (window as any).__shared);
+      expect(shared).toEqual([{ text: q.text }]);
+      expect(Object.keys(shared[0])).toEqual(["text"]);
+      const all = JSON.stringify(shared);
+      expect(all).not.toContain("nathantranquilla.me");
+      expect(all).not.toContain(new URL(baseURL!).host);
+      expect(await page.evaluate(() => (window as any).__copied)).toEqual([]);
+    });
+  }
+
+
+  test("cancelling the share sheet neither copies nor shows a toast", async ({ page }) => {
+    const errors: Error[] = [];
+    page.on("pageerror", (e) => errors.push(e));
+    await stub(page, "abort");
+    await open(page);
+    await quoteButton(page, DIDACHE.name).click();
+    expect(await page.evaluate(() => (window as any).__shared)).toHaveLength(1);
+    await page.waitForTimeout(300);
+    expect(await page.evaluate(() => (window as any).__copied)).toEqual([]);
+    await expect(page.locator("[data-share-toast]")).toBeHidden();
+    expect(errors).toEqual([]);
+  });
+
 
   test("with navigator.share the event's method is native, and each quote has its own version", async ({ page }) => {
     await stub(page, "resolve");

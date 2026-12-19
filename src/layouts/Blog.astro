@@ -172,6 +172,9 @@ try {
 <script>
   // Native share on touch devices; desktop browsers also expose
   // navigator.share, but there a copied link is what readers expect.
+  // Used by the post's Share button and every quote's.
+  const shareNatively = () => "share" in navigator && matchMedia("(pointer: coarse)").matches;
+
   const button = document.querySelector<HTMLButtonElement>("[data-share]");
   const toast = document.querySelector<HTMLElement>("[data-share-toast]");
   let hideToast: ReturnType<typeof setTimeout> | undefined;
@@ -200,7 +203,7 @@ try {
 
   button?.addEventListener("click", async () => {
     const { title = "", url = location.href, hash } = button.dataset;
-    const native = "share" in navigator && matchMedia("(pointer: coarse)").matches;
+    const native = shareNatively();
 
     trackShare(native ? "native" : "clipboard", "article", hash);
 
@@ -217,14 +220,14 @@ try {
   // without JS there is no dead button, and builds the message). A quote goes
   // out as three lines of text: its words in curly quotes, its citation, and
   // the ORIGINAL source's URL, never this site's. No `url` field: some share
-  // targets drop the text when one is given. Where navigator.share exists it
-  // is used; otherwise the text is copied. The analytics carry the citation and the message's
+  // targets drop the text when one is given. As for the post, the native
+  // share sheet is used on touch devices; elsewhere the text is copied. The analytics carry the citation and the message's
   // build-time hash (quote_version), never the quote's words.
   for (const share of document.querySelectorAll<HTMLButtonElement>(".blog-body button[data-quote-share]")) {
     share.hidden = false;
     share.addEventListener("click", async () => {
       const { citation = "", text = "", quoteVersion = "" } = share.dataset;
-      const native = "share" in navigator;
+      const native = shareNatively();
       trackShare(native ? "native" : "clipboard", "quote", citation, { quote_version: quoteVersion });
 
       if (native) {
