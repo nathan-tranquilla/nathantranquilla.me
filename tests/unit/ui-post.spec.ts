@@ -50,9 +50,12 @@ test("the post page shows its metadata through PostMeta and Tag", async ({ page 
 
 for (const width of [375, 1280]) test(`an entry looks the same on the home page and the blog list at ${width}px`, async ({ page }) => {
   await page.setViewportSize({ width, height: 900 });
+  // The home page lists only the newest three posts, so compare its first entry.
+  await page.goto("/");
+  const newest = (await page.locator('[data-ui="post-entry"] a > :first-child').first().textContent())!.trim();
   const look = async (url: string) => {
     await page.goto(url);
-    const entry = page.locator('[data-ui="post-entry"]', { hasText: TITLE });
+    const entry = page.locator('[data-ui="post-entry"]', { hasText: newest });
     return entry.evaluate((el) => {
       const pick = (sel: string, props: string[]) => {
         const c = getComputedStyle(el.querySelector(sel)!);
