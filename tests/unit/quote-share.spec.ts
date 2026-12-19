@@ -366,3 +366,16 @@ test("without JavaScript no Share control shows, and the citation link remains",
   ).toBeVisible();
   await context.close();
 });
+
+// A link inside the closing parenthetical (Cyprian, Epistle 39, points to the
+// letter's first page) must not keep the parenthetical in the citation. Link
+// text that holds parentheses of its own (Cyril's "(Mystagogical 4)") stays.
+test("the closing parenthetical is trimmed from the citation even when it holds a link", async ({ page }) => {
+  await page.goto("/blogs/who-may-celebrate-the-eucharist/");
+  const cyprian = page.locator("figure[data-quote] button[data-quote-share][data-citation^='Cyprian of Carthage, Epistle 39']");
+  await expect(cyprian).toHaveCount(1);
+  await expect(cyprian).toHaveAttribute("data-citation", "Cyprian of Carthage, Epistle 39, section 5");
+  await expect(cyprian).toHaveAttribute("aria-label", "Share quote: Cyprian of Carthage, Epistle 39, section 5");
+  await page.goto(POST);
+  await expect(quoteButton(page, CYRIL.name)).toHaveAttribute("data-text", CYRIL.text);
+});

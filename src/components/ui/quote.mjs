@@ -24,8 +24,8 @@
 //   line 1  the blockquote's paragraphs, joined by a space, whitespace
 //           collapsed, in curly quotes (unless the text already opens and
 //           closes with quotation marks of its own)
-//   line 2  the citation: the caption's text less the trailing
-//           "(translation, host)" parenthetical after its last link
+//   line 2  the citation: the caption's text less the balanced
+//           "(translation, host)" parenthetical that closes it
 //   line 3  the first link's href, unchanged
 // data-quote-version is the first 8 hex chars of SHA-256 of those exact
 // bytes, sent to analytics in place of the words themselves.
@@ -35,15 +35,37 @@ export const isElement = (node, tag) => node?.type === "element" && node.tagName
 
 export const textOf = (node) => (node.type === "text" ? node.value : (node.children ?? []).map(textOf).join(""));
 
-// The caption as plain text, less a parenthetical that closes it after the
-// last link (the link text itself may hold parentheses, so only text after the
-// last element is looked at).
+// The caption as plain text, less the balanced parenthetical that closes it
+// ("(translation, host)"), wherever the links sit: one may point inside the
+// parenthetical itself. Only parentheses in the caption's own text count, not
+// those inside a link (link text such as "Lecture 22 (Mystagogical 4)" stays).
 export const citationOf = (children) => {
-  let last = -1;
-  children.forEach((c, i) => c.type === "element" && (last = i));
-  const head = children.slice(0, last + 1).map(textOf).join("");
-  const tail = children.slice(last + 1).map(textOf).join("").replace(/\s*\([^]*\)\s*$/, "");
-  return (head + tail).replace(/\s+/g, " ").trim();
+  const own = children.map((c) => (c.type === "text" ? c.value : null));
+  const text = children.map(textOf);
+  let cut = null;
+  let depth = 0;
+  let closed = false;
+  scan: for (let i = children.length - 1; i >= 0; i--) {
+    if (own[i] === null) {
+      if (!closed) break; // an element after the last ")": nothing closes the caption
+      continue;
+    }
+    for (let k = own[i].length - 1; k >= 0; k--) {
+      const ch = own[i][k];
+      if (!closed) {
+        if (/\s/.test(ch)) continue;
+        if (ch !== ")") break scan;
+        closed = true;
+      }
+      if (ch === ")") depth++;
+      else if (ch === "(" && --depth === 0) {
+        cut = [i, k];
+        break scan;
+      }
+    }
+  }
+  const kept = cut ? [...text.slice(0, cut[0]), own[cut[0]].slice(0, cut[1])] : text;
+  return kept.join("").replace(/\s+/g, " ").trim();
 };
 
 export const firstHref = (node) => {
