@@ -59,7 +59,7 @@ for (const width of [375, 1280]) {
     await page.setViewportSize({ width, height: 900 });
     const look = (el: Element) => {
       const c = getComputedStyle(el);
-      return [c.fontFamily, c.fontSize, c.color, c.opacity, c.textTransform, c.letterSpacing, c.textDecorationLine, c.borderTopWidth, c.backgroundColor];
+      return [c.fontFamily, c.fontSize, c.color, c.opacity, c.textTransform, c.letterSpacing, c.textDecorationLine, c.borderTopWidth, c.borderBottomWidth, c.borderBottomStyle, c.display, c.backgroundColor];
     };
     await page.goto("/ui");
     await page.mouse.move(0, 0);

@@ -152,6 +152,39 @@ test.describe("the control", () => {
     await expect(button).toHaveAccessibleName(CYRIL.name);
   });
 
+  // One underline runs under the word and its icon, so they read as one
+  // control: a bottom border on the button, not a text decoration that stops
+  // at the word (and no second line under the word).
+  test("one underline runs under both the word and the icon", async ({ page }) => {
+    await open(page);
+    const button = quoteButton(page, CYRIL.name);
+    await button.scrollIntoViewIfNeeded();
+    await button.focus();
+    const m = await button.evaluate((b) => {
+      const c = getComputedStyle(b);
+      const range = document.createRange();
+      range.selectNodeContents(b.firstChild!);
+      const text = range.getBoundingClientRect();
+      const box = b.getBoundingClientRect();
+      const svg = b.querySelector("svg")!.getBoundingClientRect();
+      return {
+        decoration: c.textDecorationLine,
+        border: parseFloat(c.borderBottomWidth),
+        borderStyle: c.borderBottomStyle,
+        boxLeft: box.left,
+        boxRight: box.right,
+        textLeft: text.left,
+        svgRight: svg.right,
+      };
+    });
+    expect(m.decoration).toBe("none");
+    expect(m.border).toBeGreaterThan(0);
+    expect(m.borderStyle).toBe("solid");
+    expect(m.boxLeft).toBeLessThanOrEqual(m.textLeft + 0.5);
+    expect(m.svgRight).toBeLessThanOrEqual(m.boxRight + 0.5);
+    expect(m.boxRight - m.svgRight).toBeLessThan(2);
+  });
+
   test("on desktop it waits for the quote to be hovered or the button focused", async ({ page }) => {
     await open(page);
     const button = quoteButton(page, CYRIL.name);

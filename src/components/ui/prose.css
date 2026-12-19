@@ -230,18 +230,22 @@
    take keyboard focus. A library control: it carries data-ui="quote-share"
    and is demoed on /ui. */
 .blog-post article figure[data-quote] button[data-quote-share] {
+  /* One underline under the word and its icon: a bottom border on the
+     button, since a text decoration stops at the word. */
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.4em;
   margin-left: 0.5em;
-  padding: 0;
+  padding: 0 0 2px;
   border: 0;
+  border-bottom: 1px solid currentColor;
   background: none;
   color: var(--text-muted);
   font-family: var(--font-mono);
   font-size: inherit;
-  line-height: inherit;
+  line-height: 1;
   letter-spacing: 0.07em;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-  text-decoration-thickness: 1px;
+  text-decoration: none;
   cursor: pointer;
   opacity: 0.6;
   transition: opacity 0.15s ease, color 0.15s ease;
@@ -253,8 +257,6 @@
   display: inline-block;
   width: 1cap;
   height: 1cap;
-  margin-left: 0.4em;
-  vertical-align: baseline;
 }
 
 .blog-post article figure[data-quote] button[data-quote-share][hidden] {
