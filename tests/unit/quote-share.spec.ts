@@ -252,6 +252,34 @@ test.describe("sending", () => {
     expect(JSON.stringify(events)).not.toMatch(/Blessed Paul|Divine Mysteries|catholicculture/);
   });
 
+  // A quote that already opens and closes with quotation marks (Justin,
+  // Dialogue 41) is sent as it is, not wrapped again; one with marks only
+  // inside (Clement, The Instructor) is still wrapped.
+  for (const [name, check] of [
+    [
+      "Share quote: Justin Martyr, Dialogue with Trypho 41",
+      (line: string) => {
+        expect(line).toMatch(/^[“"]was a type/);
+        expect(line).toMatch(/iniquity\.[”"]$/);
+      },
+    ],
+    [
+      "Share quote: Clement of Alexandria, The Instructor",
+      (line: string) => {
+        expect(line).toMatch(/^“And He blessed/);
+        expect(line).toMatch(/gladness\.”$/);
+      },
+    ],
+  ] as const) {
+    test(`wraps the quote in marks only when it brings none of its own: ${name}`, async ({ page }) => {
+      await stub(page, "none");
+      await open(page);
+      await quoteButton(page, name).click();
+      const copied = await page.evaluate(() => navigator.clipboard.readText());
+      check(copied.split("\n")[0]);
+    });
+  }
+
   test("on desktop it copies even where navigator.share exists, and never opens the share sheet", async ({ page }) => {
     await stub(page, "resolve");
     await open(page);

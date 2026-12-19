@@ -19,7 +19,8 @@
 // The whole message is worked out here, at build time, so it can be
 // reproduced from the markdown at any commit:
 //   line 1  the blockquote's paragraphs, joined by a space, whitespace
-//           collapsed, in curly quotes
+//           collapsed, in curly quotes (unless the text already opens and
+//           closes with quotation marks of its own)
 //   line 2  the citation: the caption's text less the trailing
 //           "(translation, host)" parenthetical after its last link
 //   line 3  the first link's href, unchanged
@@ -62,9 +63,13 @@ const firstHref = (node) => {
   return null;
 };
 
+const BROUGHT_MARKS = /^["\u201c][^]*["\u201d]$/;
+
 const quoteOf = (blockquote) => {
   const paragraphs = blockquote.children.filter((c) => isElement(c, "p"));
   const words = paragraphs.map(textOf).join(" ").replace(/\s+/g, " ").trim();
+  // A quote that already opens and closes with quotation marks is sent as is.
+  if (BROUGHT_MARKS.test(words)) return words;
   return `\u201c${words}\u201d`;
 };
 
