@@ -175,3 +175,22 @@ test("without JavaScript the component's Share is hidden and its source link rem
   await expect(page.locator(`${CMP} figcaption a`).first()).toBeVisible();
   await context.close();
 });
+
+// Theology posts get quote figures without asking; other posts opt in with
+// `quoteSources: true`, and a Theology post opts out with `quoteSources: false`
+// (src/utils/rehype-quote-sources.mjs). Fixtures: src/dev/fixtures/*.md.
+for (const [fixture, figures] of [
+  ["theology-default", 1],
+  ["opt-in", 1],
+  ["untagged", 0],
+  ["theology-opt-out", 0],
+] as const) {
+  test(`quote figures by tag and flag: ${fixture} gets ${figures}`, async ({ page }) => {
+    await page.goto(PAGE);
+    const section = page.locator(`[data-fixture="${fixture}"]`);
+    await expect(section.locator("blockquote")).toHaveCount(1);
+    await expect(section.locator("figure[data-quote]")).toHaveCount(figures);
+    // Left alone, the Source line stays a paragraph after the quote.
+    await expect(section.locator("p", { hasText: /^Source:/ })).toHaveCount(1 - figures);
+  });
+}

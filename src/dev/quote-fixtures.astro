@@ -10,6 +10,10 @@ import "../components/ui/prose.css";
 import Quote from "../components/ui/Quote.astro";
 import SectionHeading from "../components/ui/SectionHeading.astro";
 import { Content as Drift } from "./fixtures/drift.md";
+import { Content as TheologyDefault } from "./fixtures/theology-default.md";
+import { Content as OptIn } from "./fixtures/opt-in.md";
+import { Content as Untagged } from "./fixtures/untagged.md";
+import { Content as TheologyOptOut } from "./fixtures/theology-opt-out.md";
 ---
 
 <!doctype html>
@@ -60,6 +64,17 @@ import { Content as Drift } from "./fixtures/drift.md";
 
       <div data-fixture="explicit-id" class="font-sans">
         <SectionHeading level={3} id="my-own-id">Same words, own id</SectionHeading>
+      </div>
+
+      <div class="blog-post font-sans">
+        <article>
+          <section class="blog-body">
+            <div data-fixture="theology-default"><TheologyDefault /></div>
+            <div data-fixture="opt-in"><OptIn /></div>
+            <div data-fixture="untagged"><Untagged /></div>
+            <div data-fixture="theology-opt-out"><TheologyOptOut /></div>
+          </section>
+        </article>
       </div>
     </main>
   </body>
