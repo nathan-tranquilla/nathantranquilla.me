@@ -7,7 +7,7 @@ import { test, expect, type Page } from "@playwright/test";
 // of the heading's text. On a phone a faint "#" at the heading's own size is
 // always there as the tap hint; with a hovering pointer it and an underline
 // appear on hover or keyboard focus. Styles in src/components/ui/prose.css;
-// copy script in src/layouts/Blog.astro.
+// copy script in src/components/ui/share.ts.
 
 const POST = "/blogs/the-eucharist-six-questions-with-patristic-sources/";
 const QUESTION_1 = "question-1";

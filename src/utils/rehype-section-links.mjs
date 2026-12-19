@@ -7,7 +7,7 @@
 // It needs heading ids, so astro.config.mjs runs Astro's own rehypeHeadingIds
 // first; the ids (and every link already pointing at them) are the ones Astro
 // would have given anyway. The copy-on-click
-// enhancement lives beside the Share script in src/layouts/Blog.astro; the
+// enhancement is in the UI library's src/components/ui/share.ts; the
 // look is in src/components/ui/prose.css.
 import rehypeAutolinkHeadings from "rehype-autolink-headings";
 

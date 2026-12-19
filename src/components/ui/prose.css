@@ -223,7 +223,7 @@
 }
 
 /* Quote share: the "Share" control that ends a quote's caption (rendered by
-   src/utils/rehype-quote-sources.mjs, revealed and wired by Blog.astro). The
+   src/components/ui/quote.mjs, revealed and wired by share.ts). The
    house pattern of the heading "#": mono (chrome), small, plain text rather
    than a button-shaped button; faint on a phone as the tap hint; where a
    pointer can hover, it waits for the quote to be hovered or the button to
@@ -307,7 +307,7 @@
 }
 
 /* Section links. Every post h2 and h3 is wholly a link to itself
-   (src/utils/rehype-section-links.mjs); Blog.astro copies its URL on click.
+   (src/utils/rehype-section-links.mjs); share.ts copies its URL on click.
    The heading keeps its own colour, face and size. A block, so a tap anywhere
    across the heading's width counts. The "#" is drawn here, in mono (chrome),
    at the heading's size: on a phone it is always there, faint, as the tap

@@ -5,7 +5,7 @@ import { createHash } from "node:crypto";
 // (figure[data-quote], from src/utils/rehype-quote-sources.mjs) ends its
 // caption with a small mono "Share" control. It sends three lines of text:
 // the quote in curly quotes, the citation, and the ORIGINAL source's URL,
-// never a link back to this site. The script is in src/layouts/Blog.astro;
+// never a link back to this site. The script is in src/components/ui/share.ts;
 // the look is in src/components/ui/prose.css.
 
 const POST = "/blogs/the-eucharist-six-questions-with-patristic-sources/";
