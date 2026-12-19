@@ -11,6 +11,7 @@ import { rehypeHeadingIds } from "@astrojs/markdown-remark";
 import rehypeSectionLinks from "./src/utils/rehype-section-links.mjs";
 import rehypeExternalLinksNewTab from "./src/utils/rehype-external-links-new-tab.mjs";
 import rehypeFaq from "./src/utils/rehype-faq.mjs";
+import rehypeQuoteSources from "./src/utils/rehype-quote-sources.mjs";
 
 // Post publish dates, read straight off the markdown, so the sitemap can tell
 // crawlers what changed. Only posts get a lastmod: a made-up timestamp on a
@@ -84,8 +85,10 @@ export default defineConfig({
     // Astro gives headings their ids after user plugins unless its own
     // rehypeHeadingIds is listed first; the section links need the ids. Astro's
     // later pass keeps an id that is already set, so ids are unchanged.
-    // rehypeFaq reads the finished Q&A text, so it runs last.
-    rehypePlugins: [rehypeHeadingIds, rehypeSectionLinks, rehypeExternalLinksNewTab, rehypeFaq],
+    // rehypeQuoteSources moves a quote's Source paragraph into a figcaption; the
+    // links inside move with it, so it may run before or after the new-tab
+    // pass. rehypeFaq reads the finished Q&A text, so it runs last.
+    rehypePlugins: [rehypeHeadingIds, rehypeSectionLinks, rehypeExternalLinksNewTab, rehypeQuoteSources, rehypeFaq],
     shikiConfig: {
       themes: {
         light: 'github-light',

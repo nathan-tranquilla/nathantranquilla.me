@@ -7,6 +7,7 @@ author: Nathan Tranquilla
 date: "2026/12/17"
 tags: ["Theology"]
 externalLinksInNewTab: true
+quoteSources: true
 ---
 
 The Lord's table is among the apostolic traditions. I had questions about its nature, and about the Eucharist in particular, so I did a deep dive into the early Church Fathers and the churches of today. Here is what I found.
@@ -34,7 +35,7 @@ The cup and the bread are a real sharing in Christ's blood and body.
 
 > The cup of blessing which we bless, is it not the communion of the blood of Christ? The bread which we break, is it not the communion of the body of Christ?
 
-Source: [biblehub.com](https://biblehub.com/encyclopedia/1_corinthians/10-16.htm) (KJV translation)
+Source: Paul, [1 Corinthians 10:16](https://biblehub.com/encyclopedia/1_corinthians/10-16.htm) (KJV translation, biblehub.com)
 
 ### Ignatius of Antioch (about 110), Smyrnaeans 6
 
@@ -42,7 +43,7 @@ He warns against teachers who refuse the Eucharist because they deny it is Chris
 
 > They abstain from eucharist (thanksgiving) and prayer, because they allow not that the eucharist is the flesh of our Savior Jesus Christ, which flesh suffered for our sins, and which the Father of His goodness raised up.
 
-Source: [ccel.org](https://ccel.org/ccel/lightfoot/fathers.ii.viii.html) (Lightfoot translation)
+Source: Ignatius of Antioch, [*Smyrnaeans* 6](https://ccel.org/ccel/lightfoot/fathers.ii.viii.html) (Lightfoot translation, ccel.org)
 
 ### Ignatius, Romans 7
 
@@ -50,7 +51,7 @@ Partly figurative, since he is speaking of his own death.
 
 > I desire the bread of God, the heavenly bread, the bread of life, which is the flesh of Jesus Christ, the Son of God.
 
-Source: [bkv.unifr.ch](https://bkv.unifr.ch/works/cpg-1025/versions/epistles-of-ignatius/divisions/61/) (Roberts-Donaldson translation)
+Source: Ignatius, [*Romans* 7](https://bkv.unifr.ch/works/cpg-1025/versions/epistles-of-ignatius/divisions/61/) (Roberts-Donaldson translation, bkv.unifr.ch)
 
 ### Justin Martyr (about 155), First Apology 66
 
@@ -58,7 +59,7 @@ The food is not common bread and drink but the flesh and blood of Jesus, in the 
 
 > For not as common bread and common drink do we receive these; but in like manner as Jesus Christ our Saviour, having been made flesh by the Word of God, had both flesh and blood for our salvation, so likewise have we been taught that the food which is blessed by the prayer of His word, and from which our blood and flesh by transmutation are nourished, is the flesh and blood of that Jesus who was made flesh.
 
-Source: [bkv.unifr.ch](https://bkv.unifr.ch/en/works/cpg-1073a/versions/the-first-apology-of-justin/divisions/67) (Roberts-Donaldson translation)
+Source: Justin Martyr, [*First Apology* 66](https://bkv.unifr.ch/en/works/cpg-1073a/versions/the-first-apology-of-justin/divisions/67) (Roberts-Donaldson translation, bkv.unifr.ch)
 
 ### Irenaeus (about 180), Against Heresies 4.18.5
 
@@ -66,7 +67,7 @@ He argues against Gnostics that bodies nourished by the Eucharist have hope of r
 
 > For as the bread, which is produced from the earth, when it receives the invocation of God, is no longer common bread, but the Eucharist, consisting of two realities, earthly and heavenly; so also our bodies, when they receive the Eucharist, are no longer corruptible, having the hope of the resurrection to eternity.
 
-Source: [newadvent.org](https://www.newadvent.org/fathers/0103418.htm) (Roberts-Donaldson translation)
+Source: Irenaeus, [*Against Heresies* 4.18.5](https://www.newadvent.org/fathers/0103418.htm) (Roberts-Donaldson translation, newadvent.org)
 
 ### Cyril of Jerusalem (about 350), Catechetical Lecture 22 (Mystagogical 4), sections 1 and 3
 
@@ -74,11 +75,13 @@ He tells the newly baptized to trust Christ's words over taste and sight. He beg
 
 > Even of itself the teaching of the Blessed Paul is sufficient to give you a full assurance concerning those Divine Mysteries, of which having been deemed worthy, ye are become of the same body and blood with Christ. […] Since then He Himself declared and said of the Bread, This is My Body, who shall dare to doubt any longer? And since He has Himself affirmed and said, This is My Blood, who shall ever hesitate, saying, that it is not His blood?
 
+Source: Cyril of Jerusalem, [*Catechetical Lecture* 22 (Mystagogical 4), section 1](https://www.catholicculture.org/culture/library/fathers/view.cfm?recnum=2430) (NPNF translation, catholicculture.org)
+
 Then he draws the conclusion.
 
 > Wherefore with full assurance let us partake as of the Body and Blood of Christ: for in the figure of Bread is given to thee His Body, and in the figure of Wine His Blood.
 
-Source: [catholicculture.org](https://www.catholicculture.org/culture/library/fathers/view.cfm?recnum=2430) (NPNF translation)
+Source: Cyril of Jerusalem, [*Catechetical Lecture* 22 (Mystagogical 4), section 3](https://www.catholicculture.org/culture/library/fathers/view.cfm?recnum=2430) (NPNF translation, catholicculture.org)
 
 ## Question 2
 
@@ -92,7 +95,7 @@ The bread from the earth is ordinary until it receives the invocation of God. Af
 
 > when it receives the invocation of God, is no longer common bread, but the Eucharist, consisting of two realities, earthly and heavenly.
 
-Source: [newadvent.org](https://www.newadvent.org/fathers/0103418.htm) (Roberts-Donaldson translation)
+Source: Irenaeus, [*Against Heresies* 4.18.5](https://www.newadvent.org/fathers/0103418.htm) (Roberts-Donaldson translation, newadvent.org)
 
 ### Justin Martyr (about 155), First Apology 66
 
@@ -100,7 +103,7 @@ The food is blessed "by the prayer of His word." Justin compares it to Christ ta
 
 > For not as common bread and common drink do we receive these; but in like manner as Jesus Christ our Saviour, having been made flesh by the Word of God, had both flesh and blood for our salvation, so likewise have we been taught that the food which is blessed by the prayer of His word, and from which our blood and flesh by transmutation are nourished, is the flesh and blood of that Jesus who was made flesh.
 
-Source: [bkv.unifr.ch](https://bkv.unifr.ch/en/works/cpg-1073a/versions/the-first-apology-of-justin/divisions/67) (Roberts-Donaldson translation)
+Source: Justin Martyr, [*First Apology* 66](https://bkv.unifr.ch/en/works/cpg-1073a/versions/the-first-apology-of-justin/divisions/67) (Roberts-Donaldson translation, bkv.unifr.ch)
 
 ### Cyril of Jerusalem (about 350), Catechetical Lecture 21 (Mystagogical 3), section 3
 
@@ -108,7 +111,7 @@ Cyril warns that the holy ointment is not just ointment. He compares it to the E
 
 > But beware of supposing this to be plain ointment. For as the Bread of the Eucharist, after the invocation of the Holy Ghost, is mere bread no longer, but the Body of Christ, so also this holy ointment is no more simple ointment, nor (so to say) common, after invocation, but it is Christ's gift of grace, and, by the advent of the Holy Ghost, is made fit to impart His Divine Nature.
 
-Source: [newadvent.org](https://www.newadvent.org/fathers/310121.htm) (NPNF translation)
+Source: Cyril of Jerusalem, [*Catechetical Lecture* 21 (Mystagogical 3), section 3](https://www.newadvent.org/fathers/310121.htm) (NPNF translation, newadvent.org)
 
 ### Ambrose of Milan (about 380s), On the Mysteries 9, sections 51 to 54
 
@@ -118,11 +121,15 @@ Section 51:
 
 > Moses was holding a rod, he cast it down and it became a serpent. Again, he took hold of the tail of the serpent and it returned to the nature of a rod. […] The streams of Egypt were running with a pure flow of water; of a sudden from the veins of the sources blood began to burst forth, and none could drink of the river. Again, at the prophet's prayer the blood ceased, and the nature of water returned.
 
+Source: Ambrose of Milan, [*On the Mysteries* 9.51](https://biblehub.com/library/ambrose/works_and_letters_of_st_ambrose/chapter_ix_in_order_that.htm) (biblehub.com)
+
 Then he argues from the lesser to the greater. If Elijah's word could call down fire, and God's word made the world from nothing, then Christ's word can change the elements.
 
 Section 52:
 
 > We observe, then, that grace has more power than nature, and yet so far we have only spoken of the grace of a prophet's blessing. But if the blessing of man had such power as to change nature, what are we to say of that divine consecration where the very words of the Lord and Saviour operate? For that sacrament which you receive is made what it is by the word of Christ. But if the word of Elijah had such power as to bring down fire from heaven, shall not the word of Christ have power to change the nature of the elements? […] Shall not the word of Christ, which was able to make out of nothing that which was not, be able to change things which already are into what they were not?
+
+Source: Ambrose of Milan, [*On the Mysteries* 9.52](https://biblehub.com/library/ambrose/works_and_letters_of_st_ambrose/chapter_ix_in_order_that.htm) (biblehub.com)
 
 Then he sets argument aside and points to the Incarnation. Christ's body was born of a virgin, outside the order of nature, so the order of nature is the wrong measure for the sacrament of that body.
 
@@ -130,11 +137,13 @@ Section 53:
 
 > But why make use of arguments? Let us use the examples He gives, and by the example of the Incarnation prove the truth of the mystery. Did the course of nature proceed as usual when the Lord Jesus was born of Mary? If we look to the usual course, a woman ordinarily conceives after connection with a man. And this body which we make is that which was born of the Virgin. Why do you seek the order of nature in the Body of Christ, seeing that the Lord Jesus Himself was born of a Virgin, not according to nature? It is the true Flesh of Christ which crucified and buried, this is then truly the Sacrament of His Body.
 
+Source: Ambrose of Milan, [*On the Mysteries* 9.53](https://biblehub.com/library/ambrose/works_and_letters_of_st_ambrose/chapter_ix_in_order_that.htm) (biblehub.com)
+
 Section 54:
 
 > Before the blessing of the heavenly words another nature is spoken of, after the consecration the Body is signified.
 
-Source: [biblehub.com](https://biblehub.com/library/ambrose/works_and_letters_of_st_ambrose/chapter_ix_in_order_that.htm)
+Source: Ambrose of Milan, [*On the Mysteries* 9.54](https://biblehub.com/library/ambrose/works_and_letters_of_st_ambrose/chapter_ix_in_order_that.htm) (biblehub.com)
 
 ### John of Damascus (700s), Exact Exposition of the Orthodox Faith 4.13
 
@@ -142,7 +151,7 @@ He answers "how" by pointing to the Holy Spirit, beyond reason.
 
 > And now you ask, how the bread became Christ's body and the wine and water Christ's blood. And I say unto thee, 'The Holy Spirit is present and does those things which surpass reason and thought.'
 
-Source: [ccel.org](https://ccel.org/ccel/schaff/npnf209.iii.iv.iv.xiii.html) (Chapter XIII; the page does not name the book)
+Source: John of Damascus, [*Exact Exposition of the Orthodox Faith* 4.13](https://ccel.org/ccel/schaff/npnf209.iii.iv.iv.xiii.html) (Chapter XIII; the page does not name the book, ccel.org)
 
 ## Question 3
 
@@ -156,7 +165,7 @@ The thanksgiving after communion praises God for spiritual food, drink and etern
 
 > but to us Thou didst freely give spiritual food and drink and life eternal through Thy Servant.
 
-Source: [bkv.unifr.ch](https://bkv.unifr.ch/works/cpg-1753/versions/the-teaching-of-the-twelve-apostles/divisions/11) (Roberts-Donaldson translation) (the page does not name a translator)
+Source: [*Didache* 10:3](https://bkv.unifr.ch/works/cpg-1753/versions/the-teaching-of-the-twelve-apostles/divisions/11) (Roberts-Donaldson translation; the page does not name a translator, bkv.unifr.ch)
 
 ### Ignatius of Antioch (about 110), Ephesians 20
 
@@ -164,7 +173,7 @@ The shared bread is a remedy against death and a cleansing from evil.
 
 > breaking one and the same bread, which is the medicine of immortality, and the antidote which prevents us from dying, but a cleansing remedy driving away evil, [which causes] that we should live in God through Jesus Christ.
 
-Source: [bkv.unifr.ch](https://bkv.unifr.ch/works/cpg-1025/versions/epistles-of-ignatius/divisions/22/) (Roberts-Donaldson translation)
+Source: Ignatius of Antioch, [*Ephesians* 20](https://bkv.unifr.ch/works/cpg-1025/versions/epistles-of-ignatius/divisions/22/) (Roberts-Donaldson translation, bkv.unifr.ch)
 
 ### Justin Martyr (about 155), Dialogue with Trypho 41
 
@@ -172,7 +181,7 @@ The Eucharist is kept in remembrance of Christ's suffering for those purified fr
 
 > "was a type of the bread of the Eucharist, the celebration of which our Lord Jesus Christ prescribed" and "in remembrance of the suffering which He endured on behalf of those who are purified in soul from all iniquity."
 
-Source: [bkv.unifr.ch](https://bkv.unifr.ch/works/cpg-1076/versions/dialogue-of-justin-philosopher-and-martyr-with-trypho-a-jew/divisions/42) (the page does not name a translator)
+Source: Justin Martyr, [*Dialogue with Trypho* 41](https://bkv.unifr.ch/works/cpg-1076/versions/dialogue-of-justin-philosopher-and-martyr-with-trypho-a-jew/divisions/42) (the page does not name a translator, bkv.unifr.ch)
 
 ### Irenaeus (about 180), Against Heresies 5.2.2 to 5.2.3
 
@@ -182,11 +191,13 @@ Section 2:
 
 > He has acknowledged the cup (which is a part of the creation) as His own blood, from which He bedews our blood; and the bread (also a part of the creation) He has established as His own body, from which He gives increase to our bodies.
 
+Source: Irenaeus, [*Against Heresies* 5.2.2](https://www.newadvent.org/fathers/0103502.htm) (Roberts-Donaldson translation, newadvent.org)
+
 Section 3:
 
 > that [flesh] which is nourished by the cup which is His blood, and receives increase from the bread which is His body.
 
-Source: [newadvent.org](https://www.newadvent.org/fathers/0103502.htm) (Roberts-Donaldson translation)
+Source: Irenaeus, [*Against Heresies* 5.2.3](https://www.newadvent.org/fathers/0103502.htm) (Roberts-Donaldson translation, newadvent.org)
 
 ### Clement of Alexandria (about 190 to 200), The Instructor
 
@@ -194,13 +205,15 @@ He says Jesus called the cup his blood and figuratively calls the Word "shed for
 
 > And He blessed the wine, saying, "Take, drink: this is my blood"--the blood of the vine. He figuratively calls the Word "shed for many, for the remission of sins"--the holy stream of gladness.
 
-Source: [ellopos.net](https://www.ellopos.net/elpenor/greek-texts/fathers/clement-alexandria/instructor.asp?pg=104) (Roberts-Donaldson translation) (the page shows no book or chapter)
+Source: Clement of Alexandria, [*The Instructor*](https://www.ellopos.net/elpenor/greek-texts/fathers/clement-alexandria/instructor.asp?pg=104) (Roberts-Donaldson translation; the page shows no book or chapter, ellopos.net)
 
 ### Cyril of Jerusalem (about 350), Catechetical Lecture 22 (Mystagogical 4), section 3
 
 Receiving the body and blood makes the believer one with Christ and a sharer in the divine nature.
 
 > that thou by partaking of the Body and Blood of Christ, mayest be made of the same body and the same blood with Him.
+
+Source: Cyril of Jerusalem, [*Catechetical Lecture* 22 (Mystagogical 4), section 3](https://www.catholicculture.org/culture/library/fathers/view.cfm?recnum=2430) (NPNF translation, catholicculture.org)
 
 The same section says "we became partakers of the divine nature."
 
@@ -214,7 +227,7 @@ He reads the Last Supper against the Passover. As the Passover was kept in remem
 >
 > And He Himself drank of it. For lest on hearing this, they should say, What then? Do we drink blood, and eat flesh? And then be perplexed (for when He began to discourse concerning these things, even at the very sayings many were offended), therefore lest they should be troubled then likewise, He first did this Himself, leading them to the calm participation of the mysteries. Therefore He Himself drank His own blood. What then must we observe that other ancient rite also? Some one may say. By no means. For on this account He said, Do this, that He might withdraw them from the other. For if this works remission of sins, as it surely does work it, the other is now superfluous.
 
-Source: [newadvent.org](https://www.newadvent.org/fathers/200182.htm) (NPNF translation)
+Source: John Chrysostom, [*Homily 82 on Matthew*](https://www.newadvent.org/fathers/200182.htm) (NPNF translation, newadvent.org)
 
 ### Ambrose of Milan (about 390), De Sacramentis IV.28
 
@@ -222,7 +235,7 @@ Since the blood is shed for the remission of sins, he says he should always rece
 
 > Therefore, as often as you receive, what does the Apostle say to you? As often as we receive, we proclaim the death of the Lord. If we proclaim his death, we proclaim the remission of sins. If, as often as blood is poured out, it is poured out for the remission of sins, I ought always to receive it, that my sins may always be forgiven me. I who always sin, ought always to have the medicine.
 
-Source: [updatedworks.com](https://updatedworks.com/ambrose-of-milan/de-sacramentis/) (a modern English translation from Migne's Latin, no translator named; the page says authorship was long debated but is now generally accepted as Ambrose's)
+Source: Ambrose of Milan, [*De Sacramentis* IV.28](https://updatedworks.com/ambrose-of-milan/de-sacramentis/) (a modern English translation from Migne's Latin, no translator named; the page says authorship was long debated but is now generally accepted as Ambrose's, updatedworks.com)
 
 ## Question 4
 
@@ -238,7 +251,7 @@ Their 2000 confession calls the Supper a symbolic ordinance.
 
 > a symbolic act of obedience through which believers memorialize the death of Jesus.
 
-Source: [mbcpathway.com](https://mbcpathway.com/?p=44815) (a commentary quoting Article VII of the Baptist Faith & Message 2000)
+Source: Southern Baptists, [mbcpathway.com](https://mbcpathway.com/?p=44815) (a commentary quoting Article VII of the Baptist Faith & Message 2000)
 
 ### General Baptists (early, 1600s)
 
@@ -246,7 +259,7 @@ A Baptist renewal essay describes the theologian Thomas Grantham as a memorialis
 
 > Grantham was primarily a memorialist who usually discussed the ordinances in terms of ecclesiology.
 
-Source: [centerforbaptistrenewal.com](https://centerforbaptistrenewal.com/blog/2024/7/11/thomas-granthams-robust-memorialism)
+Source: General Baptists, [centerforbaptistrenewal.com](https://centerforbaptistrenewal.com/blog/2024/7/11/thomas-granthams-robust-memorialism)
 
 ### Plymouth Brethren
 
@@ -254,7 +267,7 @@ A Brethren site says the Lord intended the Supper as a memorial of Himself.
 
 > intended the Lord's Supper to be a memorial of Himself.
 
-Source: [plymouthbrethren.org](https://plymouthbrethren.org/node/12072)
+Source: Plymouth Brethren, [plymouthbrethren.org](https://plymouthbrethren.org/node/12072)
 
 ### Pentecostals (Assemblies of God)
 
@@ -262,7 +275,7 @@ An AG discipleship handout calls communion a commemoration.
 
 > commemorates what Jesus Christ did on the cross for us.
 
-Source: [AG, The Ordinances of the Church](https://men.ag.org/-/media/Men/DiscipleshipResources/16-Fundamental-Truths-revised/6-Ordances-of-the-Church---revised.pdf)
+Source: Assemblies of God, [*The Ordinances of the Church*](https://men.ag.org/-/media/Men/DiscipleshipResources/16-Fundamental-Truths-revised/6-Ordances-of-the-Church---revised.pdf) (men.ag.org)
 
 ### Mennonites (a mixed case)
 
@@ -270,9 +283,11 @@ Their confession calls it a sign, but also says it re-presents Christ's presence
 
 > The Lord's Supper is a sign by which the church thankfully remembers.
 
+Source: Mennonites, [anabaptistworld.org](https://anabaptistworld.org/confession-faith-roundtable-lords-supper/)
+
 > The supper re-presents the presence of the risen Christ in the church.
 
-Source: [anabaptistworld.org](https://anabaptistworld.org/confession-faith-roundtable-lords-supper/)
+Source: Mennonites, [anabaptistworld.org](https://anabaptistworld.org/confession-faith-roundtable-lords-supper/)
 
 ### Saddleback Church (a large evangelical church)
 
@@ -280,7 +295,7 @@ Its small-group guide treats the elements as simple symbols to remind people of 
 
 > We just observe the elements…the bread and the juice.
 
-Source: [Saddleback, Celebrating the Lord's Supper](https://web.archive.org/web/20190922183139/https://sb-web.s3-us-west-1.amazonaws.com/saddleback.com/connect/smallgroups/downloads/Celebrating+The+Lord_s+Supper+in+your+Small+Group.pdf) (archived copy, 2019)
+Source: Saddleback Church, [*Celebrating the Lord's Supper*](https://web.archive.org/web/20190922183139/https://sb-web.s3-us-west-1.amazonaws.com/saddleback.com/connect/smallgroups/downloads/Celebrating+The+Lord_s+Supper+in+your+Small+Group.pdf) (archived copy, 2019, web.archive.org)
 
 ### Calvary Chapel Chino Hills
 
@@ -288,7 +303,7 @@ It calls communion a memorial and says the bread and cup symbolize Christ's body
 
 > The bread symbolizes Christ's body, which was beaten and broken for us
 
-Source: [calvarycch.org](https://calvarycch.org/what-we-believe/communion/)
+Source: Calvary Chapel Chino Hills, [calvarycch.org](https://calvarycch.org/what-we-believe/communion/)
 
 ### Eagle Brook Church (not pure memorialism)
 
@@ -296,7 +311,7 @@ It affirms a spiritual presence and rejects the view that the elements physicall
 
 > Christ is spiritually, but not physically present in the bread and juice.
 
-Source: [eaglebrookchurch.com](https://www.eaglebrookchurch.com/questions-about-communion/)
+Source: Eagle Brook Church, [eaglebrookchurch.com](https://www.eaglebrookchurch.com/questions-about-communion/)
 
 ### Evangelical Free Church of America (EFCA)
 
@@ -318,9 +333,11 @@ The first believers kept the breaking of bread alongside the apostles' teaching,
 
 > And they continued stedfastly in the apostles' doctrine and fellowship, and in breaking of bread, and in prayers.
 
+Source: Luke, [Acts 2:42](https://bible.com/bible/1/ACT.2.42,46-47) (KJV translation, bible.com)
+
 > And they, continuing daily with one accord in the temple, and breaking bread from house to house, did eat their meat with gladness and singleness of heart.
 
-Sources: [Acts 2:42](https://bible.com/bible/1/ACT.2.42,46-47) and [Acts 2:46](https://www.biblestudytools.com/concordances/treasury-of-scripture-knowledge/acts-2-46.html) (KJV translation)
+Source: Luke, [Acts 2:46](https://www.biblestudytools.com/concordances/treasury-of-scripture-knowledge/acts-2-46.html) (KJV translation, biblestudytools.com)
 
 ### Luke, Acts 20:7
 
@@ -328,7 +345,7 @@ At Troas the disciples gathered on the first day of the week to break bread, and
 
 > And upon the first day of the week, when the disciples came together to break bread, Paul preached unto them, ready to depart on the morrow; and continued his speech until midnight.
 
-Source: [bible.com](https://www.bible.com/bible/1/act.20.7) (KJV translation)
+Source: Luke, [Acts 20:7](https://www.bible.com/bible/1/act.20.7) (KJV translation, bible.com)
 
 ### Didache 14:1 (first or early second century; the date is debated)
 
@@ -336,7 +353,7 @@ Every Lord's Day the community is to gather, break bread, and give thanks, after
 
 > But every Lord's day do ye gather yourselves together, and break bread, and give thanksgiving after having confessed your transgressions, that your sacrifice may be pure.
 
-Source: [bkv.unifr.ch](https://bkv.unifr.ch/works/cpg-1753/versions/the-teaching-of-the-twelve-apostles/divisions/15/) (the page does not name a translator)
+Source: [*Didache* 14:1](https://bkv.unifr.ch/works/cpg-1753/versions/the-teaching-of-the-twelve-apostles/divisions/15/) (the page does not name a translator, bkv.unifr.ch)
 
 ### Justin Martyr (about 155), First Apology 67
 
@@ -344,11 +361,13 @@ Weekly Sunday worship has readings, the president's instruction, prayers, and a 
 
 > And on the day called Sunday, all who live in cities or in the country gather together to one place, and the memoirs of the apostles or the writings of the prophets are read, as long as time permits; then, when the reader has ceased, the president verbally instructs, and exhorts to the imitation of these good things.
 
+Source: Justin Martyr, [*First Apology* 67](https://logoslibrary.org/justin/apology1/67.html) (Roberts-Donaldson translation, logoslibrary.org)
+
 The text continues:
 
 > and there is a distribution to each, and a participation of that over which thanks have been given.
 
-Source: [logoslibrary.org](https://logoslibrary.org/justin/apology1/67.html) (Roberts-Donaldson translation)
+Source: Justin Martyr, [*First Apology* 67](https://logoslibrary.org/justin/apology1/67.html) (Roberts-Donaldson translation, logoslibrary.org)
 
 ## Question 6
 

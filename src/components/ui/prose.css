@@ -196,6 +196,32 @@
   color: var(--text-primary);
 }
 
+/* A quote with its source (src/utils/rehype-quote-sources.mjs): the rule moves
+   from the blockquote to the figure around it, so the caption sits inside the
+   rule too, smaller, in mono (chrome). Overrides the image figcaption below,
+   which is centred and italic. Unwrapped quotes keep the look above. */
+.blog-post article figure[data-quote] {
+  margin: 2rem 0;
+  padding: 0.25rem 0 0.25rem 1.25rem;
+  border-left: 3px solid var(--border-primary);
+}
+
+.blog-post article figure[data-quote] > blockquote {
+  margin: 0;
+  padding: 0;
+  border-left: 0;
+}
+
+.blog-post article figure[data-quote] > figcaption {
+  margin: 0.25rem 0 0.75rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  line-height: 1.5;
+  font-style: normal;
+  text-align: left;
+  color: var(--text-muted);
+}
+
 .blog-body blockquote p {
   margin: 0.75rem 0;
   color: inherit;

@@ -199,3 +199,160 @@ test.describe("links that leave the site", () => {
     expect(mixed.filter((l) => l.href.startsWith("https://theofficelines.com/api")).length).toBeGreaterThan(0);
   });
 });
+
+// Intent (2026-12-19): every quote block in the Eucharist post carries its
+// source inside the block, in smaller type. Built at build time by
+// src/utils/rehype-quote-sources.mjs (opt-in per post, frontmatter
+// quoteSources): a block quote and the "Source:" paragraph right after it
+// become <figure data-quote><blockquote/><figcaption/></figure>. The HTML spec
+// puts attribution outside the blockquote, hence figure and figcaption.
+test.describe("quote sources", () => {
+  // Revision (2026-12-19): the caption is a citation (author, the linked
+  // document, then translation and site as plain text); the "Source:" label
+  // in the markdown is only the plugin's pairing marker and is stripped.
+  test("every block quote is a figure with its source as the caption", async ({ page }) => {
+    await page.goto(URL);
+    const shape = await page.locator(".blog-body blockquote").evaluateAll((bqs) =>
+      bqs.map((bq) => {
+        const fig = bq.parentElement!;
+        return {
+          figure: fig.matches("figure[data-quote]"),
+          children: [...fig.children].map((c) => c.tagName),
+          caption: fig.querySelector(":scope > figcaption")?.textContent?.trim() ?? "",
+        };
+      })
+    );
+    expect(shape.length).toBeGreaterThan(30);
+    const wrong = shape.filter(
+      (s) => !s.figure || s.children.join() !== "BLOCKQUOTE,FIGCAPTION" || s.caption.length < 10 || /^Source/i.test(s.caption)
+    );
+    expect(wrong).toEqual([]);
+    await expect(page.locator(".blog-body figure[data-quote]")).toHaveCount(shape.length);
+  });
+
+  test("no Source paragraph is left straight after a quote", async ({ page }) => {
+    await page.goto(URL);
+    const stray = await page.locator(".blog-body blockquote + p, .blog-body figure[data-quote] + p").evaluateAll((ps) =>
+      ps.map((p) => p.textContent?.trim() ?? "").filter((t) => /^Sources?:/.test(t))
+    );
+    // Every quote's Source line was taken into its figure.
+    expect(stray).toEqual([]);
+  });
+
+  // Accept 4: Source lines that follow the author's own summary text, not a
+  // quote, stay plain paragraphs. (The intent listed five; the Reformed
+  // churches' "Sources:" line under the PCUSA summary is a sixth.)
+  const AFTER_SUMMARY = [
+    "The same section says",
+    "Short answer: Several branches do",
+    "The signs",
+    "PCUSA page:",
+    "A public-domain encyclopedia says the 1215 Lateran Council",
+    "57% of Southern Baptist churches",
+  ];
+
+  test("Source lines after summary text stay plain paragraphs", async ({ page }) => {
+    await page.goto(URL);
+    const plain = await page.evaluate(() =>
+      [...document.querySelectorAll(".blog-body > p")]
+        .filter((p) => /^Sources?:/.test(p.textContent?.trim() ?? ""))
+        .map((p) => (p.previousElementSibling?.tagName === "P" ? p.previousElementSibling.textContent!.trim() : `<${p.previousElementSibling?.tagName}>`))
+    );
+    const norm = (s: string) => s.replace(/[“”]/g, '"');
+    expect(plain.map(norm).map((t) => AFTER_SUMMARY.find((s) => t.startsWith(s)) ?? t)).toEqual(AFTER_SUMMARY);
+  });
+
+  test("the source sits inside the quote's rule, smaller, in mono", async ({ page }) => {
+    await page.goto(URL);
+    const fig = page.locator(".blog-body figure[data-quote]").first();
+    const look = await fig.evaluate((f) => {
+      const bq = f.querySelector("blockquote")!;
+      const cap = f.querySelector("figcaption")!;
+      const s = (el: Element) => getComputedStyle(el);
+      return {
+        figureBorder: s(f).borderLeftWidth,
+        quoteBorder: s(bq).borderLeftWidth,
+        quoteSize: parseFloat(s(bq.querySelector("p")!).fontSize),
+        capSize: parseFloat(s(cap).fontSize),
+        capFamily: s(cap).fontFamily,
+        capStyle: s(cap).fontStyle,
+        capAlign: s(cap).textAlign,
+        capLeft: cap.getBoundingClientRect().left,
+        quoteLeft: bq.getBoundingClientRect().left,
+        figLeft: f.getBoundingClientRect().left,
+        capLinkSize: parseFloat(s(cap.querySelector("a")!).fontSize),
+      };
+    });
+    expect(look.figureBorder).toBe("3px");
+    expect(look.quoteBorder).toBe("0px");
+    expect(look.capSize).toBe(12); // 0.75rem
+    expect(look.capSize).toBeLessThan(look.quoteSize);
+    expect(look.capLinkSize).toBe(look.capSize);
+    expect(look.capFamily).toContain("IBM Plex Mono");
+    expect(look.capStyle).toBe("normal");
+    expect(["left", "start"]).toContain(look.capAlign);
+    expect(look.capLeft).toBeGreaterThan(look.figLeft + 3);
+    expect(look.capLeft).toBe(look.quoteLeft);
+  });
+
+  test("links in a caption still open in a new tab", async ({ page }) => {
+    await page.goto(URL);
+    const links = await page
+      .locator(".blog-body figure[data-quote] figcaption a")
+      .evaluateAll((as) => as.map((a) => [a.getAttribute("target"), a.getAttribute("rel")]));
+    expect(links.length).toBeGreaterThan(30);
+    expect(links.filter(([t, r]) => t !== "_blank" || !/noopener/.test(r ?? ""))).toEqual([]);
+  });
+
+  test("Acts 2:42 and 2:46 each carry their own source", async ({ page }) => {
+    await page.goto(URL);
+    const caps = await page.locator(".blog-body figure[data-quote]").evaluateAll((fs) =>
+      fs
+        .filter((f) => /apostles' doctrine|apostles’ doctrine|from house to house/.test(f.textContent ?? ""))
+        .map((f) => [f.querySelector("figcaption")!.textContent!.trim(), f.querySelector("figcaption a")!.getAttribute("href")])
+    );
+    expect(caps).toEqual([
+      ["Luke, Acts 2:42 (KJV translation, bible.com)", "https://bible.com/bible/1/ACT.2.42,46-47"],
+      ["Luke, Acts 2:46 (KJV translation, biblestudytools.com)", "https://www.biblestudytools.com/concordances/treasury-of-scripture-knowledge/acts-2-46.html"],
+    ]);
+  });
+
+  // The link names the document, not the website; the site follows as plain
+  // text, its hostname without "www.". A few sources have no document title
+  // in the post yet, so their link is still the hostname (PENDING_TITLES).
+  const PENDING_TITLES = [
+    "mbcpathway.com",
+    "centerforbaptistrenewal.com",
+    "plymouthbrethren.org",
+    "anabaptistworld.org",
+    "calvarycch.org",
+    "eaglebrookchurch.com",
+    "christianitytoday.com",
+  ];
+
+  test("a caption links the document and names the site in plain text", async ({ page }) => {
+    await page.goto(URL);
+    const caps = await page.locator(".blog-body figure[data-quote] > figcaption").evaluateAll((cs) =>
+      cs.map((c) => {
+        const a = c.querySelector("a")!;
+        const plain = [...c.childNodes].filter((n) => n !== a).map((n) => n.textContent).join("");
+        return { link: a.textContent!.trim(), host: new URL(a.href).hostname.replace(/^www\./, ""), plain };
+      })
+    );
+    expect(caps.length).toBeGreaterThan(30);
+    const bareHost = (t: string) => /^[a-z0-9.-]+\.(org|com|ch|net)$/i.test(t);
+    const pending = caps.filter((c) => PENDING_TITLES.includes(c.host));
+    const done = caps.filter((c) => !PENDING_TITLES.includes(c.host));
+    expect(done.filter((c) => bareHost(c.link) || !c.plain.includes(c.host))).toEqual([]);
+    // pending ones are exactly the hostname link, until the author supplies titles
+    expect(pending.filter((c) => c.link !== c.host)).toEqual([]);
+  });
+
+  test("a post without the flag keeps its quotes as they were", async ({ page }) => {
+    await page.goto("/blogs/the-reality-of-rescript-optimization-claims/");
+    await expect(page.locator(".blog-body blockquote").first()).toBeVisible();
+    await expect(page.locator(".blog-body figure[data-quote]")).toHaveCount(0);
+    const border = await page.locator(".blog-body blockquote").first().evaluate((el) => getComputedStyle(el).borderLeftWidth);
+    expect(border).toBe("3px");
+  });
+});

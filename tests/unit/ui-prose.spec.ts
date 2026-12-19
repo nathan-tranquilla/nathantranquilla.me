@@ -33,3 +33,20 @@ for (const width of [375, 1280]) {
     expect(await page.locator("article > header h1").getAttribute("class")).toContain("post-title");
   });
 }
+
+// The /ui sample shows a quote with its source caption, styled as in the post.
+test("the sample quote's source caption looks like the post's", async ({ page }) => {
+  const look = (el: Element) => {
+    const c = getComputedStyle(el);
+    const f = el.closest("figure")!;
+    const fc = getComputedStyle(f);
+    return [c.fontFamily, c.fontSize, c.lineHeight, c.fontStyle, c.textAlign, c.margin, fc.borderLeft, fc.padding, fc.margin];
+  };
+  await page.goto("/ui");
+  const cap = page.locator(`${SECTION} figure[data-quote] > figcaption`);
+  await expect(cap).toHaveCount(1);
+  const fromUi = await cap.evaluate(look);
+  await page.goto(POST);
+  const fromPost = await page.locator(".blog-body figure[data-quote] > figcaption").first().evaluate(look);
+  expect(fromUi).toEqual(fromPost);
+});
