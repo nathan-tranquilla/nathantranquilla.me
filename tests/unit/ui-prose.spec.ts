@@ -50,3 +50,27 @@ test("the sample quote's source caption looks like the post's", async ({ page })
   const fromPost = await page.locator(".blog-body figure[data-quote] > figcaption").first().evaluate(look);
   expect(fromUi).toEqual(fromPost);
 });
+
+// The quote's Share control (send a quote, 2026-12-19) is in the library: the
+// /ui sample's caption ends with one, at rest and on a phone, looking as the
+// post's does.
+for (const width of [375, 1280]) {
+  test(`the sample quote's Share control looks like the post's at ${width}px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 900 });
+    const look = (el: Element) => {
+      const c = getComputedStyle(el);
+      return [c.fontFamily, c.fontSize, c.color, c.opacity, c.textTransform, c.letterSpacing, c.textDecorationLine, c.borderTopWidth, c.backgroundColor];
+    };
+    await page.goto("/ui");
+    await page.mouse.move(0, 0);
+    const share = page.locator(`${SECTION} figure[data-quote] > figcaption > button[data-quote-share]`);
+    await expect(share).toHaveCount(1);
+    await expect(share).toHaveText("Share");
+    const fromUi = await share.evaluate(look);
+    await page.goto(POST);
+    await page.waitForLoadState("networkidle");
+    await page.mouse.move(0, 0);
+    const fromPost = await page.locator(".blog-body figure[data-quote] button[data-quote-share]").first().evaluate(look);
+    expect(fromUi).toEqual(fromPost);
+  });
+}

@@ -1,0 +1,258 @@
+import { test, expect, type Page } from "@playwright/test";
+import { createHash } from "node:crypto";
+
+// Send a quote (intent approved 2026-12-19). Each quote in the Eucharist post
+// (figure[data-quote], from src/utils/rehype-quote-sources.mjs) ends its
+// caption with a small mono "Share" control. It sends three lines of text:
+// the quote in curly quotes, the citation, and the ORIGINAL source's URL,
+// never a link back to this site. The script is in src/layouts/Blog.astro;
+// the look is in src/components/ui/prose.css.
+
+const POST = "/blogs/the-eucharist-six-questions-with-patristic-sources/";
+
+const CYRIL = {
+  name: "Share quote: Cyril of Jerusalem, Catechetical Lecture 22 (Mystagogical 4), section 1",
+  text: [
+    "“Even of itself the teaching of the Blessed Paul is sufficient to give you a full assurance concerning those Divine Mysteries, of which having been deemed worthy, ye are become of the same body and blood with Christ. […] Since then He Himself declared and said of the Bread, This is My Body, who shall dare to doubt any longer? And since He has Himself affirmed and said, This is My Blood, who shall ever hesitate, saying, that it is not His blood?”",
+    "Cyril of Jerusalem, Catechetical Lecture 22 (Mystagogical 4), section 1",
+    "https://www.catholicculture.org/culture/library/fathers/view.cfm?recnum=2430",
+  ].join("\n"),
+};
+
+// No author: the caption starts with the link.
+const DIDACHE = {
+  name: "Share quote: Didache 10:3",
+  text: [
+    "“but to us Thou didst freely give spiritual food and drink and life eternal through Thy Servant.”",
+    "Didache 10:3",
+    "https://bkv.unifr.ch/works/cpg-1753/versions/the-teaching-of-the-twelve-apostles/divisions/11",
+  ].join("\n"),
+};
+
+// Preceded by a "Section 51:" paragraph, which is not part of the quote.
+const AMBROSE = {
+  name: "Share quote: Ambrose of Milan, On the Mysteries 9.51",
+  text: [
+    "“Moses was holding a rod, he cast it down and it became a serpent. Again, he took hold of the tail of the serpent and it returned to the nature of a rod. […] The streams of Egypt were running with a pure flow of water; of a sudden from the veins of the sources blood began to burst forth, and none could drink of the river. Again, at the prophet’s prayer the blood ceased, and the nature of water returned.”",
+    "Ambrose of Milan, On the Mysteries 9.51",
+    "https://biblehub.com/library/ambrose/works_and_letters_of_st_ambrose/chapter_ix_in_order_that.htm",
+  ].join("\n"),
+};
+
+// Records gtag calls and native shares. `share` is what navigator.share does:
+// resolve, reject as a cancelled sheet would, or not exist at all.
+async function stub(page: Page, share: "resolve" | "abort" | "none") {
+  await page.addInitScript((mode) => {
+    (window as any).__gtag = [];
+    (window as any).gtag = (...args: unknown[]) => (window as any).__gtag.push(args);
+    (window as any).__shared = [];
+    (window as any).__copied = [];
+    if (mode === "none") {
+      delete (Navigator.prototype as any).share;
+    } else {
+      (navigator as any).share = async (data: unknown) => {
+        (window as any).__shared.push(data);
+        if (mode === "abort") throw new DOMException("Share canceled", "AbortError");
+      };
+    }
+    // notice any copy, even where clipboard permission is not granted
+    const write = navigator.clipboard?.writeText?.bind(navigator.clipboard);
+    if (write) {
+      navigator.clipboard.writeText = (t: string) => {
+        (window as any).__copied.push(t);
+        return write(t);
+      };
+    }
+  }, share);
+}
+
+// quote_version: the first 8 hex chars of SHA-256 of the exact message text,
+// computed at build time, so a share in analytics can be tied to the exact
+// words sent at any commit.
+const version = (text: string) => createHash("sha256").update(text, "utf8").digest("hex").slice(0, 8);
+
+const shareEvents = (page: Page) =>
+  page.evaluate(() => (window as any).__gtag.filter((c: unknown[]) => c[0] === "event"));
+
+const quoteButton = (page: Page, name: string) =>
+  page.locator(".blog-body figure[data-quote] figcaption").getByRole("button", { name, exact: true });
+
+async function open(page: Page) {
+  await page.goto(POST);
+  await page.waitForLoadState("networkidle");
+}
+
+test.describe("the control", () => {
+  test.use({ viewport: { width: 1280, height: 800 }, hasTouch: false, isMobile: false });
+
+  test("every quote's caption ends with one Share button named for its source", async ({ page }) => {
+    await open(page);
+    const figures = page.locator(".blog-body figure[data-quote]");
+    expect(await figures.count()).toBeGreaterThan(20);
+    const rows = await figures.evaluateAll((fs) =>
+      fs.map((f) => {
+        const cap = f.querySelector("figcaption")!;
+        const buttons = cap.querySelectorAll("button");
+        const b = buttons[0];
+        return {
+          count: buttons.length,
+          last: b ? cap.lastElementChild === b : false,
+          type: b?.getAttribute("type"),
+          hidden: b ? b.hidden : null,
+          text: b?.textContent?.trim(),
+          label: b?.getAttribute("aria-label") ?? "",
+        };
+      })
+    );
+    for (const r of rows) {
+      expect(r).toMatchObject({ count: 1, last: true, type: "button", hidden: false, text: "Share" });
+      expect(r.label).toMatch(/^Share quote: \S/);
+    }
+    for (const q of [CYRIL, DIDACHE, AMBROSE]) await expect(quoteButton(page, q.name)).toHaveCount(1);
+  });
+
+  test("posts without quoteSources get no quote Share control", async ({ page }) => {
+    await page.goto("/blogs/the-reality-of-rescript-optimization-claims/");
+    await expect(page.locator(".blog-body blockquote").first()).toBeAttached();
+    await expect(page.locator(".blog-body button")).toHaveCount(0);
+  });
+
+  test("is set in IBM Plex Mono", async ({ page }) => {
+    await open(page);
+    const font = await quoteButton(page, CYRIL.name).evaluate((b) => getComputedStyle(b).fontFamily);
+    expect(font).toMatch(/IBM Plex Mono/);
+  });
+
+  test("on desktop it waits for the quote to be hovered or the button focused", async ({ page }) => {
+    await open(page);
+    const button = quoteButton(page, CYRIL.name);
+    const opacity = () => button.evaluate((b) => Number(getComputedStyle(b).opacity));
+    await button.scrollIntoViewIfNeeded();
+    await page.mouse.move(0, 0);
+    expect(await opacity()).toBe(0);
+
+    await button.locator("xpath=ancestor::figure").locator("blockquote").hover();
+    await expect.poll(opacity).toBeGreaterThan(0.9);
+
+    await page.mouse.move(0, 0);
+    await expect.poll(opacity).toBe(0);
+    await button.focus();
+    await expect.poll(opacity).toBeGreaterThan(0.9);
+  });
+});
+
+test.describe("on a phone", () => {
+  test.use({ viewport: { width: 375, height: 800 }, hasTouch: true, isMobile: true });
+
+  test("it is always there, faint", async ({ page }) => {
+    await open(page);
+    const button = quoteButton(page, CYRIL.name);
+    await expect(button).toBeVisible();
+    const opacity = await button.evaluate((b) => Number(getComputedStyle(b).opacity));
+    expect(opacity).toBeGreaterThan(0);
+    expect(opacity).toBeLessThan(1);
+  });
+});
+
+test.describe("sending", () => {
+  test.use({ viewport: { width: 1280, height: 800 }, permissions: ["clipboard-read", "clipboard-write"] });
+
+  for (const q of [CYRIL, DIDACHE, AMBROSE]) {
+    test(`shares exactly the quote, citation and source URL: ${q.name}`, async ({ page, baseURL }) => {
+      await stub(page, "resolve");
+      await open(page);
+      await quoteButton(page, q.name).click();
+      const shared = await page.evaluate(() => (window as any).__shared);
+      expect(shared).toEqual([{ text: q.text }]);
+      expect(Object.keys(shared[0])).toEqual(["text"]);
+      const all = JSON.stringify(shared);
+      expect(all).not.toContain("nathantranquilla.me");
+      expect(all).not.toContain(new URL(baseURL!).host);
+      expect(await page.evaluate(() => (window as any).__copied)).toEqual([]);
+    });
+  }
+
+  test("without navigator.share it copies the text and says Quote copied", async ({ page }) => {
+    await stub(page, "none");
+    await open(page);
+    await quoteButton(page, CYRIL.name).click();
+    expect(await page.evaluate(() => navigator.clipboard.readText())).toBe(CYRIL.text);
+    const toast = page.locator("[data-share-toast]");
+    await expect(toast).toBeVisible();
+    await expect(toast).toHaveText("Quote copied");
+  });
+
+  test("cancelling the share sheet neither copies nor shows a toast", async ({ page }) => {
+    const errors: Error[] = [];
+    page.on("pageerror", (e) => errors.push(e));
+    await stub(page, "abort");
+    await open(page);
+    await quoteButton(page, DIDACHE.name).click();
+    expect(await page.evaluate(() => (window as any).__shared)).toHaveLength(1);
+    await page.waitForTimeout(300);
+    expect(await page.evaluate(() => (window as any).__copied)).toEqual([]);
+    await expect(page.locator("[data-share-toast]")).toBeHidden();
+    expect(errors).toEqual([]);
+  });
+
+  test("sends a GA4 share event marked as a quote, keyed on its citation, without the quote's words", async ({ page }) => {
+    await stub(page, "none");
+    await open(page);
+    await quoteButton(page, CYRIL.name).click();
+    const copied = await page.evaluate(() => navigator.clipboard.readText());
+    expect(copied).toBe(CYRIL.text);
+    const events = await shareEvents(page);
+    expect(events).toEqual([
+      [
+        "event",
+        "share",
+        {
+          method: "clipboard",
+          content_type: "quote",
+          item_id: "Cyril of Jerusalem, Catechetical Lecture 22 (Mystagogical 4), section 1",
+          quote_version: version(copied),
+        },
+      ],
+    ]);
+    expect(events[0][2].quote_version).toMatch(/^[0-9a-f]{8}$/);
+    expect(JSON.stringify(events)).not.toMatch(/Blessed Paul|Divine Mysteries|catholicculture/);
+  });
+
+  test("with navigator.share the event's method is native, and each quote has its own version", async ({ page }) => {
+    await stub(page, "resolve");
+    await open(page);
+    await quoteButton(page, DIDACHE.name).click();
+    await quoteButton(page, CYRIL.name).click();
+    const shared: { text: string }[] = await page.evaluate(() => (window as any).__shared);
+    expect(shared.map((s) => s.text)).toEqual([DIDACHE.text, CYRIL.text]);
+    const events = await shareEvents(page);
+    expect(events).toEqual([
+      ["event", "share", { method: "native", content_type: "quote", item_id: "Didache 10:3", quote_version: version(shared[0].text) }],
+      [
+        "event",
+        "share",
+        {
+          method: "native",
+          content_type: "quote",
+          item_id: "Cyril of Jerusalem, Catechetical Lecture 22 (Mystagogical 4), section 1",
+          quote_version: version(shared[1].text),
+        },
+      ],
+    ]);
+    expect(events[0][2].quote_version).not.toBe(events[1][2].quote_version);
+  });
+});
+
+test("without JavaScript no Share control shows, and the citation link remains", async ({ browser }) => {
+  const context = await browser.newContext({ javaScriptEnabled: false });
+  const page = await context.newPage();
+  await page.goto(POST);
+  const figures = page.locator(".blog-body figure[data-quote]");
+  expect(await figures.count()).toBeGreaterThan(20);
+  await expect(page.locator(".blog-body figcaption button:visible")).toHaveCount(0);
+  await expect(page.locator(".blog-body figcaption").getByRole("button")).toHaveCount(0);
+  await expect(
+    page.locator(".blog-body figcaption a[href='https://www.catholicculture.org/culture/library/fathers/view.cfm?recnum=2430']").first()
+  ).toBeVisible();
+  await context.close();
+});

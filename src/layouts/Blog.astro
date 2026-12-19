@@ -187,16 +187,22 @@ try {
     }, 2000);
   }
 
+  // One GA4 `share` event per share, for the post and for a quote alike.
+  function trackShare(
+    method: "native" | "clipboard",
+    content_type: string,
+    item_id: string | undefined,
+    extra: Record<string, string> = {},
+  ) {
+    // gtag exists only on the production hostname
+    (window as any).gtag?.("event", "share", { method, content_type, item_id, ...extra });
+  }
+
   button?.addEventListener("click", async () => {
     const { title = "", url = location.href, hash } = button.dataset;
     const native = "share" in navigator && matchMedia("(pointer: coarse)").matches;
 
-    // gtag exists only on the production hostname
-    (window as any).gtag?.("event", "share", {
-      method: native ? "native" : "clipboard",
-      content_type: "article",
-      item_id: hash,
-    });
+    trackShare(native ? "native" : "clipboard", "article", hash);
 
     if (native) {
       // a cancelled share sheet rejects; there is nothing to tell the reader
@@ -206,6 +212,34 @@ try {
       showToast("Link copied");
     }
   });
+
+  // Quote shares (src/utils/rehype-quote-sources.mjs renders them hidden, so
+  // without JS there is no dead button, and builds the message). A quote goes
+  // out as three lines of text: its words in curly quotes, its citation, and
+  // the ORIGINAL source's URL, never this site's. No `url` field: some share
+  // targets drop the text when one is given. Where navigator.share exists it
+  // is used; otherwise the text is copied. The analytics carry the citation and the message's
+  // build-time hash (quote_version), never the quote's words.
+  for (const share of document.querySelectorAll<HTMLButtonElement>(".blog-body button[data-quote-share]")) {
+    share.hidden = false;
+    share.addEventListener("click", async () => {
+      const { citation = "", text = "", quoteVersion = "" } = share.dataset;
+      const native = "share" in navigator;
+      trackShare(native ? "native" : "clipboard", "quote", citation, { quote_version: quoteVersion });
+
+      if (native) {
+        // a cancelled share sheet rejects; there is nothing to tell the reader
+        await navigator.share({ text }).catch(() => {});
+      } else {
+        try {
+          await navigator.clipboard.writeText(text);
+          showToast("Quote copied");
+        } catch {
+          // clipboard refused (permissions, insecure context): nothing was copied
+        }
+      }
+    });
+  }
 
   // Section links: each post heading is a link to itself (src/utils/rehype-section-links.mjs).
   // Without JS it is a plain anchor; with it, a click copies the section's full

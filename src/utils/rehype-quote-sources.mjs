@@ -10,6 +10,23 @@
 // follows anything other than a block quote (summary text, say) is left as it
 // is, and so is every post without the flag. The look is in
 // src/components/ui/prose.css.
+//
+// Each caption also ends with a "Share" button (data-quote-share) that sends
+// the quote as a text message: the quote, its citation, and the source's own
+// URL. It is rendered `hidden`, and the script in src/layouts/Blog.astro
+// reveals and wires it, so without JavaScript there is no dead button.
+//
+// The whole message is worked out here, at build time, so it can be
+// reproduced from the markdown at any commit:
+//   line 1  the blockquote's paragraphs, joined by a space, whitespace
+//           collapsed, in curly quotes
+//   line 2  the citation: the caption's text less the trailing
+//           "(translation, host)" parenthetical after its last link
+//   line 3  the first link's href, unchanged
+// data-quote-version is the first 8 hex chars of SHA-256 of those exact
+// bytes, sent to analytics in place of the words themselves.
+import { createHash } from "node:crypto";
+
 const LABEL = /^\s*Sources?:\s*/;
 
 const isElement = (node, tag) => node?.type === "element" && node.tagName === tag;
@@ -23,6 +40,62 @@ const withoutLabel = (children) => {
   if (first?.type !== "text") return children;
   const value = first.value.replace(LABEL, "");
   return value ? [{ ...first, value }, ...rest] : rest;
+};
+
+// The caption as plain text, less a parenthetical that closes it after the
+// last link (the link text itself may hold parentheses, so only text after the
+// last element is looked at).
+const citationOf = (children) => {
+  let last = -1;
+  children.forEach((c, i) => c.type === "element" && (last = i));
+  const head = children.slice(0, last + 1).map(textOf).join("");
+  const tail = children.slice(last + 1).map(textOf).join("").replace(/\s*\([^]*\)\s*$/, "");
+  return (head + tail).replace(/\s+/g, " ").trim();
+};
+
+const firstHref = (node) => {
+  if (isElement(node, "a") && node.properties?.href) return String(node.properties.href);
+  for (const c of node.children ?? []) {
+    const href = firstHref(c);
+    if (href) return href;
+  }
+  return null;
+};
+
+const quoteOf = (blockquote) => {
+  const paragraphs = blockquote.children.filter((c) => isElement(c, "p"));
+  const words = paragraphs.map(textOf).join(" ").replace(/\s+/g, " ").trim();
+  return `\u201c${words}\u201d`;
+};
+
+const shareButton = (blockquote, caption) => {
+  const citation = citationOf(caption);
+  const url = firstHref({ children: caption });
+  if (!citation || !url) return [];
+  const text = `${quoteOf(blockquote)}\n${citation}\n${url}`;
+  return [
+    { type: "text", value: " " },
+    {
+      type: "element",
+      tagName: "button",
+      properties: {
+        type: "button",
+        hidden: true,
+        dataUi: "quote-share",
+        dataQuoteShare: "",
+        dataCitation: citation,
+        dataText: text,
+        dataQuoteVersion: createHash("sha256").update(text, "utf8").digest("hex").slice(0, 8),
+        ariaLabel: `Share quote: ${citation}`,
+      },
+      children: [{ type: "text", value: "Share" }],
+    },
+  ];
+};
+
+const caption = (blockquote, children) => {
+  const kids = withoutLabel(children);
+  return [...kids, ...shareButton(blockquote, kids)];
 };
 
 const wrap = (parent) => {
@@ -39,7 +112,7 @@ const wrap = (parent) => {
           type: "element",
           tagName: "figure",
           properties: { dataQuote: "" },
-          children: [node, { type: "element", tagName: "figcaption", properties: {}, children: withoutLabel(p.children) }],
+          children: [node, { type: "element", tagName: "figcaption", properties: {}, children: caption(node, p.children) }],
         });
         i = j;
         continue;

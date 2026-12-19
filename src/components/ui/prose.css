@@ -222,6 +222,56 @@
   color: var(--text-muted);
 }
 
+/* Quote share: the "Share" control that ends a quote's caption (rendered by
+   src/utils/rehype-quote-sources.mjs, revealed and wired by Blog.astro). The
+   house pattern of the heading "#": mono (chrome), small, plain text rather
+   than a button-shaped button; faint on a phone as the tap hint; where a
+   pointer can hover, it waits for the quote to be hovered or the button to
+   take keyboard focus. A library control: it carries data-ui="quote-share"
+   and is demoed on /ui. */
+.blog-post article figure[data-quote] button[data-quote-share] {
+  margin-left: 0.5em;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: inherit;
+  line-height: inherit;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+  cursor: pointer;
+  opacity: 0.6;
+  transition: opacity 0.15s ease, color 0.15s ease;
+}
+
+.blog-post article figure[data-quote] button[data-quote-share][hidden] {
+  display: none;
+}
+
+.blog-post article figure[data-quote] button[data-quote-share]:hover {
+  color: var(--accent-strong);
+}
+
+.blog-post article figure[data-quote] button[data-quote-share]:focus-visible {
+  outline: 2px solid var(--accent-strong);
+  outline-offset: 2px;
+}
+
+@media (hover: hover) and (min-width: 768px) {
+  .blog-post article figure[data-quote] button[data-quote-share] {
+    opacity: 0;
+  }
+
+  .blog-post article figure[data-quote]:hover button[data-quote-share],
+  .blog-post article figure[data-quote] button[data-quote-share]:focus-visible {
+    opacity: 1;
+  }
+}
+
 .blog-body blockquote p {
   margin: 0.75rem 0;
   color: inherit;

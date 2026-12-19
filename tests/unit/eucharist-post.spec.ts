@@ -308,7 +308,12 @@ test.describe("quote sources", () => {
     const caps = await page.locator(".blog-body figure[data-quote]").evaluateAll((fs) =>
       fs
         .filter((f) => /apostles' doctrine|apostles’ doctrine|from house to house/.test(f.textContent ?? ""))
-        .map((f) => [f.querySelector("figcaption")!.textContent!.trim(), f.querySelector("figcaption a")!.getAttribute("href")])
+        .map((f) => {
+          // the caption's citation, less the quote's Share control (quote-share.spec.ts)
+          const cap = f.querySelector("figcaption")!.cloneNode(true) as Element;
+          cap.querySelector("button[data-quote-share]")?.remove();
+          return [cap.textContent!.trim(), f.querySelector("figcaption a")!.getAttribute("href")];
+        })
     );
     expect(caps).toEqual([
       ["Luke, Acts 2:42 (KJV translation, bible.com)", "https://bible.com/bible/1/ACT.2.42,46-47"],
