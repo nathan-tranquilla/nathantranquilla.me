@@ -123,6 +123,35 @@ test.describe("the control", () => {
     expect(font).toMatch(/IBM Plex Mono/);
   });
 
+  // Title case, then a share icon (Lucide's square-arrow-out-up-right), about
+  // a cap high. The name is unchanged.
+  test("reads Share in title case, followed by one hidden share icon a cap high", async ({ page }) => {
+    await open(page);
+    const button = quoteButton(page, CYRIL.name);
+    await button.scrollIntoViewIfNeeded();
+    await button.focus();
+    const look = await button.evaluate((b) => {
+      const svgs = b.querySelectorAll("svg");
+      const s = svgs[0];
+      return {
+        transform: getComputedStyle(b).textTransform,
+        rendered: (b as HTMLElement).innerText.trim(),
+        svgs: svgs.length,
+        hidden: s?.getAttribute("aria-hidden"),
+        last: b.lastElementChild === s,
+        fontSize: parseFloat(getComputedStyle(b).fontSize),
+        height: s ? s.getBoundingClientRect().height : 0,
+      };
+    });
+    expect(look.transform).toBe("none");
+    expect(look.rendered).toBe("Share");
+    expect(look.svgs).toBe(1);
+    expect(look.hidden).toBe("true");
+    expect(look.last).toBe(true);
+    expect(Math.abs(look.height - look.fontSize * 0.7)).toBeLessThan(2.5);
+    await expect(button).toHaveAccessibleName(CYRIL.name);
+  });
+
   test("on desktop it waits for the quote to be hovered or the button focused", async ({ page }) => {
     await open(page);
     const button = quoteButton(page, CYRIL.name);

@@ -239,13 +239,22 @@
   font-size: inherit;
   line-height: inherit;
   letter-spacing: 0.07em;
-  text-transform: uppercase;
   text-decoration: underline;
   text-underline-offset: 3px;
   text-decoration-thickness: 1px;
   cursor: pointer;
   opacity: 0.6;
   transition: opacity 0.15s ease, color 0.15s ease;
+}
+
+/* The share icon after the word (Lucide's square-arrow-out-up-right, ISC), a
+   cap high on the baseline, as the post's own Share button draws its arrow. */
+.blog-post article figure[data-quote] button[data-quote-share] svg {
+  display: inline-block;
+  width: 1cap;
+  height: 1cap;
+  margin-left: 0.4em;
+  vertical-align: baseline;
 }
 
 .blog-post article figure[data-quote] button[data-quote-share][hidden] {

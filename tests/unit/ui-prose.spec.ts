@@ -74,3 +74,29 @@ for (const width of [375, 1280]) {
     expect(fromUi).toEqual(fromPost);
   });
 }
+
+// The /ui sample's Share control reads in title case and ends with the same
+// aria-hidden share icon, about a cap high; its name is unchanged.
+test("the sample quote's Share control reads Share with one hidden share icon", async ({ page }) => {
+  await page.goto("/ui");
+  const share = page.locator(`${SECTION} figure[data-quote] > figcaption > button[data-quote-share]`);
+  await share.scrollIntoViewIfNeeded();
+  const look = await share.evaluate((b) => {
+    const svgs = b.querySelectorAll("svg");
+    const s = svgs[0];
+    return {
+      transform: getComputedStyle(b).textTransform,
+      rendered: (b as HTMLElement).innerText.trim(),
+      svgs: svgs.length,
+      hidden: s?.getAttribute("aria-hidden"),
+      fontSize: parseFloat(getComputedStyle(b).fontSize),
+      height: s ? s.getBoundingClientRect().height : 0,
+    };
+  });
+  expect(look.transform).toBe("none");
+  expect(look.rendered).toBe("Share");
+  expect(look.svgs).toBe(1);
+  expect(look.hidden).toBe("true");
+  expect(Math.abs(look.height - look.fontSize * 0.7)).toBeLessThan(2.5);
+  await expect(share).toHaveAccessibleName("Share quote: Paul, 1 Corinthians 10:16");
+});

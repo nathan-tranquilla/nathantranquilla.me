@@ -11,7 +11,7 @@
 // is, and so is every post without the flag. The look is in
 // src/components/ui/prose.css.
 //
-// Each caption also ends with a "Share" button (data-quote-share) that sends
+// Each caption also ends with a "Share" button and share icon (data-quote-share) that sends
 // the quote as a text message: the quote, its citation, and the source's own
 // URL. It is rendered `hidden`, and the script in src/layouts/Blog.astro
 // reveals and wires it, so without JavaScript there is no dead button.
@@ -68,6 +68,25 @@ const quoteOf = (blockquote) => {
   return `\u201c${words}\u201d`;
 };
 
+// The share icon after the word: Lucide's square-arrow-out-up-right
+// (lucide-static, ISC licence), paths verbatim. Decorative; the button's
+// aria-label names it. Sized and spaced in prose.css.
+const ICON_PATHS = ["M21 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h6", "m21 3-9 9", "M15 3h6v6"];
+const shareIcon = () => ({
+  type: "element",
+  tagName: "svg",
+  properties: {
+    ariaHidden: "true",
+    viewBox: "0 0 24 24",
+    fill: "none",
+    stroke: "currentColor",
+    strokeWidth: "2",
+    strokeLinecap: "round",
+    strokeLinejoin: "round",
+  },
+  children: ICON_PATHS.map((d) => ({ type: "element", tagName: "path", properties: { d }, children: [] })),
+});
+
 const shareButton = (blockquote, caption) => {
   const citation = citationOf(caption);
   const url = firstHref({ children: caption });
@@ -88,7 +107,7 @@ const shareButton = (blockquote, caption) => {
         dataQuoteVersion: createHash("sha256").update(text, "utf8").digest("hex").slice(0, 8),
         ariaLabel: `Share quote: ${citation}`,
       },
-      children: [{ type: "text", value: "Share" }],
+      children: [{ type: "text", value: "Share" }, shareIcon()],
     },
   ];
 };
