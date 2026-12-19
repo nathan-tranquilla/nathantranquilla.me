@@ -10,7 +10,9 @@ externalLinksInNewTab: true
 quoteSources: true
 ---
 
-This follows [The Eucharist: Six Questions With Patristic Sources](/blogs/the-eucharist-six-questions-with-patristic-sources/). That post asked what the Eucharist is. This one asks who may celebrate it, how those ministers were appointed, and what happened when churches divided. Here is what I found.
+This follows [The Eucharist: Six Questions With Patristic Sources](/blogs/the-eucharist-six-questions-with-patristic-sources/). That post asked what the Eucharist is. This one asks who may celebrate it, how those ministers were appointed, and what happened when churches divided.
+
+The goal is to get clarity on what the early Church believed, from its own writings. So the answers come from early patristic texts, from the New Testament to the late fourth century, not from later history or modern scholarship. The one exception is Question 3, which asks about churches today, so it cites those churches' own statements. Here is what I found.
 
 ## Summary
 
