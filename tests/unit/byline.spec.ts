@@ -33,7 +33,8 @@ test("the post byline shows the date in words, as a machine-readable <time>", as
 test("the homepage and blog list use the same date wording", async ({ page }) => {
   for (const url of ["/", "/blogs/"]) {
     await page.goto(url);
-    await expect(page.getByText("October 1, 2026").first(), url).toBeVisible();
+    // The newest post, so it is on the home page (which lists only three).
+    await expect(page.getByText("December 19, 2026").first(), url).toBeVisible();
   }
 });
 

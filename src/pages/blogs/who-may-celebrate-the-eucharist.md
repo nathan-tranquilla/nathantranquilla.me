@@ -2,7 +2,7 @@
 layout: ../../layouts/Blog.astro
 title: "Who May Celebrate the Eucharist? Authority, Succession and Schism in the Early Church"
 hash: "web7s4"
-description: "Who had authority to celebrate the Eucharist in the early Church, how bishops were appointed, which churches claim apostolic succession today, and how early schisms were regarded, with a linked source for every claim."
+description: "Who could celebrate the Eucharist in the early Church, how bishops were appointed, who claims apostolic succession, and how schisms were judged, with sources."
 author: Nathan Tranquilla
 date: "2026/12/19"
 tags: ["Theology"]

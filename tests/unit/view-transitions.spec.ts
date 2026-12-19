@@ -5,8 +5,9 @@ import { test, expect, type Page } from "@playwright/test";
 // a name built from its permanent hash, the same on the home page, the blog
 // list and the post itself, so each travels into place on its own. They must
 // all move in one shared direction, so nothing crosses anything else.
-const HASH = "95cdjm";
-const POST = "/blogs/making-my-money-decisions-mechanical-with-ai-and-plain-text-accounting/";
+// The post must be on the home page, which lists only the newest three.
+const HASH = "web7s4";
+const POST = "/blogs/who-may-celebrate-the-eucharist/";
 const PAGES = ["/", "/blogs/", POST];
 const PARTS = ["title", "byline", "tags"];
 
@@ -41,9 +42,9 @@ test("the named pieces carry the post's own text", async ({ page }) => {
         (els, n) => els.find((e) => getComputedStyle(e).viewTransitionName === n)?.textContent ?? "",
         `post-${HASH}-${part}`
       );
-    expect(await byName("title"), url).toContain("Making My Money Decisions Mechanical");
-    expect(await byName("byline"), url).toContain("October 1, 2026");
-    expect(await byName("tags"), url).toContain("Finance");
+    expect(await byName("title"), url).toContain("Who May Celebrate the Eucharist?");
+    expect(await byName("byline"), url).toContain("December 19, 2026");
+    expect(await byName("tags"), url).toContain("Theology");
   }
 });
 
