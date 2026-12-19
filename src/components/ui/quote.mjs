@@ -1,0 +1,126 @@
+// UI library: Quote, the builder. One place that turns a block quote and its
+// citation into the figure a reader sees:
+//
+//   <figure data-quote><blockquote>…</blockquote><figcaption>… Share</figcaption></figure>
+//
+// Pure functions over hast (the HTML syntax tree), with no knowledge of
+// markdown. Two callers, so the two can never drift apart:
+//   - src/utils/rehype-quote-sources.mjs, for a `>` quote followed by a
+//     "Source:" paragraph in a markdown post;
+//   - src/components/ui/Quote.astro, for hand-built pages.
+// The look is in src/components/ui/prose.css; the Share click is wired by
+// src/components/ui/share.ts.
+//
+// The HTML spec keeps attribution out of the blockquote itself, hence figure
+// and figcaption.
+//
+// Each caption ends with a "Share" button and share icon (data-quote-share)
+// that sends the quote as a text message: the quote, its citation, and the
+// source's own URL. It is rendered `hidden`, and the share script reveals
+// and wires it, so without JavaScript there is no dead button.
+//
+// The whole message is worked out here, at build time, so it can be
+// reproduced from the source at any commit:
+//   line 1  the blockquote's paragraphs, joined by a space, whitespace
+//           collapsed, in curly quotes (unless the text already opens and
+//           closes with quotation marks of its own)
+//   line 2  the citation: the caption's text less the trailing
+//           "(translation, host)" parenthetical after its last link
+//   line 3  the first link's href, unchanged
+// data-quote-version is the first 8 hex chars of SHA-256 of those exact
+// bytes, sent to analytics in place of the words themselves.
+import { createHash } from "node:crypto";
+
+export const isElement = (node, tag) => node?.type === "element" && node.tagName === tag;
+
+export const textOf = (node) => (node.type === "text" ? node.value : (node.children ?? []).map(textOf).join(""));
+
+// The caption as plain text, less a parenthetical that closes it after the
+// last link (the link text itself may hold parentheses, so only text after the
+// last element is looked at).
+export const citationOf = (children) => {
+  let last = -1;
+  children.forEach((c, i) => c.type === "element" && (last = i));
+  const head = children.slice(0, last + 1).map(textOf).join("");
+  const tail = children.slice(last + 1).map(textOf).join("").replace(/\s*\([^]*\)\s*$/, "");
+  return (head + tail).replace(/\s+/g, " ").trim();
+};
+
+export const firstHref = (node) => {
+  if (isElement(node, "a") && node.properties?.href) return String(node.properties.href);
+  for (const c of node.children ?? []) {
+    const href = firstHref(c);
+    if (href) return href;
+  }
+  return null;
+};
+
+const BROUGHT_MARKS = /^["“][^]*["”]$/;
+
+export const quoteOf = (blockquote) => {
+  const paragraphs = blockquote.children.filter((c) => isElement(c, "p"));
+  const words = paragraphs.map(textOf).join(" ").replace(/\s+/g, " ").trim();
+  // A quote that already opens and closes with quotation marks is sent as is.
+  if (BROUGHT_MARKS.test(words)) return words;
+  return `“${words}”`;
+};
+
+export const quoteVersion = (text) => createHash("sha256").update(text, "utf8").digest("hex").slice(0, 8);
+
+// The share icon after the word: Lucide's square-arrow-out-up-right
+// (lucide-static, ISC licence), paths verbatim. Decorative; the button's
+// aria-label names it. Sized and spaced in prose.css.
+const ICON_PATHS = ["M21 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h6", "m21 3-9 9", "M15 3h6v6"];
+export const shareIcon = () => ({
+  type: "element",
+  tagName: "svg",
+  properties: {
+    ariaHidden: "true",
+    viewBox: "0 0 24 24",
+    fill: "none",
+    stroke: "currentColor",
+    strokeWidth: "2",
+    strokeLinecap: "round",
+    strokeLinejoin: "round",
+  },
+  children: ICON_PATHS.map((d) => ({ type: "element", tagName: "path", properties: { d }, children: [] })),
+});
+
+// The button, with the space before it; nothing when the caption has no
+// citation text or no link to send.
+export const shareButton = (blockquote, caption) => {
+  const citation = citationOf(caption);
+  const url = firstHref({ children: caption });
+  if (!citation || !url) return [];
+  const text = `${quoteOf(blockquote)}\n${citation}\n${url}`;
+  return [
+    { type: "text", value: " " },
+    {
+      type: "element",
+      tagName: "button",
+      properties: {
+        type: "button",
+        hidden: true,
+        dataUi: "quote-share",
+        dataQuoteShare: "",
+        dataCitation: citation,
+        dataText: text,
+        dataQuoteVersion: quoteVersion(text),
+        ariaLabel: `Share quote: ${citation}`,
+      },
+      children: [{ type: "text", value: "Share" }, shareIcon()],
+    },
+  ];
+};
+
+// The figure: the blockquote as given, then a caption of the citation
+// (already without any "Source:" label) and its Share button.
+export const quoteFigure = (blockquote, caption) => ({
+  type: "element",
+  tagName: "figure",
+  properties: { dataQuote: "" },
+  children: [
+    blockquote,
+    { type: "element", tagName: "figcaption", properties: {}, children: [...caption, ...shareButton(blockquote, caption)] },
+  ],
+});
