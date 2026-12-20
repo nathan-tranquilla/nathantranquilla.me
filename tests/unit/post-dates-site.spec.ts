@@ -108,3 +108,17 @@ test("llms.txt gives each post its git published date", async ({ request }) => {
     expect(body, slug).toMatch(new RegExp(`/blogs/${slug}\\): Published ${iso(published)}\\.`));
   }
 });
+
+// Revised Accept 2 (2026-12-20): formatting-only commits don't date a post.
+// e01752e (2026-09-23) only changed heading levels across 13 posts, and
+// 634e62b (2026-09-26) only swapped CTA markup for the Button component. On
+// 2026-09-23 only 71808f4, which added links to three posts, changed words.
+test("heading-level and CTA-markup commits don't count as updates", async ({ page }) => {
+  const dates = await gitPostDates();
+  const onSep23 = Object.entries(dates).filter(([, d]) => d.updated === "2026/09/23" && d.updated > d.published).map(([s]) => s).sort();
+  expect(onSep23).toEqual(["coding-is-not-for-humans", "typescript-has-a-big-problem", "why-every-desk-job-is-becoming-an-ai-apprenticeship"]);
+  const slug = "taking-responsibility-for-your-ai-generated-code";
+  expect(dates[slug]).toEqual({ published: "2026/09/23", updated: "2026/09/23" });
+  await page.goto(`/blogs/${slug}/`);
+  await expect(page.locator("article > header [data-byline] [data-updated]")).toHaveCount(0);
+});
