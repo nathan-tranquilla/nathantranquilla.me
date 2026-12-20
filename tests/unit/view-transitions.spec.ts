@@ -1,4 +1,6 @@
 import { test, expect, type Page } from "@playwright/test";
+import { formatPostDate } from "../../src/utils/dates";
+import { gitPostDates } from "../helpers/posts";
 
 // Cross-document view transitions (@view-transition in global.css) morph
 // matching elements between pages. A post's title, byline and tags each carry
@@ -35,6 +37,7 @@ for (const url of PAGES) {
 }
 
 test("the named pieces carry the post's own text", async ({ page }) => {
+  const { published } = (await gitPostDates())["who-may-administer-the-eucharist"];
   for (const url of PAGES) {
     await page.goto(url);
     const byName = (part: string) =>
@@ -43,7 +46,7 @@ test("the named pieces carry the post's own text", async ({ page }) => {
         `post-${HASH}-${part}`
       );
     expect(await byName("title"), url).toContain("Who May Administer the Eucharist?");
-    expect(await byName("byline"), url).toContain("December 19, 2026");
+    expect(await byName("byline"), url).toContain(formatPostDate(published));
     expect(await byName("tags"), url).toContain("Theology");
   }
 });

@@ -1,5 +1,6 @@
 import { test, expect, type Page } from "@playwright/test";
 import { formatPostDate, isoPostDate } from "../../src/utils/dates";
+import { gitPostDates } from "../helpers/posts";
 
 // The byline under a post title: author and date, set slightly into the page
 // (a letterpress inset), with the date written for people, not as 2026/10/01.
@@ -22,19 +23,22 @@ test.describe("post dates", () => {
 const byline = (page: Page) => page.locator("article > header [data-byline]");
 
 test("the post byline shows the date in words, as a machine-readable <time>", async ({ page }) => {
+  // The published date comes from git (post-dates-site.spec.ts covers every post).
+  const { published } = (await gitPostDates())[POST.split("/")[2]];
   await page.goto(POST);
   await expect(byline(page)).toContainText("Nathan Tranquilla");
-  const time = byline(page).locator("time");
-  await expect(time).toHaveText("October 1, 2026");
-  await expect(time).toHaveAttribute("datetime", "2026-10-01");
-  await expect(page.locator("article > header")).not.toContainText("2026/10/01");
+  const time = byline(page).locator("time").first();
+  await expect(time).toHaveText(formatPostDate(published));
+  await expect(time).toHaveAttribute("datetime", isoPostDate(published));
+  await expect(page.locator("article > header")).not.toContainText(published);
 });
 
 test("the homepage and blog list use the same date wording", async ({ page }) => {
+  // The newest post, so it is on the home page (which lists only three).
+  const newest = Object.values(await gitPostDates()).map((d) => d.published).sort().at(-1)!;
   for (const url of ["/", "/blogs/"]) {
     await page.goto(url);
-    // The newest post, so it is on the home page (which lists only three).
-    await expect(page.getByText("December 19, 2026").first(), url).toBeVisible();
+    await expect(page.getByText(formatPostDate(newest)).first(), url).toBeVisible();
   }
 });
 

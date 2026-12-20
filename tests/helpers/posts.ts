@@ -25,3 +25,20 @@ export function postHash(file: string): string | undefined {
   const frontmatter = source.match(/^---\n([\s\S]*?)\n---/)?.[1] ?? "";
   return frontmatter.match(/^hash:\s*"?([^"\n]*)"?\s*$/m)?.[1];
 }
+
+/**
+ * Every post's git-derived dates ("YYYY/MM/DD"), as the build computes them
+ * (src/utils/PostDates.res; run `pnpm res:build` first). Keyed by slug.
+ */
+export async function gitPostDates(): Promise<Record<string, { published: string; updated: string }>> {
+  // @ts-ignore compiled ReScript has no type declarations
+  const PostDates = await import("../../src/utils/PostDates.res.mjs");
+  const root = process.cwd();
+  const today = PostDates.today();
+  return Object.fromEntries(
+    fs
+      .readdirSync(POSTS_DIR)
+      .filter((f) => f.endsWith(".md"))
+      .map((f) => [f.replace(/\.md$/, ""), PostDates.forPost(root, path.join(POSTS_DIR, f), today)]),
+  );
+}

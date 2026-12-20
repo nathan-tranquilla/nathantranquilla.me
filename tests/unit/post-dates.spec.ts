@@ -131,3 +131,23 @@ test.describe("PostDates.forPost: dates from git history", () => {
     expect(PostDates.forPost(root, "src/pages/blogs/brand-new.md", TODAY)).toEqual({ published: TODAY, updated: TODAY });
   });
 });
+
+test("PostDates.today is the build machine's local date, as YYYY/MM/DD", () => {
+  const now = new Date();
+  const pad = (n: number) => String(n).padStart(2, "0");
+  expect(PostDates.today()).toBe(`${now.getFullYear()}/${pad(now.getMonth() + 1)}/${pad(now.getDate())}`);
+});
+
+test("PostDates.forFile finds the repo from an absolute path, from any working directory", () => {
+  const root = process.cwd();
+  const file = path.join(root, "src/pages/blogs/the-eucharist-six-questions-with-patristic-sources.md");
+  const here = process.cwd();
+  process.chdir(tmpdir());
+  try {
+    expect(PostDates.forFile(file)).toEqual(
+      PostDates.forPost(root, "src/pages/blogs/the-eucharist-six-questions-with-patristic-sources.md", PostDates.today()),
+    );
+  } finally {
+    process.chdir(here);
+  }
+});

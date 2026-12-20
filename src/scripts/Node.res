@@ -43,3 +43,4 @@ external execFileSync: (string, array<string>, execOptions) => string = "execFil
 
 // more of the path module
 @module("path") external relativePath: (string, string) => string = "relative"
+@module("fs") external realpathSync: string => string = "realpathSync"

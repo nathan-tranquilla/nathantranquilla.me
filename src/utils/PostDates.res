@@ -113,3 +113,52 @@ let forPost = (root: string, path: string, today: string): dates => {
   | _ => {published: today, updated: today}
   }
 }
+
+let pad2 = (n: int) => n->Int.toString->String.padStart(2, "0")
+
+// The build machine's local calendar date, "YYYY/MM/DD": the date an
+// uncommitted change is given.
+let today = (): string => {
+  let now = Date.make()
+  `${now->Date.getFullYear->Int.toString}/${pad2(now->Date.getMonth + 1)}/${pad2(now->Date.getDate)}`
+}
+
+let roots: dict<string> = Dict.make()
+
+// The top of the repo (or worktree) holding a directory.
+let rootOf = (dir: string): string =>
+  switch roots->Dict.get(dir) {
+  | Some(root) => root
+  | None => {
+      let root = git(dir, ["rev-parse", "--show-toplevel"])->String.trim
+      roots->Dict.set(dir, root)
+      root
+    }
+  }
+
+let cache: dict<dates> = Dict.make()
+
+// A post's dates from its absolute path, whatever the working directory, so
+// a build in a throwaway worktree reads that worktree's history. Memoised for
+// the build; the key holds HEAD and the working copy's fingerprint, so the
+// dev server notices a new commit or an edit.
+let forFile = (file: string): dates => {
+  let real = Node.realpathSync(file)
+  let root = rootOf(Node.dirname(real))
+  let path = Node.relativePath(root, real)
+  let day = today()
+  let key = [
+    real,
+    git(root, ["rev-parse", "HEAD"])->String.trim,
+    fingerprint(Node.readFileSync(real, "utf8")),
+    day,
+  ]->Array.join("\x00")
+  switch cache->Dict.get(key) {
+  | Some(dates) => dates
+  | None => {
+      let dates = forPost(root, path, day)
+      cache->Dict.set(key, dates)
+      dates
+    }
+  }
+}
