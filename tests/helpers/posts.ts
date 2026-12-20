@@ -6,8 +6,8 @@ import type { APIRequestContext } from "@playwright/test";
  * Published post paths, read from the blog index.
  *
  * Not from the sitemap: that is generated at build time only, so anything
- * depending on it passes against `astro preview` and fails against `pnpm dev`,
- * which is what CI runs.
+ * depending on it passes against `astro preview` and fails against `astro dev`,
+ * which is what the suite runs against.
  */
 export async function postPaths(request: APIRequestContext): Promise<string[]> {
   const html = await (await request.get("/blogs/")).text();
@@ -28,7 +28,7 @@ export function postHash(file: string): string | undefined {
 
 /**
  * Every post's git-derived dates ("YYYY/MM/DD"), as the build computes them
- * (src/utils/PostDates.res; run `pnpm res:build` first). Keyed by slug.
+ * (src/utils/PostDates.res; rake test compiles it first). Keyed by slug.
  */
 export async function gitPostDates(): Promise<Record<string, { published: string; updated: string }>> {
   // @ts-ignore compiled ReScript has no type declarations

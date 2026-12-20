@@ -68,7 +68,8 @@ let isSet = (env: dict<string>, name) =>
 
 type testServer = {port: string, reuse: bool}
 
-// The Playwright dev server. ship sets TEST_PORT so its run neither reuses nor disturbs the dev server on 4321.
+// The Playwright dev server. rake test sets TEST_PORT (4332; ship 4331), so a run neither reuses nor disturbs
+// the dev server on 4321.
 let testServer = (env: dict<string>): testServer => {
   port: env->Dict.get("TEST_PORT")->Option.getOr("4321"),
   reuse: !isSet(env, "CI") && !isSet(env, "TEST_PORT"),

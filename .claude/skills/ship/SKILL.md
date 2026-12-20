@@ -10,9 +10,10 @@ Claude's permissions. Pushing to main deploys, so confirm with the user first, a
 
 1. Requires `main`. **Uncommitted changes are never shipped**: commit first.
 2. Fetches and rebases onto `origin/main`. Nothing ahead means nothing to ship.
-3. Checks HEAD out into a throwaway detached worktree in `/tmp`, then installs, builds and runs the full
-   suite there on port **4331**. The dev server on 4321 is neither reused nor disturbed, so a green run
-   is against this commit, not whatever happens to be on 4321.
+3. Checks HEAD out into a throwaway detached worktree in `/tmp`, then installs (frozen lockfile) and
+   runs `rake "test[--trace=retain-on-failure]"` there on port **4331**; rake test compiles and builds
+   `dist/` first. The dev server on 4321 (and a plain `rake test` on 4332) is neither reused nor
+   disturbed, so a green run is against this commit, not whatever happens to be running.
 4. Green: pushes that exact commit. If main moved meanwhile, it rebases only over traffic-report
    commits (`reports/`); anything else, or commits you made during the run, stops it. Re-run.
 5. Red: nothing is pushed; the worktree is kept, with a Playwright trace for every failure in its

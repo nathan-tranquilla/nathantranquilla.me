@@ -12,7 +12,7 @@ import rehypeSectionLinks from "./src/utils/rehype-section-links.mjs";
 import rehypeExternalLinksNewTab from "./src/utils/rehype-external-links-new-tab.mjs";
 import rehypeFaq from "./src/utils/rehype-faq.mjs";
 import rehypeQuoteSources from "./src/utils/rehype-quote-sources.mjs";
-// Compiled from ReScript: run `pnpm res:build` before astro.
+// Compiled from ReScript: rake dev, rake build and rake test compile first.
 import remarkPostDates from "./src/utils/RemarkPostDates.res.mjs";
 import * as PostDates from "./src/utils/PostDates.res.mjs";
 

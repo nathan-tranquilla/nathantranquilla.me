@@ -3,7 +3,7 @@
 // for the last 7, 30 and 90 days and all time, plus the 7 days before this
 // week ("prev7") for the morning email's week-over-week change.
 //
-//   pnpm analytics:report
+//   rake analytics_report
 //
 // Needs GA4 credentials (see Ga4.res), so it runs in the Traffic report
 // workflow, which commits the file.

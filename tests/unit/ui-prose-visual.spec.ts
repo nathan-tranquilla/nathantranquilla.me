@@ -9,7 +9,7 @@ import { test, expect } from "@playwright/test";
 // intended change to prose.css or the /ui sample, regenerate them, look at
 // every new PNG, and commit them with the change:
 //
-//   flox activate -- pnpm exec playwright test tests/unit/ui-prose-visual.spec.ts --update-snapshots
+//   rake "test[tests/unit/ui-prose-visual.spec.ts,--update-snapshots]"
 //
 // They were generated on Linux; another OS (or another font rasteriser)
 // renders text differently and needs its own baselines.

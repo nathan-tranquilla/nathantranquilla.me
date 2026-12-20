@@ -1,6 +1,6 @@
 import { defineConfig } from "@playwright/test";
 
-// Against the deployed site, not a local server. Kept out of `pnpm test`,
+// Against the deployed site, not a local server. Run with `rake smoke`. Kept out of `rake test`,
 // which tests localhost by design and so can never prove production analytics.
 // Retries absorb Pages propagation lag right after a deploy.
 export default defineConfig({

@@ -2,7 +2,7 @@
 // it as an SVG, shown in the frame while the photo loads so the photo fades
 // in "into place". Rerun when src/assets/Profile.webp changes:
 //
-//   node src/scripts/AvatarSilhouette.res.mjs
+//   rake silhouette
 //
 // hero.spec.ts checks the silhouette still lines up with the photo.
 

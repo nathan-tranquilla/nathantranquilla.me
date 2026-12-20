@@ -1,6 +1,5 @@
 // Renders the NT mark (src/assets/nt-mark.ts) to the favicon PNGs in src/assets/:
-// paper lines on an ink navy tile. Run after changing the mark:
-// `pnpm res:build && node src/scripts/FaviconNt.res.mjs`
+// paper lines on an ink navy tile. Run after changing the mark: `rake favicons`.
 
 type browser
 type page

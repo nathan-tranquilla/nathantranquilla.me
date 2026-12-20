@@ -5,9 +5,9 @@
 // Social, Referral, Direct, ...) and by the exact source (google, t.co,
 // linkedin.com, share = our short links).
 //
-//   pnpm traffic            last 90 days
-//   pnpm traffic 30         last 30 days
-//   pnpm traffic 365 --csv  CSV of every post x channel x source row
+//   rake traffic                 last 90 days
+//   rake "traffic[30]"           last 30 days
+//   rake "traffic[365,csv]"      CSV of every post x channel x source row
 //
 // Needs GA4 credentials; see Ga4.res. In practice they exist only in CI, so
 // run it through the Traffic report workflow.

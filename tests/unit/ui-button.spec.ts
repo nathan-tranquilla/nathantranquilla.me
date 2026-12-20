@@ -155,7 +155,7 @@ test("Gumroad's script does not restyle the Buy button", async ({ page }) => {
 });
 
 test.describe("the /ui showcase", () => {
-  test("shows every variant as a link, a button and disabled, under pnpm dev", async ({ page }) => {
+  test("shows every variant as a link, a button and disabled, under astro dev", async ({ page }) => {
     const res = await page.goto("/ui");
     expect(res?.status()).toBe(200);
     for (const variant of ["primary", "inverse"]) {
