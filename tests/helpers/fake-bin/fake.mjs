@@ -1,4 +1,4 @@
-// Body of the fake `git`, `gh` and `pnpm` that script-parity.spec.ts puts first
+// Body of the fake `git`, `gh`, `pnpm` and `rake` that script-parity.spec.ts puts first
 // on PATH. Nothing real runs: each call is appended to $FAKE_LOG (args, cwd and
 // the env vars ship cares about) and answered from $FAKE_SCENARIO.
 //

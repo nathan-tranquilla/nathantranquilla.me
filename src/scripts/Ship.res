@@ -5,8 +5,9 @@
 //
 // 1. Must be on main. Uncommitted changes are never shipped: only the commit is tested and pushed.
 // 2. Fetch; rebase onto origin/main if it moved. Nothing ahead of origin means nothing to ship.
-// 3. Check HEAD out into a throwaway detached worktree, install, build, and run the full suite there on
-//    TEST_PORT 4331. The working tree and the dev server on 4321 are never read or touched.
+// 3. Check HEAD out into a throwaway detached worktree, install (frozen lockfile), and run rake test there
+//    on TEST_PORT 4331; it compiles and builds first. The working tree and the dev server on 4321 are never
+//    read or touched.
 // 4. Green: push that commit to main (the pre-push hook lets only SHIP_PUSH=1 through). If main moved
 //    meanwhile, rebase only over traffic-report commits (reports/); anything else stops.
 // 5. Wait for the "Deploy to GitHub Pages" run for the shipped SHA (never "the latest run") and exit with
@@ -70,9 +71,7 @@ try {
   env->Dict.delete("CI")
   env->Dict.set("TEST_PORT", testPort)
   run(~cwd=wt, ~env, "pnpm install --frozen-lockfile")
-  run(~cwd=wt, ~env, "pnpm res:build")
-  // The sitemap spec asserts on dist/, as in CI.
-  run(~cwd=wt, ~env, "pnpm astro build")
+  // Compiles and builds dist/ (the sitemap specs assert on it) before the suite.
   run(~cwd=wt, ~env, \"WORKTREE_TEST")
 } catch {
 | _ => stop(testsFailedMessage(short(sha), wt))

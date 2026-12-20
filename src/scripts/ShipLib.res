@@ -76,7 +76,8 @@ let testServer = (env: dict<string>): testServer => {
 
 // The suite in ship's worktree keeps a trace of every failure. A flake on 2026-10-07 could not be diagnosed:
 // its error scrolled away, and re-running the failed test in the worktree overwrote test-results/.
-let \"WORKTREE_TEST" = "pnpm test --trace=retain-on-failure"
+// rake test compiles and builds dist/ first, and keeps ship's TEST_PORT.
+let \"WORKTREE_TEST" = `rake "test[--trace=retain-on-failure]"`
 
 let testsFailedMessage = (sha, wt) =>
   [

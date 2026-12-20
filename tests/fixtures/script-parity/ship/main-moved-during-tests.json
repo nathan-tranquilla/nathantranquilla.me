@@ -1,7 +1,7 @@
 {
   "args": [],
   "exitCode": 1,
-  "stdout": "\n▶ git fetch -q origin\nfetched quietly\n\nShipping 1234567890ab:\n1234567 feat: one\nabcdef0 fix: two\n\n▶ git worktree add --detach <TMP>/nathantranquilla-ship-1234567890ab 1234567890abcdef1234567890abcdef12345678\nPreparing worktree (detached HEAD 1234567)\n\n▶ pnpm install --frozen-lockfile   (in <TMP>/nathantranquilla-ship-1234567890ab)\nLockfile is up to date\n\n▶ pnpm res:build   (in <TMP>/nathantranquilla-ship-1234567890ab)\nCompiled 6 modules\n\n▶ pnpm astro build   (in <TMP>/nathantranquilla-ship-1234567890ab)\nComplete!\n\n▶ pnpm test --trace=retain-on-failure   (in <TMP>/nathantranquilla-ship-1234567890ab)\n210 passed\n\n✔ full suite passed for 1234567890ab in 0.8 min\n\n▶ git worktree remove --force <TMP>/nathantranquilla-ship-1234567890ab\n\n▶ git push origin 1234567890abcdef1234567890abcdef12345678:refs/heads/main\n\n▶ git fetch -q origin\nfetched quietly\n",
+  "stdout": "\n▶ git fetch -q origin\nfetched quietly\n\nShipping 1234567890ab:\n1234567 feat: one\nabcdef0 fix: two\n\n▶ git worktree add --detach <TMP>/nathantranquilla-ship-1234567890ab 1234567890abcdef1234567890abcdef12345678\nPreparing worktree (detached HEAD 1234567)\n\n▶ pnpm install --frozen-lockfile   (in <TMP>/nathantranquilla-ship-1234567890ab)\nLockfile is up to date\n\n▶ rake \"test[--trace=retain-on-failure]\"   (in <TMP>/nathantranquilla-ship-1234567890ab)\n210 passed\n\n✔ full suite passed for 1234567890ab in 0.8 min\n\n▶ git worktree remove --force <TMP>/nathantranquilla-ship-1234567890ab\n\n▶ git push origin 1234567890abcdef1234567890abcdef12345678:refs/heads/main\n\n▶ git fetch -q origin\nfetched quietly\n",
   "stderr": "\n✖ ship stopped: commits were made during the test run. Re-run rake ship to test them.\n",
   "calls": [
     {
@@ -125,30 +125,8 @@
     },
     {
       "args": [
-        "pnpm",
-        "res:build"
-      ],
-      "cwd": "<TMP>/nathantranquilla-ship-1234567890ab",
-      "env": {
-        "TEST_PORT": "4331"
-      }
-    },
-    {
-      "args": [
-        "pnpm",
-        "astro",
-        "build"
-      ],
-      "cwd": "<TMP>/nathantranquilla-ship-1234567890ab",
-      "env": {
-        "TEST_PORT": "4331"
-      }
-    },
-    {
-      "args": [
-        "pnpm",
-        "test",
-        "--trace=retain-on-failure"
+        "rake",
+        "test[--trace=retain-on-failure]"
       ],
       "cwd": "<TMP>/nathantranquilla-ship-1234567890ab",
       "env": {

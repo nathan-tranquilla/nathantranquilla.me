@@ -9,15 +9,18 @@ import sharp from "sharp";
 // favicons were ported from JavaScript to ReScript. Before the port, every
 // script was run here on fixed inputs and what it did was recorded in
 // tests/fixtures/script-parity/. Each implementation must reproduce those
-// recordings exactly: the commands it runs (git, gh and pnpm are fakes that
+// recordings exactly: the commands it runs (git, gh, pnpm and rake are fakes that
 // log and replay), the GA4 requests it sends (a fake client returns canned
 // rows), its stdout, stderr and exit code, and the files it writes.
 //
-//   RECORD=1 pnpm exec playwright test tests/unit/script-parity.spec.ts
+//   RECORD=1 rake "test[tests/unit/script-parity.spec.ts]"
 //
 // re-records from whatever IMPL points at. That was done once, from the
 // JavaScript; the recordings are the proof, so do not re-record to make a
-// failure go away.
+// failure go away. The one deliberate change since: ship's worktree runs
+// rake test (which compiles and builds dist/ itself) in place of
+// pnpm res:build, pnpm astro build and pnpm test, and only the ship
+// recordings were re-recorded for it.
 
 const IMPL = {
   ship: "src/scripts/Ship.res.mjs",
@@ -53,7 +56,7 @@ type Run = {
   args?: string[];
   env?: Record<string, string>;
   input?: string;
-  answers?: Record<string, unknown>; // fake git/gh/pnpm
+  answers?: Record<string, unknown>; // fake git/gh/pnpm/rake
   ga4?: { responses?: Record<string, string[][]>; reject?: Record<string, string> };
   clock?: { now: string; tick: number };
   files?: Record<string, string>; // written into the temp cwd before the run
@@ -147,9 +150,7 @@ const shipAnswers = (over: Record<string, unknown> = {}) => ({
   [`git worktree add --detach ${WT} ${SHA}`]: { stdout: "Preparing worktree (detached HEAD 1234567)", mkdir: WT },
   [`git worktree remove --force ${WT}`]: { rmdir: WT },
   "pnpm install --frozen-lockfile": "Lockfile is up to date",
-  "pnpm res:build": "Compiled 6 modules",
-  "pnpm astro build": "Complete!",
-  "pnpm test --trace=retain-on-failure": "210 passed",
+  "rake test[--trace=retain-on-failure]": "210 passed",
   [RUN_LIST(SHA)]: "4242",
   [RUN_LIST(REBASED)]: "4343",
   "gh run view 4242 --json url -q .url": "https://github.com/o/r/actions/runs/4242",
@@ -162,7 +163,7 @@ const shipClock = { now: "2026-12-20T10:00:00.000Z", tick: 45_000 };
 const SHIP: Record<string, Run> = {
   "not-on-main": { answers: shipAnswers({ "git rev-parse --abbrev-ref HEAD": "feature" }) },
   "nothing-to-ship": { answers: shipAnswers({ "git rev-list --count origin/main..HEAD": "0" }) },
-  "tests-fail": { answers: shipAnswers({ "pnpm test --trace=retain-on-failure": { stdout: "1 failed", exit: 1 } }) },
+  "tests-fail": { answers: shipAnswers({ "rake test[--trace=retain-on-failure]": { stdout: "1 failed", exit: 1 } }) },
   dry: {
     env: { DRY: "1" },
     answers: shipAnswers({ "git rev-list --count HEAD..origin/main": "3", "git rebase --autostash origin/main": "rebased" }),
