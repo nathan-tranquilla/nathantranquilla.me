@@ -52,8 +52,6 @@ I searched wider, though not wide enough yet. I visited some Anglican churches. 
 
 I explored as far as Catholicism, but I only dipped my toe in, really. Honestly, while I liked the structure and the rigor, it felt hollow to me. There was far too much reliance on tradition and not enough substance. It just didn't feel like a place I could commit my future to.
 
-Around that time I was reading N.T. Wright, and his books were influential on me. They helped me understand that the death of Christ fits into a larger picture. Its scope of salvation is much wider than we sometimes paint it in Brethren circles.
-
 ## Bringing It Home
 
 I found more rigor in the Anglican and Catholic traditions, like their reading schedules. I brought some of it back to my home church, the Brethren church I grew up in, and helped change the structure a little. I spent about a year preaching through one of the Gospels there. I think those were positive changes, and they are still serving the community there today.
@@ -90,9 +88,7 @@ I still had the usual reservations: being surrounded by saints, having a priest,
 
 ## The Diagnosis
 
-Looking back on my search, I began to diagnose the issues I had seen as coming from one thing. There is a whole living tradition in the memory and life of the Church that defined what we believe, up to today. For millennia the Church operated by consensus, a consensus of thought and interpretation. Protestantism severed our connection from the Church and relied solely on Scripture, and that has led to everyone doing what is right in their own eyes.
-
-Seeing that also answered my question about the Lord's table. It seems obvious to me now why it has been abandoned in so much of Protestantism. We cut ourselves off from the living memory of the Church and relied on Scripture alone. Certainly Scripture is supreme in the Church. But you see the weaknesses of Scripture alone immediately.
+Looking back on my search, I began to diagnose the issues I had seen as coming from one thing. There is a whole living tradition in the memory and life of the Church that defined what we believe, up to today. For millennia the Church operated by consensus, a consensus of thought and interpretation. Protestantism severed our connection from the Church and relied solely on Scripture, and that has led to everyone doing what is right in their own eyes. It also explains why the Lord's table has been abandoned in so much of Protestantism. Certainly Scripture is supreme in the Church. But you see the weaknesses of Scripture alone immediately.
 
 There was a reason for Protestantism, though. Catholicism has a whole history of deviating from tradition, which I won't get into here. It culminated in papal abuses, and those abuses caused the Reformation.
 
