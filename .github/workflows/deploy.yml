@@ -20,8 +20,12 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
+    # Full history: post dates come from git (src/utils/PostDates.res), and a
+    # shallow clone would date every post today.
     - name: Checkout code
       uses: actions/checkout@v4
+      with:
+        fetch-depth: 0
 
     - name: Install Flox
       uses: flox/install-flox-action@v2
@@ -68,8 +72,12 @@ jobs:
     needs: test
 
     steps:
+    # Full history: post dates come from git (src/utils/PostDates.res), and a
+    # shallow clone would date every post today.
     - name: Checkout code
       uses: actions/checkout@v4
+      with:
+        fetch-depth: 0
 
     - name: Install Flox
       uses: flox/install-flox-action@v2

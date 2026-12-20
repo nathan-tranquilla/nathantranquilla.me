@@ -1,6 +1,6 @@
 import { test, expect } from "@playwright/test";
 import { execFileSync } from "node:child_process";
-import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import path from "node:path";
 // Compiled from src/utils/PostDates.res (run `pnpm res:build` first).
@@ -149,5 +149,17 @@ test("PostDates.forFile finds the repo from an absolute path, from any working d
     );
   } finally {
     process.chdir(here);
+  }
+});
+
+// A shallow clone has one commit, which would date every post today. Every
+// CI job that builds the site must check out the full history.
+test("every deploy job that builds the site checks out full git history", () => {
+  const yml = readFileSync(".github/workflows/deploy.yml", "utf8");
+  const jobs = yml.split(/^jobs:\n/m)[1].split(/^  (?=[a-z][\w-]*:\n)/m).filter(Boolean);
+  const building = jobs.filter((job) => /astro build|rake build|pnpm build/.test(job));
+  expect(building.map((job) => job.split(":")[0])).toEqual(["test", "build"]);
+  for (const job of building) {
+    expect(job, job.split(":")[0]).toMatch(/uses: actions\/checkout@v\d+\n\s+with:\n\s+fetch-depth: 0\n/);
   }
 });
