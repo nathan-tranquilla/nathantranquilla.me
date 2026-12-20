@@ -1,0 +1,81 @@
+{
+  "args": [],
+  "exitCode": 0,
+  "stdout": "\n▶ git fetch -q origin\nfetched quietly\n\nNothing to ship: main is already at origin/main.\n",
+  "stderr": "",
+  "calls": [
+    {
+      "args": [
+        "git",
+        "rev-parse",
+        "--show-toplevel"
+      ],
+      "cwd": "<TMP>/repo",
+      "env": {
+        "CI": "true"
+      }
+    },
+    {
+      "args": [
+        "git",
+        "rev-parse",
+        "--abbrev-ref",
+        "HEAD"
+      ],
+      "cwd": "<TMP>/repo",
+      "env": {
+        "CI": "true"
+      }
+    },
+    {
+      "args": [
+        "git",
+        "status",
+        "--porcelain",
+        "--untracked-files=no"
+      ],
+      "cwd": "<TMP>/repo",
+      "env": {
+        "CI": "true"
+      }
+    },
+    {
+      "args": [
+        "git",
+        "fetch",
+        "-q",
+        "origin"
+      ],
+      "cwd": "<TMP>/repo",
+      "env": {
+        "CI": "true"
+      }
+    },
+    {
+      "args": [
+        "git",
+        "rev-list",
+        "--count",
+        "HEAD..origin/main"
+      ],
+      "cwd": "<TMP>/repo",
+      "env": {
+        "CI": "true"
+      }
+    },
+    {
+      "args": [
+        "git",
+        "rev-list",
+        "--count",
+        "origin/main..HEAD"
+      ],
+      "cwd": "<TMP>/repo",
+      "env": {
+        "CI": "true"
+      }
+    }
+  ],
+  "ga4": [],
+  "files": {}
+}

@@ -1,0 +1,271 @@
+{
+  "args": [],
+  "exitCode": 1,
+  "stdout": "\n▶ git fetch -q origin\nfetched quietly\n\nShipping 1234567890ab:\n1234567 feat: one\nabcdef0 fix: two\n\n▶ git worktree add --detach <TMP>/nathantranquilla-ship-1234567890ab 1234567890abcdef1234567890abcdef12345678\nPreparing worktree (detached HEAD 1234567)\n\n▶ pnpm install --frozen-lockfile   (in <TMP>/nathantranquilla-ship-1234567890ab)\nLockfile is up to date\n\n▶ pnpm res:build   (in <TMP>/nathantranquilla-ship-1234567890ab)\nCompiled 6 modules\n\n▶ pnpm astro build   (in <TMP>/nathantranquilla-ship-1234567890ab)\nComplete!\n\n▶ pnpm test --trace=retain-on-failure   (in <TMP>/nathantranquilla-ship-1234567890ab)\n210 passed\n\n✔ full suite passed for 1234567890ab in 0.8 min\n\n▶ git worktree remove --force <TMP>/nathantranquilla-ship-1234567890ab\n\n▶ git push origin 1234567890abcdef1234567890abcdef12345678:refs/heads/main\n\n▶ git fetch -q origin\nfetched quietly\n\n▶ git rebase --autostash origin/main\nmain moved (reports only: reports/analytics.json). Shipping the rebased fedcba098765.\n\n▶ git push origin fedcba0987654321fedcba0987654321fedcba09:refs/heads/main\n",
+  "stderr": "\n✖ ship stopped: main moved again. Re-run rake ship.\n",
+  "calls": [
+    {
+      "args": [
+        "git",
+        "rev-parse",
+        "--show-toplevel"
+      ],
+      "cwd": "<TMP>/repo",
+      "env": {
+        "CI": "true"
+      }
+    },
+    {
+      "args": [
+        "git",
+        "rev-parse",
+        "--abbrev-ref",
+        "HEAD"
+      ],
+      "cwd": "<TMP>/repo",
+      "env": {
+        "CI": "true"
+      }
+    },
+    {
+      "args": [
+        "git",
+        "status",
+        "--porcelain",
+        "--untracked-files=no"
+      ],
+      "cwd": "<TMP>/repo",
+      "env": {
+        "CI": "true"
+      }
+    },
+    {
+      "args": [
+        "git",
+        "fetch",
+        "-q",
+        "origin"
+      ],
+      "cwd": "<TMP>/repo",
+      "env": {
+        "CI": "true"
+      }
+    },
+    {
+      "args": [
+        "git",
+        "rev-list",
+        "--count",
+        "HEAD..origin/main"
+      ],
+      "cwd": "<TMP>/repo",
+      "env": {
+        "CI": "true"
+      }
+    },
+    {
+      "args": [
+        "git",
+        "rev-list",
+        "--count",
+        "origin/main..HEAD"
+      ],
+      "cwd": "<TMP>/repo",
+      "env": {
+        "CI": "true"
+      }
+    },
+    {
+      "args": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "cwd": "<TMP>/repo",
+      "env": {
+        "CI": "true"
+      }
+    },
+    {
+      "args": [
+        "git",
+        "log",
+        "--oneline",
+        "origin/main..HEAD"
+      ],
+      "cwd": "<TMP>/repo",
+      "env": {
+        "CI": "true"
+      }
+    },
+    {
+      "args": [
+        "git",
+        "worktree",
+        "add",
+        "--detach",
+        "<TMP>/nathantranquilla-ship-1234567890ab",
+        "1234567890abcdef1234567890abcdef12345678"
+      ],
+      "cwd": "<TMP>/repo",
+      "env": {
+        "CI": "true"
+      }
+    },
+    {
+      "args": [
+        "pnpm",
+        "install",
+        "--frozen-lockfile"
+      ],
+      "cwd": "<TMP>/nathantranquilla-ship-1234567890ab",
+      "env": {
+        "TEST_PORT": "4331"
+      }
+    },
+    {
+      "args": [
+        "pnpm",
+        "res:build"
+      ],
+      "cwd": "<TMP>/nathantranquilla-ship-1234567890ab",
+      "env": {
+        "TEST_PORT": "4331"
+      }
+    },
+    {
+      "args": [
+        "pnpm",
+        "astro",
+        "build"
+      ],
+      "cwd": "<TMP>/nathantranquilla-ship-1234567890ab",
+      "env": {
+        "TEST_PORT": "4331"
+      }
+    },
+    {
+      "args": [
+        "pnpm",
+        "test",
+        "--trace=retain-on-failure"
+      ],
+      "cwd": "<TMP>/nathantranquilla-ship-1234567890ab",
+      "env": {
+        "TEST_PORT": "4331"
+      }
+    },
+    {
+      "args": [
+        "git",
+        "worktree",
+        "remove",
+        "--force",
+        "<TMP>/nathantranquilla-ship-1234567890ab"
+      ],
+      "cwd": "<TMP>/repo",
+      "env": {
+        "CI": "true"
+      }
+    },
+    {
+      "args": [
+        "git",
+        "push",
+        "origin",
+        "1234567890abcdef1234567890abcdef12345678:refs/heads/main"
+      ],
+      "cwd": "<TMP>/repo",
+      "env": {
+        "CI": "true",
+        "SHIP_PUSH": "1"
+      }
+    },
+    {
+      "args": [
+        "git",
+        "fetch",
+        "-q",
+        "origin"
+      ],
+      "cwd": "<TMP>/repo",
+      "env": {
+        "CI": "true"
+      }
+    },
+    {
+      "args": [
+        "git",
+        "merge-base",
+        "1234567890abcdef1234567890abcdef12345678",
+        "origin/main"
+      ],
+      "cwd": "<TMP>/repo",
+      "env": {
+        "CI": "true"
+      }
+    },
+    {
+      "args": [
+        "git",
+        "diff",
+        "--name-only",
+        "0000000000000000000000000000000000000000",
+        "origin/main"
+      ],
+      "cwd": "<TMP>/repo",
+      "env": {
+        "CI": "true"
+      }
+    },
+    {
+      "args": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "cwd": "<TMP>/repo",
+      "env": {
+        "CI": "true"
+      }
+    },
+    {
+      "args": [
+        "git",
+        "rebase",
+        "--autostash",
+        "origin/main"
+      ],
+      "cwd": "<TMP>/repo",
+      "env": {
+        "CI": "true"
+      }
+    },
+    {
+      "args": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "cwd": "<TMP>/repo",
+      "env": {
+        "CI": "true"
+      }
+    },
+    {
+      "args": [
+        "git",
+        "push",
+        "origin",
+        "fedcba0987654321fedcba0987654321fedcba09:refs/heads/main"
+      ],
+      "cwd": "<TMP>/repo",
+      "env": {
+        "CI": "true",
+        "SHIP_PUSH": "1"
+      }
+    }
+  ],
+  "ga4": [],
+  "files": {}
+}

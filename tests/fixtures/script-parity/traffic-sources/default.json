@@ -1,0 +1,66 @@
+{
+  "args": [],
+  "exitCode": 0,
+  "stdout": "Sessions landing on blog posts, last 90 days\n\na  (90 sessions)\n   50%  Organic Search      45   google 40, bing 5\n   28%  Direct              25   (direct) 25\n   22%  Organic Social      20   t.co 20\n\nb  (67 sessions)\n   51%  Organic Social      34   linkedin.com 33, t.co 1\n   49%  Referral            33   share 33\n\nc  (1 sessions)\n  100%  Unassigned           1   (not set) 1\n\nAll posts  (158 sessions)\n   34%  Organic Social      54\n   28%  Organic Search      45\n   21%  Referral            33\n   16%  Direct              25\n    1%  Unassigned           1\n",
+  "stderr": "",
+  "calls": [],
+  "ga4": [
+    {
+      "client": {
+        "credentials": {
+          "client_email": "bot@example.iam.gserviceaccount.com",
+          "private_key": "not-a-key"
+        }
+      }
+    },
+    {
+      "runReport": {
+        "property": "properties/123456",
+        "limit": 10000,
+        "dateRanges": [
+          {
+            "startDate": "90daysAgo",
+            "endDate": "today"
+          }
+        ],
+        "dimensions": [
+          {
+            "name": "landingPage"
+          },
+          {
+            "name": "sessionDefaultChannelGroup"
+          },
+          {
+            "name": "sessionSource"
+          }
+        ],
+        "metrics": [
+          {
+            "name": "sessions"
+          },
+          {
+            "name": "engagedSessions"
+          }
+        ],
+        "dimensionFilter": {
+          "filter": {
+            "fieldName": "landingPage",
+            "stringFilter": {
+              "matchType": "BEGINS_WITH",
+              "value": "/blogs/"
+            }
+          }
+        },
+        "orderBys": [
+          {
+            "metric": {
+              "metricName": "sessions"
+            },
+            "desc": true
+          }
+        ]
+      }
+    }
+  ],
+  "files": {}
+}

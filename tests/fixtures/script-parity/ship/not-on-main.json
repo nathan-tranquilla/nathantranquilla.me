@@ -1,0 +1,33 @@
+{
+  "args": [],
+  "exitCode": 1,
+  "stdout": "",
+  "stderr": "\n✖ ship stopped: not on main (this repo is trunk-based).\n",
+  "calls": [
+    {
+      "args": [
+        "git",
+        "rev-parse",
+        "--show-toplevel"
+      ],
+      "cwd": "<TMP>/repo",
+      "env": {
+        "CI": "true"
+      }
+    },
+    {
+      "args": [
+        "git",
+        "rev-parse",
+        "--abbrev-ref",
+        "HEAD"
+      ],
+      "cwd": "<TMP>/repo",
+      "env": {
+        "CI": "true"
+      }
+    }
+  ],
+  "ga4": [],
+  "files": {}
+}

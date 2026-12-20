@@ -1,0 +1,9 @@
+{
+  "args": [],
+  "exitCode": 1,
+  "stdout": "",
+  "stderr": "\n✖ push blocked: pushing to main goes through `rake ship`. It tests the exact commit in a clean worktree, pushes it, and waits for its deploy.\n\n",
+  "calls": [],
+  "ga4": [],
+  "files": {}
+}

@@ -1,0 +1,69 @@
+{
+  "args": [
+    "365",
+    "--csv"
+  ],
+  "exitCode": 0,
+  "stdout": "post,channel,source,sessions,engaged_sessions\n\"a\",\"Organic Search\",\"google\",\"40\",\"30\"\n\"a\",\"Direct\",\"(direct)\",\"25\",\"10\"\n\"b\",\"Organic Social\",\"linkedin.com\",\"33\",\"20\"\n\"a\",\"Organic Social\",\"t.co\",\"20\",\"4\"\n\"b\",\"Referral\",\"share\",\"33\",\"11\"\n\"a\",\"Organic Search\",\"bing\",\"5\",\"5\"\n\"c\",\"Unassigned\",\"(not set)\",\"1\",\"0\"\n\"b\",\"Organic Social\",\"t.co\",\"1\",\"1\"\n",
+  "stderr": "",
+  "calls": [],
+  "ga4": [
+    {
+      "client": {
+        "credentials": {
+          "client_email": "bot@example.iam.gserviceaccount.com",
+          "private_key": "not-a-key"
+        }
+      }
+    },
+    {
+      "runReport": {
+        "property": "properties/123456",
+        "limit": 10000,
+        "dateRanges": [
+          {
+            "startDate": "365daysAgo",
+            "endDate": "today"
+          }
+        ],
+        "dimensions": [
+          {
+            "name": "landingPage"
+          },
+          {
+            "name": "sessionDefaultChannelGroup"
+          },
+          {
+            "name": "sessionSource"
+          }
+        ],
+        "metrics": [
+          {
+            "name": "sessions"
+          },
+          {
+            "name": "engagedSessions"
+          }
+        ],
+        "dimensionFilter": {
+          "filter": {
+            "fieldName": "landingPage",
+            "stringFilter": {
+              "matchType": "BEGINS_WITH",
+              "value": "/blogs/"
+            }
+          }
+        },
+        "orderBys": [
+          {
+            "metric": {
+              "metricName": "sessions"
+            },
+            "desc": true
+          }
+        ]
+      }
+    }
+  ],
+  "files": {}
+}

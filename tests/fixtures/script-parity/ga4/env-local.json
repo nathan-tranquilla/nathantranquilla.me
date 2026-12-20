@@ -1,0 +1,51 @@
+{
+  "args": [],
+  "exitCode": 0,
+  "stdout": "{\"filter\":{\"fieldName\":\"landingPage\",\"stringFilter\":{\"matchType\":\"BEGINS_WITH\",\"value\":\"/blogs/\"}}}\nGA4_PROPERTY_ID=999\nOTHER_KEY=hello\nSPACED=yes\nWITH_EQUALS=a=b\nlower=undefined\nEMPTY=\n{}\n{}\n",
+  "stderr": "",
+  "calls": [],
+  "ga4": [
+    {
+      "client": {
+        "credentials": {
+          "client_email": "bot@example.iam.gserviceaccount.com",
+          "private_key": "not-a-key"
+        }
+      }
+    },
+    {
+      "runReport": {
+        "property": "properties/999",
+        "limit": 10000,
+        "dateRanges": [
+          {
+            "startDate": "7daysAgo",
+            "endDate": "today"
+          }
+        ],
+        "dimensions": [
+          {
+            "name": "pagePath"
+          }
+        ],
+        "metrics": [
+          {
+            "name": "sessions"
+          }
+        ]
+      }
+    },
+    {
+      "runReport": {
+        "property": "properties/999",
+        "limit": 5,
+        "dimensions": [
+          {
+            "name": "pagePath"
+          }
+        ]
+      }
+    }
+  ],
+  "files": {}
+}

@@ -1,0 +1,3 @@
+#!/bin/sh
+# Stand-in for `git` in script-parity.spec.ts: logs the call, replays a canned answer.
+exec node "$(dirname "$0")/fake.mjs" git "$@"

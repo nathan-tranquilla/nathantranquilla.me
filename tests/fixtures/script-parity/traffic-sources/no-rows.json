@@ -1,0 +1,66 @@
+{
+  "args": [],
+  "exitCode": 0,
+  "stdout": "Sessions landing on blog posts, last 90 days\n\nAll posts  (0 sessions)\n",
+  "stderr": "",
+  "calls": [],
+  "ga4": [
+    {
+      "client": {
+        "credentials": {
+          "client_email": "bot@example.iam.gserviceaccount.com",
+          "private_key": "not-a-key"
+        }
+      }
+    },
+    {
+      "runReport": {
+        "property": "properties/123456",
+        "limit": 10000,
+        "dateRanges": [
+          {
+            "startDate": "90daysAgo",
+            "endDate": "today"
+          }
+        ],
+        "dimensions": [
+          {
+            "name": "landingPage"
+          },
+          {
+            "name": "sessionDefaultChannelGroup"
+          },
+          {
+            "name": "sessionSource"
+          }
+        ],
+        "metrics": [
+          {
+            "name": "sessions"
+          },
+          {
+            "name": "engagedSessions"
+          }
+        ],
+        "dimensionFilter": {
+          "filter": {
+            "fieldName": "landingPage",
+            "stringFilter": {
+              "matchType": "BEGINS_WITH",
+              "value": "/blogs/"
+            }
+          }
+        },
+        "orderBys": [
+          {
+            "metric": {
+              "metricName": "sessions"
+            },
+            "desc": true
+          }
+        ]
+      }
+    }
+  ],
+  "files": {}
+}
