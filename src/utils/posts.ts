@@ -5,7 +5,10 @@ type Post = {
     hash: string;
     description?: string;
     author: string;
-    date: string; // yyyy-mm-dd
+    /** "YYYY/MM/DD", from git history (set by src/utils/RemarkPostDates.res). */
+    date: string;
+    /** Set only when the content changed after publishing. */
+    updated?: string;
     tags: Array<string>;
     draft?: boolean;
   };

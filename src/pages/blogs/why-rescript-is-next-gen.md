@@ -4,7 +4,6 @@ title: Why ReScript is Next-Gen
 hash: "gk2fht"
 description: "Languages evolve by fixing the last generation's problems while staying familiar. TypeScript was one step. ReScript is the next, fixing what TypeScript can't."
 author: Nathan Tranquilla
-date: "2025/10/13"
 tags: ["ReScript", "Type Safety"]
 ---
 

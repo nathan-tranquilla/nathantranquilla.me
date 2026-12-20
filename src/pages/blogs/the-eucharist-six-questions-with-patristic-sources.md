@@ -4,7 +4,6 @@ title: "The Eucharist: Six Questions With Patristic Sources"
 hash: "j461h1"
 description: "What the early Church Fathers believed about the Lord's table, from Paul to about AD 350, and how churches today compare, with a linked source for every claim."
 author: Nathan Tranquilla
-date: "2026/12/17"
 tags: ["Theology"]
 externalLinksInNewTab: true
 quoteSources: true

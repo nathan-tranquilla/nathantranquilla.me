@@ -4,7 +4,6 @@ title: Filling the Test-Driven Development Gap Between Figma and Your Component
 description: "Even with the Figma MCP, AI agents build components that are close but not exact. A Claude skill makes their styles testable in Playwright or Vitest."
 hash: "po4bik"
 author: Nathan Tranquilla
-date: "2026/10/07"
 tags: ["AI", "Coding", "Automation"]
 ---
 

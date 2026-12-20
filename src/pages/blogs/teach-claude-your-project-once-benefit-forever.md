@@ -4,7 +4,6 @@ title: Teach Claude Your Project Once, Benefit Forever
 hash: "h6myvk"
 description: "Claude Code knows software development but not your project. Skills teach it your conventions once, so you stop re-explaining them every session."
 author: Nathan Tranquilla
-date: "2026/04/07"
 tags: ["AI", "Coding"]
 ---
 

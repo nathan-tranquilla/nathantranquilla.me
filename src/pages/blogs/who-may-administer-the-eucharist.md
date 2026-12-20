@@ -4,7 +4,6 @@ title: "Who May Administer the Eucharist? Authority, Succession and Schism in th
 hash: "web7s4"
 description: "Who could administer the Eucharist in the early Church, how bishops were appointed, who claims apostolic succession, and how schisms were judged, with sources."
 author: Nathan Tranquilla
-date: "2026/12/19"
 tags: ["Theology"]
 externalLinksInNewTab: true
 quoteSources: true

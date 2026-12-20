@@ -4,8 +4,6 @@ title: "I’m A Web Developer, Here’s Why I DON’T Use TypeScript"
 hash: "v0t2we"
 description: "One in three developers still resists TypeScript after 13 years. Their grievances are real: as casts, structural holes, build times. Here is what I use instead."
 author: Nathan Tranquilla
-date: "2026/02/19"
-updated: "2026/03/06"
 tags: ["Type Safety", "ReScript"]
 ---
 

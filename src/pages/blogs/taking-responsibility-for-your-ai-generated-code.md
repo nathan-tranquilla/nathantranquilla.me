@@ -4,7 +4,6 @@ title: Taking Responsibility for Your AI-Generated Code
 hash: "swto17"
 description: "You can own code you never read, if what you certify is the intent. The acceptance criteria you approve become the tests, so the agent can't redefine correct."
 author: Nathan Tranquilla
-date: "2026/09/23"
 tags: ["AI", "Coding"]
 ---
 

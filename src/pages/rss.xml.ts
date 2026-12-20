@@ -1,6 +1,7 @@
 import rss from "@astrojs/rss";
 import type { APIRoute } from "astro";
 import { getPosts } from "../utils/posts";
+import { isoPostDate } from "../utils/dates";
 
 const SITE = "https://nathantranquilla.me";
 
@@ -14,7 +15,8 @@ export const GET: APIRoute = (context) =>
     items: getPosts().map((post) => ({
       title: post.frontmatter.title,
       link: `${SITE}${post.url}/`.replace(/\/\/$/, "/"),
-      pubDate: new Date(post.frontmatter.date),
+      // Midnight UTC on the git published date, whatever the build machine's zone.
+      pubDate: new Date(`${isoPostDate(post.frontmatter.date)}T00:00:00Z`),
       description: post.frontmatter.description ?? post.frontmatter.title,
       categories: post.frontmatter.tags,
       author: post.frontmatter.author,

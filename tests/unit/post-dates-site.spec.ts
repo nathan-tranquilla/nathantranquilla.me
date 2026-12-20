@@ -1,5 +1,7 @@
 import { test, expect, type APIRequestContext } from "@playwright/test";
-import { gitPostDates } from "../helpers/posts";
+import fs from "node:fs";
+import path from "node:path";
+import { gitPostDates, POSTS_DIR } from "../helpers/posts";
 
 // Intent (2026-12-20): every post's published and updated dates come from git
 // history (src/utils/PostDates.res), never typed by hand. The byline, the
@@ -53,4 +55,56 @@ test("a post whose content hasn't changed since publishing shows no Updated", as
   const byline = page.locator("article > header [data-byline]");
   await expect(byline.locator("time")).toHaveAttribute("datetime", iso(dates[slug].published));
   await expect(byline.locator("[data-updated]")).toHaveCount(0);
+});
+
+// Accept 4: no date is typed by hand. Drafts in /drafts keep theirs.
+test("no post in src/pages/blogs types a date: or updated: in its frontmatter", () => {
+  const typed = fs
+    .readdirSync(POSTS_DIR)
+    .filter((f) => f.endsWith(".md"))
+    .filter((f) => /^(date|updated):/m.test(fs.readFileSync(path.join(POSTS_DIR, f), "utf8").match(/^---\n([\s\S]*?)\n---/)?.[1] ?? ""));
+  expect(typed).toEqual([]);
+});
+
+// Accept 6: the post list, the homepage, RSS and llms.txt use the same dates.
+const entries = async (request: APIRequestContext, url: string) => {
+  const html = await (await request.get(url)).text();
+  return [...html.matchAll(/<article data-ui="post-entry"[\s\S]*?href="\/blogs\/([a-z0-9-]+)\/?"[\s\S]*?<time datetime="([^"]+)"/g)].map(
+    (m) => ({ slug: m[1], datetime: m[2] }),
+  );
+};
+
+test("the blog list is newest first by git published date, and shows it", async ({ request }) => {
+  const dates = await gitPostDates();
+  const list = await entries(request, "/blogs/");
+  expect(list.length).toBe(Object.keys(dates).length);
+  for (const { slug, datetime } of list) expect(datetime, slug).toBe(iso(dates[slug].published));
+  const order = list.map(({ slug }) => dates[slug].published);
+  expect(order).toEqual([...order].sort().reverse());
+});
+
+test("the homepage shows the three newest posts by git published date", async ({ request }) => {
+  const dates = await gitPostDates();
+  const home = await entries(request, "/");
+  const newest = Object.values(dates).map((d) => d.published).sort().reverse().slice(0, 3);
+  expect(home.map(({ slug }) => dates[slug].published)).toEqual(newest);
+  for (const { slug, datetime } of home) expect(datetime, slug).toBe(iso(dates[slug].published));
+});
+
+test("RSS pubDate is each post's git published date, the same in every time zone", async ({ request }) => {
+  const dates = await gitPostDates();
+  const xml = await (await request.get("/rss.xml")).text();
+  const items = [...xml.matchAll(/<item>[\s\S]*?<link>[^<]*\/blogs\/([a-z0-9-]+)\/<\/link>[\s\S]*?<pubDate>([^<]+)<\/pubDate>/g)];
+  expect(items.length).toBe(Object.keys(dates).length);
+  for (const [, slug, pubDate] of items) {
+    expect(pubDate, slug).toBe(new Date(`${iso(dates[slug].published)}T00:00:00Z`).toUTCString());
+  }
+});
+
+test("llms.txt gives each post its git published date", async ({ request }) => {
+  const dates = await gitPostDates();
+  const body = await (await request.get("/llms.txt")).text();
+  for (const [slug, { published }] of Object.entries(dates)) {
+    expect(body, slug).toMatch(new RegExp(`/blogs/${slug}\\): Published ${iso(published)}\\.`));
+  }
 });
