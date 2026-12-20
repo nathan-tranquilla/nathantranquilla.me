@@ -126,10 +126,10 @@ test("tags are plain labels everywhere, never links", async ({ page }) => {
   }
 });
 
-test("the Theology tag filters to the two Eucharist posts", async ({ page }) => {
+test("the Theology tag filters to the three Theology posts", async ({ page }) => {
   await page.goto("/blogs/?tag=theology");
   await expect(chip(page, "Theology")).toHaveAttribute("aria-pressed", "true");
-  await expect.poll(() => shown(page)).toEqual(["j461h1", "web7s4"]);
+  await expect.poll(() => shown(page)).toEqual(["ih3p98", "j461h1", "web7s4"]);
   await expect(
     page.locator('[data-ui="post-entry"]:visible').getByText("The Eucharist: Six Questions With Patristic Sources")
   ).toBeVisible();
