@@ -35,3 +35,81 @@ let fingerprint = (source: string): string => {
   let (frontmatter, body) = splitFrontmatter(source)
   Node.sha256Hex(collapse(title(frontmatter)) ++ "\n" ++ collapse(body))
 }
+
+type dates = {published: string, updated: string}
+
+let isDraft = (source: string) => {
+  let (frontmatter, _) = splitFrontmatter(source)
+  frontmatter->String.match(/^draft:[ \t]*true[ \t]*$/m)->Option.isSome
+}
+
+let git = (root: string, args: array<string>): string =>
+  Node.execFileSync(
+    "git",
+    ["-C", root, ...args],
+    {encoding: "utf8", maxBuffer: 64 * 1024 * 1024, stdio: ["ignore", "pipe", "ignore"]},
+  )
+
+// "2026-01-05" (git's %cs) -> "2026/01/05" (the site's frontmatter format)
+let slashed = (isoDate: string) => isoDate->String.replaceAll("-", "/")
+
+type version = {date: string, source: string}
+
+// Every committed version of the file, oldest first, following renames. The
+// date is the committer date in the committer's own offset (%cs), so the
+// answer doesn't depend on the build machine's time zone.
+let versions = (root: string, path: string): array<version> =>
+  git(root, ["log", "--follow", "--format=%x00%H %cs", "--name-only", "--", path])
+  ->String.split("\x00")
+  ->Array.filterMap(chunk => {
+    let lines = chunk->String.split("\n")->Array.filter(l => l->String.trim != "")
+    switch (lines[0], lines[lines->Array.length - 1]) {
+    | (Some(header), Some(pathThen)) if lines->Array.length >= 2 =>
+      switch header->String.split(" ") {
+      | [sha, date] =>
+        // A commit that deleted the file has no version to read.
+        try Some({date: slashed(date), source: git(root, ["show", `${sha}:${pathThen}`])}) catch {
+        | JsExn(_) => None
+        }
+      | _ => None
+      }
+    | _ => None
+    }
+  })
+  ->Array.toReversed
+
+// Published: the first commit where the file is a live post (not a draft).
+// Updated: the last commit after that where the fingerprint changed. A
+// working copy whose fingerprint differs from the last commit counts as
+// `today`; so does a post never committed live.
+let forPost = (root: string, path: string, today: string): dates => {
+  let history = versions(root, path)
+  let published = ref(None)
+  let updated = ref(None)
+  let lastFingerprint = ref("")
+  history->Array.forEach(({date, source}) =>
+    switch published.contents {
+    | None =>
+      if !isDraft(source) {
+        published := Some(date)
+        updated := Some(date)
+        lastFingerprint := fingerprint(source)
+      }
+    | Some(_) => {
+        let fp = fingerprint(source)
+        if fp != lastFingerprint.contents {
+          updated := Some(date)
+          lastFingerprint := fp
+        }
+      }
+    }
+  )
+  let file = Node.joinPath([root, path])
+  let committed = history[history->Array.length - 1]->Option.map(v => fingerprint(v.source))
+  let uncommitted =
+    Node.existsSync(file) && Some(fingerprint(Node.readFileSync(file, "utf8"))) != committed
+  switch (published.contents, updated.contents) {
+  | (Some(published), Some(updated)) => {published, updated: uncommitted ? today : updated}
+  | _ => {published: today, updated: today}
+  }
+}

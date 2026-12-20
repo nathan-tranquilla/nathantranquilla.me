@@ -31,3 +31,15 @@ type hash
 @send external hashDigest: (hash, string) => string = "digest"
 
 let sha256Hex = (s: string) => createHash("sha256")->hashUpdate(s)->hashDigest("hex")
+
+// child_process module
+type execOptions = {
+  encoding: string,
+  maxBuffer?: int,
+  stdio?: array<string>,
+}
+@module("child_process")
+external execFileSync: (string, array<string>, execOptions) => string = "execFileSync"
+
+// more of the path module
+@module("path") external relativePath: (string, string) => string = "relative"

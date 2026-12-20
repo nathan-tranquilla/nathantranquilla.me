@@ -1,4 +1,8 @@
 import { test, expect } from "@playwright/test";
+import { execFileSync } from "node:child_process";
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import path from "node:path";
 // Compiled from src/utils/PostDates.res (run `pnpm res:build` first).
 import * as PostDates from "../../src/utils/PostDates.res.mjs";
 
@@ -46,5 +50,84 @@ test.describe("PostDates.fingerprint", () => {
       ),
     ).toBe(base);
     expect(PostDates.fingerprint(post().replace("../../layouts/Blog.astro", "../../layouts/Other.astro"))).toBe(base);
+  });
+});
+
+// A tiny repo built inside the test, with commit dates set by hand. Each
+// date carries a -05:00 offset late in the evening, when it is already the
+// next day in UTC: the committer's own calendar date is the one that counts
+// (Accept 7), whatever the build machine's time zone.
+test.describe("PostDates.forPost: dates from git history", () => {
+  // One repo, built up commit by commit: the tests share it, so run in order.
+  test.describe.configure({ mode: "serial" });
+  let root: string;
+  const TODAY = "2026/12/31";
+  const git = (date: string | null, ...args: string[]) =>
+    execFileSync("git", args, {
+      cwd: root,
+      encoding: "utf8",
+      env: {
+        ...process.env,
+        GIT_AUTHOR_NAME: "T",
+        GIT_AUTHOR_EMAIL: "t@example.com",
+        GIT_COMMITTER_NAME: "T",
+        GIT_COMMITTER_EMAIL: "t@example.com",
+        ...(date ? { GIT_AUTHOR_DATE: `${date}T23:30:00-05:00`, GIT_COMMITTER_DATE: `${date}T23:30:00-05:00` } : {}),
+      },
+    });
+  const write = (rel: string, src: string) => {
+    mkdirSync(path.dirname(path.join(root, rel)), { recursive: true });
+    writeFileSync(path.join(root, rel), src);
+  };
+  const commit = (date: string, msg: string) => {
+    git(null, "add", "-A");
+    git(date, "commit", "-q", "-m", msg);
+  };
+  const OLD = "src/pages/blogs/old-name.md";
+  const NEW = "src/pages/blogs/new-name.md";
+
+  test.beforeAll(() => {
+    root = mkdtempSync(path.join(tmpdir(), "post-dates-"));
+    git(null, "init", "-q", "-b", "main");
+    write("README.md", "repo\n");
+    commit("2025-12-01", "init");
+    // Committed while still a draft: not published yet.
+    write(OLD, post({ extra: "draft: true\n" }));
+    commit("2026-01-01", "draft");
+    // The draft flag comes off: this is the publish date.
+    write(OLD, post());
+    commit("2026-01-05", "publish");
+    // Only tags change: readers see nothing new.
+    write(OLD, post({ tags: '["ReScript", "Theology"]' }));
+    commit("2026-01-10", "retag");
+    // Renamed, content untouched.
+    git(null, "mv", OLD, NEW);
+    commit("2026-01-15", "rename");
+  });
+
+  test.afterAll(() => rmSync(root, { recursive: true, force: true }));
+
+  test("published skips draft commits, survives a rename; a tag-only change doesn't count as updated", () => {
+    expect(PostDates.forPost(root, NEW, TODAY)).toEqual({ published: "2026/01/05", updated: "2026/01/05" });
+  });
+
+  test("a body change moves updated; a later reflow doesn't; an uncommitted change counts as today", () => {
+    write(NEW, post({ tags: '["ReScript", "Theology"]', body: "Some new words here.\n\nA [link](https://example.com/a).\n" }));
+    commit("2026-01-20", "reword");
+    expect(PostDates.forPost(root, NEW, TODAY)).toEqual({ published: "2026/01/05", updated: "2026/01/20" });
+
+    write(NEW, post({ tags: '["ReScript", "Theology"]', body: "Some new words\nhere.\n\nA [link](https://example.com/a).\n" }));
+    commit("2026-01-25", "reflow");
+    expect(PostDates.forPost(root, NEW, TODAY)).toEqual({ published: "2026/01/05", updated: "2026/01/20" });
+
+    write(NEW, post({ tags: '["ReScript", "Theology"]', body: "Changed, not yet committed.\n" }));
+    expect(PostDates.forPost(root, NEW, TODAY)).toEqual({ published: "2026/01/05", updated: TODAY });
+    git(null, "checkout", "--", NEW);
+    expect(PostDates.forPost(root, NEW, TODAY)).toEqual({ published: "2026/01/05", updated: "2026/01/20" });
+  });
+
+  test("a live post that was never committed is published today", () => {
+    write("src/pages/blogs/brand-new.md", post());
+    expect(PostDates.forPost(root, "src/pages/blogs/brand-new.md", TODAY)).toEqual({ published: TODAY, updated: TODAY });
   });
 });
