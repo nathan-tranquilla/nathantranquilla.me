@@ -56,3 +56,9 @@ type readable
 
 // `key in obj`, as JavaScript tests it
 let hasKey: (dict<'a>, string) => bool = %raw(`(obj, key) => key in obj`)
+
+// JavaScript's Number(x): "" is 0, "12abc" is NaN
+@val external toNumber: string => float = "Number"
+
+// The message of whatever was thrown, as `err.message` reads it (undefined for a non-Error).
+@get external errorMessage: JsExn.t => string = "message"

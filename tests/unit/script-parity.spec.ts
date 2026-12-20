@@ -23,7 +23,7 @@ const IMPL = {
   ship: "scripts/ship.mjs",
   "pre-push": "src/scripts/PrePush.res.mjs",
   ga4: "src/scripts/Ga4.res.mjs",
-  "analytics-report": "scripts/analytics-report.mjs",
+  "analytics-report": "src/scripts/AnalyticsReport.res.mjs",
   "traffic-sources": "scripts/traffic-sources.mjs",
   "avatar-silhouette": "scripts/avatar-silhouette.mjs",
   "favicon-nt": "scripts/favicon-nt.mjs",
