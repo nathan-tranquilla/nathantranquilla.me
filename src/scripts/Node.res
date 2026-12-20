@@ -75,3 +75,10 @@ type execSyncOptions = {
 
 // os module
 @module("os") external tmpdir: unit => string = "tmpdir"
+
+// URLs, and fs calls that take one (a file URL) in place of a path
+type url
+@new external makeUrl: (string, string) => url = "URL"
+@module("fs") external readUrlSync: (url, string) => string = "readFileSync"
+type buffer
+@module("fs") external writeUrlSync: (url, buffer) => unit = "writeFileSync"

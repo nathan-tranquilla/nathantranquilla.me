@@ -26,7 +26,7 @@ const IMPL = {
   "analytics-report": "src/scripts/AnalyticsReport.res.mjs",
   "traffic-sources": "src/scripts/TrafficSources.res.mjs",
   "avatar-silhouette": "src/scripts/AvatarSilhouette.res.mjs",
-  "favicon-nt": "scripts/favicon-nt.mjs",
+  "favicon-nt": "src/scripts/FaviconNt.res.mjs",
 };
 type Script = keyof typeof IMPL;
 
