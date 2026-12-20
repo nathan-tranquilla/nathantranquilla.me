@@ -26,7 +26,7 @@ RES_SOURCES = FileList["src/**/*.res"]
 COMPILED = "lib/rake-compile.stamp"
 file COMPILED => [NODE_MODULES, "rescript.json", *RES_SOURCES] do
   sh "pnpm rescript", out: :err
-  touch COMPILED
+  touch COMPILED, verbose: false # its echo would go to stdout
 end
 
 desc "Compile ReScript (when a .res file or rescript.json changed)"
