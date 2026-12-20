@@ -83,3 +83,75 @@ test.describe("install and compile run only when their inputs changed", () => {
     expect(wouldRun(dir, "compile")[0]).toBe(INSTALLED);
   });
 });
+
+/** Evaluates Ruby with the repo's Rakefile loaded and returns what it prints as JSON. */
+function ruby(code: string) {
+  const r = spawnSync("ruby", ["-rrake", "-rjson", "-e", `load "Rakefile"; puts JSON.generate(${code})`], {
+    cwd: ROOT,
+    encoding: "utf8",
+  });
+  expect(r.status, r.stderr).toBe(0);
+  return JSON.parse(r.stdout.trim().split("\n").pop()!);
+}
+
+/** Each task's prerequisites, from `rake -P`. */
+function prerequisites() {
+  const r = spawnSync("rake", ["-P"], { cwd: ROOT, encoding: "utf8" });
+  expect(r.status, r.stderr).toBe(0);
+  const graph: Record<string, string[]> = {};
+  let current = "";
+  for (const line of r.stdout.split("\n")) {
+    const task = line.match(/^rake (\S+)$/);
+    if (task) graph[(current = task[1])] = [];
+    else if (line.trim()) graph[current].push(line.trim());
+  }
+  return graph;
+}
+
+test.describe("rake test: its own port, a fresh server, arguments passed to Playwright", () => {
+  test("runs Playwright on 4332 by default", () => {
+    expect(ruby(`playwright_test_command([], {})`)).toEqual([
+      { TEST_PORT: "4332" },
+      "pnpm", "exec", "playwright", "test", "--reporter=list",
+    ]);
+  });
+  test("TEST_PORT overrides the port (rake ship uses 4331)", () => {
+    expect(ruby(`playwright_test_command([], { "TEST_PORT" => "4331" })`)[0]).toEqual({ TEST_PORT: "4331" });
+  });
+  test("passes a spec and flags through", () => {
+    expect(
+      ruby(`playwright_test_command(["tests/unit/x.spec.ts", "--trace=retain-on-failure"], {})`).slice(-2),
+    ).toEqual(["tests/unit/x.spec.ts", "--trace=retain-on-failure"]);
+  });
+  test("compiles, installs browsers and builds dist/ first", () => {
+    expect(prerequisites().test).toEqual(["browsers", "compile", "dist/index.html"]);
+  });
+});
+
+test.describe("dist/ is rebuilt for the suite only when the site changed", () => {
+  const SITE = ["astro.config.mjs", "src/pages/index.astro", "public/robots.txt", "src/A.res"];
+  let dir: string;
+  test.beforeEach(() => {
+    dir = sandbox([...INPUTS, ...SITE, INSTALLED, COMPILED, "dist/index.html"]);
+    stamp(dir, [...INPUTS, ...SITE], OLD);
+    stamp(dir, [INSTALLED], NEW);
+    stamp(dir, [COMPILED, "dist/index.html"], LATER);
+  });
+  test.afterEach(() => fs.rmSync(dir, { recursive: true, force: true }));
+
+  test("unchanged: skipped", () => {
+    expect(wouldRun(dir, "dist/index.html")).toEqual([]);
+  });
+  for (const f of ["src/pages/index.astro", "public/robots.txt", "astro.config.mjs"]) {
+    test(`${f} edited: rebuilt`, () => {
+      stamp(dir, [f], new Date("2026-10-01T00:00:00Z"));
+      expect(wouldRun(dir, "dist/index.html")).toEqual(["dist/index.html"]);
+    });
+  }
+  test("a compiled output rewritten does not count; the compile does", () => {
+    add(dir, "src/A.res.mjs", new Date("2026-10-01T00:00:00Z"));
+    expect(wouldRun(dir, "dist/index.html")).toEqual([]);
+    stamp(dir, [COMPILED], new Date("2026-10-01T00:00:00Z"));
+    expect(wouldRun(dir, "dist/index.html")).toEqual(["dist/index.html"]);
+  });
+});

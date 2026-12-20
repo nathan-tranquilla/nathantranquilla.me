@@ -32,6 +32,32 @@ end
 desc "Compile ReScript (when a .res file or rescript.json changed)"
 task :compile => COMPILED
 
+desc "Install the Playwright browser (a no-op when it is already there)"
+task :browsers => :install do
+  sh "pnpm exec playwright install chromium", out: :err
+end
+
+# The suite asserts on the build (the sitemap exists only in dist/), so it
+# needs one no older than the site. Compiled outputs count through the stamp.
+SITE_SOURCES = FileList["src/**/*", "public/**/*", "astro.config.mjs"]
+  .exclude("src/**/*.res.mjs") { |f| File.directory?(f) }
+DIST = "dist/index.html"
+file DIST => [COMPILED, *SITE_SOURCES] do
+  sh "pnpm astro build", out: :err
+end
+
+# The suite runs on its own port with a fresh dev server every time (a port
+# set by TEST_PORT is never reused; see playwright.config.ts), so it cannot
+# collide with `rake dev` on 4321 or ship's run on 4331.
+def playwright_test_command(args, env = ENV)
+  [{ "TEST_PORT" => env.fetch("TEST_PORT", "4332") }, "pnpm", "exec", "playwright", "test", "--reporter=list", *args]
+end
+
+desc "Run the suite on port 4332 (one spec, flags: rake \"test[tests/unit/x.spec.ts,--update-snapshots]\")"
+task :test => [:browsers, :compile, DIST] do |_t, args|
+  sh(*playwright_test_command(args.extras))
+end
+
 task :clean do 
   sh "rm -rf node_modules"
 end
