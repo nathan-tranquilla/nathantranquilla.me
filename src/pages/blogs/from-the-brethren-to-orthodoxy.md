@@ -82,7 +82,7 @@ The Lord's table is an example. In much of Protestantism, it is only symbolic, p
 
 So I decided to attend a liturgy. The first time I went, it was very emotional. I was excited, and I was tired, because it is long and you stand. I was concerned for myself, too. I didn't know what I was getting into, and I asked myself, "What are you getting into?"
 
-I was already comfortable with a different view of the atonement. Where I grew up, the focus is on penal substitutionary atonement, and it colors the whole life of the church. In the Orthodox Church, it is really the Christus Victor model: God becomes incarnate in Christ and heals humanity. He goes to the cross to defeat death and liberate us, and he gives us his body and his blood so that we may be partakers of the divine nature. I liked that.
+I was already comfortable with a different view of the atonement. Where I grew up, the focus is on penal substitutionary atonement, and it colors the whole life of the church. In the Orthodox Church, it is really the Christus Victor model, which is about victory and rescue. I liked that.
 
 I already had a brief idea, from the history I had read, of how atonement theory developed over the years. There were developments that led up to penal substitutionary atonement, and they happened exclusively in the West. Before it came Anselm's satisfaction theory, in the medieval West, which acted as a precursor. You can't have penal substitution without that first development. Penal substitution came about 1,500 years after the birth of the Church; it is really not an old theory.
 
@@ -100,7 +100,7 @@ The fracturing never stops. I can see this constant fracturing ending one of two
 
 ## Where I Am Today
 
-I have only been going a few months. In that time, people in my life who love me have tried to convince me otherwise. That has challenged me and caused me to dig deep. I started digging into the early Church Fathers to see if there was any clarity. That digging became my first two theology posts: [The Eucharist: Six Questions With Patristic Sources](/blogs/the-eucharist-six-questions-with-patristic-sources/) and [Who May Administer the Eucharist?](/blogs/who-may-administer-the-eucharist/).
+I have only been going a few months. In that time, those close to me have challenged me on it. That has caused me to dig deep. I started digging into the early Church Fathers to see if there was any clarity. That digging became my first two theology posts: [The Eucharist: Six Questions With Patristic Sources](/blogs/the-eucharist-six-questions-with-patristic-sources/) and [Who May Administer the Eucharist?](/blogs/who-may-administer-the-eucharist/).
 
 What I came to realize is that I must connect myself back into the living Church. I found myself settling in Orthodoxy. Right now I am still pursuing membership there. It is a process that involves becoming a catechumen and finally being baptized into the Church. I am not a catechumen yet. I have expressed my intent, and it is up to the Church at this point, so I am in the queue, essentially.
 
