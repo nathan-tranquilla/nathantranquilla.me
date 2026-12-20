@@ -43,6 +43,46 @@ test.describe("PostDates.fingerprint", () => {
     expect(PostDates.fingerprint(post({ body: "Some words\nhere.\n\n\nA   [link](https://example.com/a).   \n\n" }))).toBe(base);
   });
 
+  // Revised Accept 2 (2026-12-20): only the reader's words and the link
+  // addresses count. Markdown and HTML formatting doesn't.
+  const words = (body: string) => PostDates.fingerprint(post({ body }));
+  const prose = "## Why it matters\n\nSome **bold** words and a [link](https://example.com/a).\n\n- one item\n\n> a quote\n";
+
+  test("ignores heading levels", () => {
+    expect(words(prose.replace("## Why", "### Why"))).toBe(words(prose));
+  });
+
+  test("ignores emphasis, list and blockquote markers", () => {
+    expect(words(prose.replace("**bold**", "_bold_"))).toBe(words(prose));
+    expect(words(prose.replace("**bold**", "bold"))).toBe(words(prose));
+    expect(words(prose.replace("- one item", "* one item").replace("> a quote", "a quote"))).toBe(words(prose));
+  });
+
+  test("ignores HTML tags and attributes other than link hrefs", () => {
+    const plain = '<p>Book a call <a href="/consultation">today</a>.</p>\n';
+    const button = '<p>Book a call <a href="/consultation" data-ui="button" data-variant="primary" class="btn">today</a>.</p>\n';
+    const wrapped = '<div data-ui="callout"><p>Book a call <a href="/consultation">today</a>.</p></div>\n';
+    expect(words(button)).toBe(words(plain));
+    expect(words(wrapped)).toBe(words(plain));
+  });
+
+  test("still counts a changed word or href inside HTML", () => {
+    const plain = '<p>Book a call <a href="/consultation">today</a>.</p>\n';
+    expect(words(plain.replace("today", "now"))).not.toBe(words(plain));
+    expect(words(plain.replace("/consultation", "/contact"))).not.toBe(words(plain));
+  });
+
+  test("ignores an image's address (not a link), but counts its alt text", () => {
+    const img = "![A chart of build times](/images/chart.png)\n";
+    expect(words(img.replace("chart.png", "chart.webp"))).toBe(words(img));
+    expect(words(img.replace("A chart", "A graph"))).not.toBe(words(img));
+  });
+
+  test("still counts a changed word or markdown link URL", () => {
+    expect(words(prose.replace("Some", "Many"))).not.toBe(words(prose));
+    expect(words(prose.replace("https://example.com/a", "https://example.com/b"))).not.toBe(words(prose));
+  });
+
   test("ignores tags, description, layout and flags", () => {
     expect(
       PostDates.fingerprint(

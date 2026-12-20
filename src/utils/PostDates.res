@@ -1,8 +1,8 @@
 // A post's published and updated dates, read from git history at build time
 // so they are never typed by hand.
 //
-// "Updated" moves only when what a reader sees changes: the title or the
-// markdown body. The fingerprint below is what decides that.
+// "Updated" moves only when what a reader sees changes: the title, the words
+// of the body or a link address. The fingerprint below is what decides that.
 
 // Splits a markdown file into its frontmatter block and its body. A file
 // without a frontmatter block is all body.
@@ -29,11 +29,68 @@ let title = (frontmatter: string): string =>
   | _ => ""
   }
 
-// SHA-256 of the title plus the body, whitespace collapsed. Tags,
-// description, layout and other flags are not part of it.
+// Markdown and HTML parsers, just enough to read the words and the links.
+type rec mdNode = {
+  @as("type") kind: string,
+  value?: string,
+  url?: string,
+  alt?: string,
+  children?: array<mdNode>,
+}
+@module("mdast-util-from-markdown") external fromMarkdown: string => mdNode = "fromMarkdown"
+
+type hProperties = {href?: string}
+type rec hNode = {
+  @as("type") kind: string,
+  value?: string,
+  properties?: hProperties,
+  children?: array<hNode>,
+}
+type fromHtmlOptions = {fragment: bool}
+@module("hast-util-from-html") external fromHtml: (string, fromHtmlOptions) => hNode = "fromHtml"
+
+// What a reader sees in raw HTML: its text and its link addresses. Tags,
+// classes, data-* attributes and comments are left out.
+let rec htmlWords = (node: hNode, out: array<string>) => {
+  switch node.kind {
+  | "text" => out->Array.push(node.value->Option.getOr(""))
+  | _ => ()
+  }
+  switch node.properties {
+  | Some({href}) => out->Array.push(`<${href}>`)
+  | _ => ()
+  }
+  node.children->Option.getOr([])->Array.forEach(child => htmlWords(child, out))
+}
+
+// What a reader sees in markdown: text, code, link addresses and image alt
+// text. Heading levels, emphasis, list and quote markers are
+// structure, not words, so they leave nothing behind.
+let rec markdownWords = (node: mdNode, out: array<string>) => {
+  switch node.kind {
+  | "html" => htmlWords(fromHtml(node.value->Option.getOr(""), {fragment: true}), out)
+  | _ => node.value->Option.forEach(v => out->Array.push(v))
+  }
+  // Links and link definitions carry an address; an image's is not a link.
+  if node.kind != "image" {
+    node.url->Option.forEach(url => out->Array.push(`<${url}>`))
+  }
+  node.alt->Option.forEach(alt => out->Array.push(alt))
+  node.children->Option.getOr([])->Array.forEach(child => markdownWords(child, out))
+}
+
+let words = (body: string): string => {
+  let out = []
+  markdownWords(fromMarkdown(body), out)
+  collapse(out->Array.join(" "))
+}
+
+// SHA-256 of the title plus the reader's words and link addresses, whitespace
+// collapsed. Formatting, tags, description, layout and other flags are not
+// part of it.
 let fingerprint = (source: string): string => {
   let (frontmatter, body) = splitFrontmatter(source)
-  Node.sha256Hex(collapse(title(frontmatter)) ++ "\n" ++ collapse(body))
+  Node.sha256Hex(collapse(title(frontmatter)) ++ "\n" ++ words(body))
 }
 
 type dates = {published: string, updated: string}
