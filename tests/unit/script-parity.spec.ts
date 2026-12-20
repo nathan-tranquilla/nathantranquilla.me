@@ -20,7 +20,7 @@ import sharp from "sharp";
 // failure go away.
 
 const IMPL = {
-  ship: "scripts/ship.mjs",
+  ship: "src/scripts/Ship.res.mjs",
   "pre-push": "src/scripts/PrePush.res.mjs",
   ga4: "src/scripts/Ga4.res.mjs",
   "analytics-report": "src/scripts/AnalyticsReport.res.mjs",

@@ -62,3 +62,16 @@ let hasKey: (dict<'a>, string) => bool = %raw(`(obj, key) => key in obj`)
 
 // The message of whatever was thrown, as `err.message` reads it (undefined for a non-Error).
 @get external errorMessage: JsExn.t => string = "message"
+
+// child_process.execSync, through a shell: captured output, or inherited/ignored stdio
+type execSyncOptions = {
+  encoding?: string,
+  cwd?: string,
+  stdio?: string,
+  env?: dict<string>,
+}
+@module("child_process") external execSync: (string, execSyncOptions) => string = "execSync"
+@module("child_process") external execSyncNoOutput: (string, execSyncOptions) => unit = "execSync"
+
+// os module
+@module("os") external tmpdir: unit => string = "tmpdir"

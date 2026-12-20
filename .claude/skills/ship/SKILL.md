@@ -6,7 +6,7 @@ description: Ship committed work to the live site. TRIGGER WHEN the user asks to
 Shipping is **`rake ship`**. Raw `git push` to main is blocked by `.githooks/pre-push` and denied in
 Claude's permissions. Pushing to main deploys, so confirm with the user first, as for any push.
 
-## What it does (scripts/ship.mjs)
+## What it does (src/scripts/Ship.res)
 
 1. Requires `main`. **Uncommitted changes are never shipped**: commit first.
 2. Fetches and rebases onto `origin/main`. Nothing ahead means nothing to ship.

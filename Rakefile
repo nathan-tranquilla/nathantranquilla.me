@@ -122,6 +122,6 @@ end
 
 desc "Ship: test the exact commit in a clean worktree, push it, wait for its deploy (DRY=1: test only)"
 task :ship do
-  # Under flox so node, pnpm and ruby match CI. See scripts/ship.mjs.
-  sh "flox activate -- node scripts/ship.mjs"
+  # Under flox so node, pnpm and ruby match CI. See src/scripts/Ship.res.
+  sh "flox activate -- node src/scripts/Ship.res.mjs"
 end
