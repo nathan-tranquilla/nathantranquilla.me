@@ -25,7 +25,7 @@ const IMPL = {
   ga4: "src/scripts/Ga4.res.mjs",
   "analytics-report": "src/scripts/AnalyticsReport.res.mjs",
   "traffic-sources": "src/scripts/TrafficSources.res.mjs",
-  "avatar-silhouette": "scripts/avatar-silhouette.mjs",
+  "avatar-silhouette": "src/scripts/AvatarSilhouette.res.mjs",
   "favicon-nt": "scripts/favicon-nt.mjs",
 };
 type Script = keyof typeof IMPL;
