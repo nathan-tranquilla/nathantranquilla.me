@@ -23,3 +23,11 @@ let importMetaUrl: string = %raw(`import.meta.url`)
 @val external jsonParse: string => 'a = "JSON.parse"
 @val external jsonStringify: 'a => string = "JSON.stringify"
 @val external jsonStringify2: ('a, @as(json`null`) _, int) => string = "JSON.stringify"
+
+// crypto module
+type hash
+@module("crypto") external createHash: string => hash = "createHash"
+@send external hashUpdate: (hash, string) => hash = "update"
+@send external hashDigest: (hash, string) => string = "digest"
+
+let sha256Hex = (s: string) => createHash("sha256")->hashUpdate(s)->hashDigest("hex")
