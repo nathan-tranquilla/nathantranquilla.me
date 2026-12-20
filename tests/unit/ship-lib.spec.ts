@@ -1,6 +1,6 @@
 import { test, expect } from "@playwright/test";
 import { execFileSync, spawnSync } from "node:child_process";
-import { mkdtempSync, rmSync } from "node:fs";
+import { copyFileSync, mkdirSync, mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import {
@@ -134,6 +134,24 @@ test.describe("the pre-push hook", () => {
   test("lets a push to another ref through", () => {
     expect(push("main:refs/heads/other").status).toBe(0);
   });
+});
+
+// The hook does not build. Before `rake setup` has compiled it, it still
+// refuses the push, and says how to fix that.
+test("the pre-push hook blocks the push and points at rake setup when it is not compiled yet", () => {
+  const dir = mkdtempSync(path.join(tmpdir(), "ship-hook-uncompiled-"));
+  try {
+    mkdirSync(path.join(dir, ".githooks"));
+    copyFileSync(path.resolve(".githooks/pre-push"), path.join(dir, ".githooks/pre-push"));
+    const r = spawnSync("sh", [path.join(dir, ".githooks/pre-push")], {
+      input: `refs/heads/x ${A} refs/heads/x ${B}\n`,
+      encoding: "utf8",
+    });
+    expect(r.status).not.toBe(0);
+    expect(r.stderr).toMatch(/rake setup/);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
 });
 
 // Accept 8: any rake task installs the hooks, so a fresh clone is guarded

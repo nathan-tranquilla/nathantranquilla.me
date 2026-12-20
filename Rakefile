@@ -68,17 +68,71 @@ end
 
 task :format => [:format_src, :format_blogs]
 
-desc "Dev Server"
-task :dev => [:install] do 
-  sh "pnpm astro dev --host"
-end 
+desc "Make a fresh clone fully working: dependencies, ReScript, browser, push guard"
+task :setup => [:install, :compile, :browsers] do
+  sh "git config core.hooksPath .githooks"
+end
 
-desc "Production Build"
-task :build => [:install] do
-  sh "pnpm res:build"
-  sh "pnpm fetch:analytics"
+desc "Dev server on 4321"
+task :dev => :compile do
+  sh "pnpm astro dev --host"
+end
+
+desc "Smoke test the deployed site (analytics fires only in production)"
+task :smoke => :browsers do
+  sh "pnpm exec playwright test --config playwright.smoke.config.ts"
+end
+
+desc "Fetch post view counts from GA4 into public/data (empty without credentials)"
+task :fetch_analytics => :compile do
+  sh "node src/scripts/FetchAnalytics.res.mjs"
+end
+
+desc "Production build into dist/"
+task :build => [:compile, :fetch_analytics] do
   sh "pnpm astro build"
 end
+
+# rake echoes its commands to stderr, so stdout is the report alone and can
+# be redirected to a file, as the traffic-report workflow does.
+def traffic_command(days, csv)
+  ["node", "src/scripts/TrafficSources.res.mjs", days, csv && "--csv"].compact
+end
+
+desc "Traffic sources for blog posts (rake \"traffic[30]\", CSV: rake \"traffic[365,csv]\"; default 90 days)"
+task :traffic, [:days, :csv] => :compile do |_t, args|
+  sh(*traffic_command(args[:days], args[:csv]))
+end
+
+desc "Write reports/analytics.json for the dev-only /analytics page"
+task :analytics_report => :compile do
+  sh "node src/scripts/AnalyticsReport.res.mjs"
+end
+
+# Generated assets, committed. Each is redrawn when its source or its
+# script changed. The scripts exist once the compile has run.
+FAVICON_SCRIPT = "src/scripts/FaviconNt.res.mjs"
+SILHOUETTE_SCRIPT = "src/scripts/AvatarSilhouette.res.mjs"
+file FAVICON_SCRIPT => COMPILED
+file SILHOUETTE_SCRIPT => COMPILED
+
+FAVICONS = [16, 32, 48, 96, 180, 192, 256, 512].map { |px| "src/assets/favicon-nt-#{px}.png" }
+FAVICONS.each do |png|
+  file png => ["src/assets/nt-mark.ts", FAVICON_SCRIPT] do
+    sh "node #{FAVICON_SCRIPT}"
+  end
+end
+
+desc "Redraw the favicon PNGs from the mark in src/assets/nt-mark.ts"
+task :favicons => FAVICONS
+
+SILHOUETTE = "src/assets/profile-silhouette.svg"
+file SILHOUETTE => ["src/assets/Profile.webp", SILHOUETTE_SCRIPT] do
+  sh "node #{SILHOUETTE_SCRIPT}"
+end
+
+desc "Redraw the profile silhouette SVG from src/assets/Profile.webp"
+task :silhouette => SILHOUETTE
 
 task :format_blogs do
   puts "Formatting blog markdown files to 100-character line limits..."

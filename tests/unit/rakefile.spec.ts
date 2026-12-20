@@ -155,3 +155,79 @@ test.describe("dist/ is rebuilt for the suite only when the site changed", () =>
     expect(wouldRun(dir, "dist/index.html")).toEqual(["dist/index.html"]);
   });
 });
+
+const FAVICONS = [16, 32, 48, 96, 180, 192, 256, 512].map((px) => `src/assets/favicon-nt-${px}.png`);
+
+// What every task needs first. The generated assets are file tasks checked
+// here through the graph only: redrawing a PNG changes its bytes, not its
+// pixels, so a spec must never regenerate the committed files.
+test("every task declares what it needs first", () => {
+  const graph = prerequisites();
+  const want: Record<string, string[]> = {
+    setup: ["install", "compile", "browsers"],
+    browsers: ["install"],
+    dev: ["compile"],
+    smoke: ["browsers"],
+    fetch_analytics: ["compile"],
+    build: ["compile", "fetch_analytics"],
+    traffic: ["compile"],
+    analytics_report: ["compile"],
+    favicons: FAVICONS,
+    silhouette: ["src/assets/profile-silhouette.svg"],
+    "src/assets/profile-silhouette.svg": ["src/assets/Profile.webp", "src/scripts/AvatarSilhouette.res.mjs"],
+    "src/scripts/AvatarSilhouette.res.mjs": [COMPILED],
+    "src/scripts/FaviconNt.res.mjs": [COMPILED],
+  };
+  for (const png of FAVICONS) want[png] = ["src/assets/nt-mark.ts", "src/scripts/FaviconNt.res.mjs"];
+  for (const [task, prereqs] of Object.entries(want)) expect(graph[task], task).toEqual(prereqs);
+});
+
+test("rake -T lists the tasks people run", () => {
+  const r = spawnSync("rake", ["-T"], { cwd: ROOT, encoding: "utf8" });
+  const listed = [...r.stdout.matchAll(/^rake (\w+)/gm)].map((m) => m[1]);
+  for (const t of ["setup", "install", "compile", "browsers", "dev", "test", "smoke", "build", "fetch_analytics",
+    "ship", "traffic", "analytics_report", "favicons", "silhouette"]) {
+    expect(listed, t).toContain(t);
+  }
+});
+
+test.describe("rake traffic: the report on stdout, as the script printed it", () => {
+  test("days and csv become the script's arguments", () => {
+    const script = ["node", "src/scripts/TrafficSources.res.mjs"];
+    expect(ruby(`traffic_command(nil, nil)`)).toEqual(script);
+    expect(ruby(`traffic_command("30", nil)`)).toEqual([...script, "30"]);
+    expect(ruby(`traffic_command("365", "csv")`)).toEqual([...script, "365", "--csv"]);
+  });
+
+  // GA4 is faked (tests/helpers/fake-ga4), so the report is fixed. The
+  // traffic-report workflow redirects rake's stdout into reports/, so rake's
+  // own messages must not land there.
+  test("stdout is byte for byte the script's own", () => {
+    const tmp = fs.mkdtempSync(path.join(tmpdir(), "rake-traffic-"));
+    try {
+      fs.writeFileSync(
+        path.join(tmp, "ga4.json"),
+        JSON.stringify({ responses: { "landingPage,sessionDefaultChannelGroup,sessionSource": [
+          ["/blogs/a/", "Organic Search", "google", "40", "30"],
+          ["/blogs/b/", "Direct", "(direct)", "5", "1"],
+        ] } }),
+      );
+      const env = {
+        ...process.env,
+        NODE_OPTIONS: `--import ${path.join(ROOT, "tests/helpers/fake-ga4/register.mjs")}`,
+        FAKE_GA4_LOG: path.join(tmp, "ga4.log"),
+        FAKE_GA4_SCENARIO: path.join(tmp, "ga4.json"),
+        GA4_SERVICE_ACCOUNT_JSON: '{"client_email":"bot@example.com","private_key":"k"}',
+        GA4_PROPERTY_ID: "1",
+      };
+      const direct = spawnSync("node", ["src/scripts/TrafficSources.res.mjs", "30", "--csv"], { cwd: ROOT, env, encoding: "utf8" });
+      expect(direct.status, direct.stderr).toBe(0);
+      expect(direct.stdout).toContain("google");
+      const viaRake = spawnSync("rake", ["traffic[30,csv]"], { cwd: ROOT, env, encoding: "utf8" });
+      expect(viaRake.status, viaRake.stderr).toBe(0);
+      expect(viaRake.stdout).toBe(direct.stdout);
+    } finally {
+      fs.rmSync(tmp, { recursive: true, force: true });
+    }
+  });
+});
