@@ -5,10 +5,10 @@
 //
 //   pnpm analytics:report
 //
-// Needs GA4 credentials (see ga4.mjs), so it runs in the Traffic report
+// Needs GA4 credentials (see src/scripts/Ga4.res), so it runs in the Traffic report
 // workflow, which commits the file.
 import fs from "node:fs";
-import { ga4, blogPaths } from "./ga4.mjs";
+import { ga4, blogPaths } from "../src/scripts/Ga4.res.mjs";
 import { buildRange, reportRanges } from "../src/scripts/AnalyticsModel.res.mjs";
 
 const ga = ga4();

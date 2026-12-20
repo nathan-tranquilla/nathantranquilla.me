@@ -22,7 +22,7 @@ import sharp from "sharp";
 const IMPL = {
   ship: "scripts/ship.mjs",
   "pre-push": "src/scripts/PrePush.res.mjs",
-  ga4: "scripts/ga4.mjs",
+  ga4: "src/scripts/Ga4.res.mjs",
   "analytics-report": "scripts/analytics-report.mjs",
   "traffic-sources": "scripts/traffic-sources.mjs",
   "avatar-silhouette": "scripts/avatar-silhouette.mjs",

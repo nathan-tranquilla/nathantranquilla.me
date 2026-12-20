@@ -53,3 +53,6 @@ type readable
 @send external setEncoding: (readable, string) => unit = "setEncoding"
 @send external onData: (readable, @as("data") _, string => unit) => unit = "on"
 @send external onEnd: (readable, @as("end") _, unit => unit) => unit = "on"
+
+// `key in obj`, as JavaScript tests it
+let hasKey: (dict<'a>, string) => bool = %raw(`(obj, key) => key in obj`)

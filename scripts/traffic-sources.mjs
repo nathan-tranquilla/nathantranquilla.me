@@ -9,9 +9,9 @@
 //   pnpm traffic 30         last 30 days
 //   pnpm traffic 365 --csv  CSV of every post x channel x source row
 //
-// Needs GA4 credentials; see ga4.mjs. In practice they exist only in CI, so
+// Needs GA4 credentials; see src/scripts/Ga4.res. In practice they exist only in CI, so
 // run it through the Traffic report workflow.
-import { ga4, blogPaths } from "./ga4.mjs";
+import { ga4, blogPaths } from "../src/scripts/Ga4.res.mjs";
 
 const days = Number(process.argv.find((a) => /^\d+$/.test(a)) ?? 90);
 const csv = process.argv.includes("--csv");
