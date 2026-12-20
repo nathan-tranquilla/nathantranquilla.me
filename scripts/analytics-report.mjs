@@ -9,7 +9,7 @@
 // workflow, which commits the file.
 import fs from "node:fs";
 import { ga4, blogPaths } from "./ga4.mjs";
-import { buildRange, reportRanges } from "./analytics-model.mjs";
+import { buildRange, reportRanges } from "../src/scripts/AnalyticsModel.res.mjs";
 
 const ga = ga4();
 const values = (r) => [...r.dimensionValues.map((v) => v.value), ...r.metricValues.map((v) => Number(v.value))];

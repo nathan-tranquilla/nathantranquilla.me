@@ -1,5 +1,5 @@
 import { test, expect } from "@playwright/test";
-import { buildRange, reportRanges } from "../../scripts/analytics-model.mjs";
+import { buildRange, reportRanges } from "../../src/scripts/AnalyticsModel.res.mjs";
 
 // buildRange turns flattened GA4 rows into one record per post. The CI
 // workflow runs the queries; this is the part that can be tested offline.
