@@ -49,7 +49,7 @@ Source: Justin Martyr, [*First Apology* 65](https://bkv.unifr.ch/en/works/cpg-10
 
 ### Didache 15 (late first or early second century)
 
-The community is told to appoint bishops and deacons, who serve alongside prophets and teachers. This is the strongest text for community action. It speaks only of the community appointing them and describes no further step, so it is likely mentioning only the election by the people, with any later step not covered here. The text does not say either way. For a source that mentions both the election and the laying on of hands, see [Apostolic Tradition 2](#hippolytus-attributed-about-215-apostolic-tradition-2) under Question 2.
+The community is told to appoint bishops and deacons, who serve alongside prophets and teachers. It speaks only of the community appointing them and describes no further step. It may be describing only the election by the people, with a later step such as the laying on of hands left unmentioned, but the text does not say. For a source that mentions both the election and the laying on of hands, see [Apostolic Tradition 2](#hippolytus-attributed-about-215-apostolic-tradition-2) under Question 2.
 
 > Appoint, therefore, for yourselves, bishops and deacons worthy of the Lord
 
