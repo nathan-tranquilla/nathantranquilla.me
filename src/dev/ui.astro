@@ -13,6 +13,7 @@ import FilterRow from "../components/ui/FilterRow.astro";
 import FilterBar from "../components/ui/FilterBar.astro";
 import Quote from "../components/ui/Quote.astro";
 import SectionHeading from "../components/ui/SectionHeading.astro";
+import ReadingProgress from "../components/ui/ReadingProgress.astro";
 import "../components/ui/prose.css";
 import { getPosts } from "../utils/posts";
 import { tagCounts } from "../utils/tags";
@@ -242,6 +243,19 @@ const surfaces = [
           <p class="mb-2">On a hand-built page, use the components; the markup, look and Share behaviour are the same.</p>
           <pre class="overflow-x-auto border border-[var(--border-primary)] p-3">{quoteAstro}</pre>
         </div>
+      </section>
+
+      <section class="mt-12">
+        <h2 class="mb-2 font-serif text-2xl text-[var(--text-primary)]">ReadingProgress</h2>
+        <p class="mb-4 font-mono text-xs text-[var(--text-secondary)]">
+          On a post at phone width, fixed flush under the header; fills as the text is read. Shown here at 60%.
+        </p>
+        <div class="border border-[var(--border-primary)] p-6">
+          <ReadingProgress sample={0.6} />
+        </div>
+        <p class="mt-2 font-mono text-xs text-[var(--text-secondary)]">
+          &lt;ReadingProgress target="article .blog-body" /&gt;
+        </p>
       </section>
 
       <section class="mt-12">

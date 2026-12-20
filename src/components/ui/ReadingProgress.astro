@@ -1,0 +1,47 @@
+---
+// UI library: ReadingProgress. A thin line flush under the sticky header that
+// fills left to right as the reader scrolls through a post's text:
+//
+//   <ReadingProgress target="article .blog-body" />
+//
+// `target` is a selector for the text being read. The bar is empty until the
+// text's top reaches the header and full once its end reaches the bottom of
+// the screen; anything after it (comments, footer) does not count. It is
+// fixed, so it takes no space and moves nothing. Phone only for now: hidden
+// at md and up. ReadingProgress.res does the arithmetic and the wiring.
+//
+// `sample` draws a static specimen at that fill (0 to 1) instead, in the
+// flow of the page, at every width; the /ui showcase uses it.
+
+export interface Props {
+  /** Selector for the text whose reading the bar tracks. */
+  target?: string;
+  /** A static specimen at this fill, for the /ui showcase. */
+  sample?: number;
+}
+const { target, sample } = Astro.props;
+const isSample = sample !== undefined;
+---
+
+<div
+  data-ui="reading-progress"
+  data-target={isSample ? undefined : target}
+  aria-hidden="true"
+  class:list={[
+    "pointer-events-none h-[3px]",
+    isSample ? "relative w-full" : "fixed inset-x-0 top-[var(--nav-height)] z-10 md:hidden",
+  ]}
+>
+  <div
+    data-reading-progress-fill
+    class="h-full w-full origin-left bg-[var(--text-accent)]"
+    style={`transform: scaleX(${isSample ? sample : 0})`}
+  >
+  </div>
+</div>
+
+<script>
+  // Wires only bars with a data-target, so a sample stays as drawn.
+  import { init } from "./ReadingProgress.res.mjs";
+  init();
+</script>

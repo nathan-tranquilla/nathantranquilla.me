@@ -6,6 +6,7 @@ import { postTransition } from "../utils/transitions";
 import ViewCount from "../components/ViewCount.astro";
 import Button from "../components/ui/Button.astro";
 import PostMeta from "../components/ui/PostMeta.astro";
+import ReadingProgress from "../components/ui/ReadingProgress.astro";
 import { proseWordCount, readingMinutes } from "../utils/reading";
 // Posts write callouts as plain HTML (data-ui="callout") and never import
 // Callout.astro, so the layout loads the library's callout styles itself.
@@ -97,6 +98,8 @@ try {
         })),
       })} />
     )}
+    <!-- Tracks the post's text only: the comments below it do not count. -->
+    <ReadingProgress target="article .blog-body" />
     <article>
       <header
         class="mb-12 border-b border-[var(--border-primary)] pb-8 md:pb-12"
