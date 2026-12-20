@@ -24,7 +24,7 @@ const IMPL = {
   "pre-push": "src/scripts/PrePush.res.mjs",
   ga4: "src/scripts/Ga4.res.mjs",
   "analytics-report": "src/scripts/AnalyticsReport.res.mjs",
-  "traffic-sources": "scripts/traffic-sources.mjs",
+  "traffic-sources": "src/scripts/TrafficSources.res.mjs",
   "avatar-silhouette": "scripts/avatar-silhouette.mjs",
   "favicon-nt": "scripts/favicon-nt.mjs",
 };
