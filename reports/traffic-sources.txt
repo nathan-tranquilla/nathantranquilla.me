@@ -12,8 +12,8 @@ filling-the-test-driven-development-gap-between-figma-and-your-component  (15 se
    73%  Direct              11   (direct) 11
    27%  Organic Search       4   google 4
 
-why-every-desk-job-is-becoming-an-ai-apprenticeship  (11 sessions)
-  100%  Direct              11   (direct) 11
+why-every-desk-job-is-becoming-an-ai-apprenticeship  (10 sessions)
+  100%  Direct              10   (direct) 10
 
 teach-claude-your-project-once-benefit-forever  (7 sessions)
    71%  Direct               5   (direct) 5
@@ -62,10 +62,10 @@ the-eucharist-six-questions-with-patristic-sources  (2 sessions)
 why-rescript-is-next-gen  (1 sessions)
   100%  Direct               1   (direct) 1
 
-All posts  (121 sessions)
-   76%  Direct              92
+All posts  (120 sessions)
+   76%  Direct              91
     8%  Referral            10
-    7%  Organic Social       9
+    8%  Organic Social       9
     5%  Organic Search       6
-    2%  Unassigned           3
+    3%  Unassigned           3
     1%  Organic Video        1
