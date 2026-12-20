@@ -44,3 +44,12 @@ external execFileSync: (string, array<string>, execOptions) => string = "execFil
 // more of the path module
 @module("path") external relativePath: (string, string) => string = "relative"
 @module("fs") external realpathSync: string => string = "realpathSync"
+
+// process: exit, argv and stdin
+@val external exit: int => 'a = "process.exit"
+@val external argv: array<string> = "process.argv"
+type readable
+@val external stdin: readable = "process.stdin"
+@send external setEncoding: (readable, string) => unit = "setEncoding"
+@send external onData: (readable, @as("data") _, string => unit) => unit = "on"
+@send external onEnd: (readable, @as("end") _, unit => unit) => unit = "on"
