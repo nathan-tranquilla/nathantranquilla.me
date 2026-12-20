@@ -7,7 +7,7 @@ import { test, expect, type Page } from "@playwright/test";
 // all move in one shared direction, so nothing crosses anything else.
 // The post must be on the home page, which lists only the newest three.
 const HASH = "web7s4";
-const POST = "/blogs/who-may-celebrate-the-eucharist/";
+const POST = "/blogs/who-may-administer-the-eucharist/";
 const PAGES = ["/", "/blogs/", POST];
 const PARTS = ["title", "byline", "tags"];
 

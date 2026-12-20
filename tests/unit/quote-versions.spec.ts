@@ -13,7 +13,7 @@ const FIXTURE = path.join(import.meta.dirname, "fixtures", "quote-versions.json"
 
 const POSTS = [
   "/blogs/the-eucharist-six-questions-with-patristic-sources/",
-  "/blogs/who-may-celebrate-the-eucharist/",
+  "/blogs/who-may-administer-the-eucharist/",
 ];
 
 for (const post of POSTS) {

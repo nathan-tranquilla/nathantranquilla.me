@@ -12,7 +12,7 @@ quoteSources: true
 
 The Lord's table is among the apostolic traditions. I had questions about its nature, and about the Eucharist in particular, so I did a deep dive into the early Church Fathers and the churches of today. Here is what I found.
 
-A follow-up asks who may administer it: [Who May Administer the Eucharist?](/blogs/who-may-celebrate-the-eucharist/)
+A follow-up asks who may administer it: [Who May Administer the Eucharist?](/blogs/who-may-administer-the-eucharist/)
 
 ## Summary
 

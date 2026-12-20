@@ -3,7 +3,7 @@ import { test, expect } from "@playwright/test";
 // The second post in the theology series, patterned on the Eucharist post:
 // Summary as a Q&A, one section per question, every excerpt a quote block
 // with its source and a Share button, and the two posts linked both ways.
-const URL = "/blogs/who-may-celebrate-the-eucharist/";
+const URL = "/blogs/who-may-administer-the-eucharist/";
 const EUCHARIST = "/blogs/the-eucharist-six-questions-with-patristic-sources/";
 
 test.describe("Who May Administer the Eucharist post", () => {

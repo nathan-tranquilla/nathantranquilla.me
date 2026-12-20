@@ -83,6 +83,13 @@ export default defineConfig({
     inlineStylesheets: "always",
   },
 
+  // Posts whose address changed after going live. GitHub Pages cannot send a
+  // 301, so each old address gets a page that forwards at once (meta refresh
+  // plus canonical), which Google treats as a permanent move.
+  redirects: {
+    "/blogs/who-may-celebrate-the-eucharist/": "/blogs/who-may-administer-the-eucharist/",
+  },
+
   markdown: {
     // Astro gives headings their ids after user plugins unless its own
     // rehypeHeadingIds is listed first; the section links need the ids. Astro's
