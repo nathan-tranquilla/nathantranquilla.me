@@ -42,7 +42,7 @@ test("the named pieces carry the post's own text", async ({ page }) => {
         (els, n) => els.find((e) => getComputedStyle(e).viewTransitionName === n)?.textContent ?? "",
         `post-${HASH}-${part}`
       );
-    expect(await byName("title"), url).toContain("Who May Celebrate the Eucharist?");
+    expect(await byName("title"), url).toContain("Who May Administer the Eucharist?");
     expect(await byName("byline"), url).toContain("December 19, 2026");
     expect(await byName("tags"), url).toContain("Theology");
   }

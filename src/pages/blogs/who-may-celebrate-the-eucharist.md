@@ -1,8 +1,8 @@
 ---
 layout: ../../layouts/Blog.astro
-title: "Who May Celebrate the Eucharist? Authority, Succession and Schism in the Early Church"
+title: "Who May Administer the Eucharist? Authority, Succession and Schism in the Early Church"
 hash: "web7s4"
-description: "Who could celebrate the Eucharist in the early Church, how bishops were appointed, who claims apostolic succession, and how schisms were judged, with sources."
+description: "Who could administer the Eucharist in the early Church, how bishops were appointed, who claims apostolic succession, and how schisms were judged, with sources."
 author: Nathan Tranquilla
 date: "2026/12/19"
 tags: ["Theology"]
@@ -10,7 +10,7 @@ externalLinksInNewTab: true
 quoteSources: true
 ---
 
-This follows [The Eucharist: Six Questions With Patristic Sources](/blogs/the-eucharist-six-questions-with-patristic-sources/). That post asked what the Eucharist is. This one asks who may celebrate it, how those ministers were appointed, and what happened when churches divided.
+This follows [The Eucharist: Six Questions With Patristic Sources](/blogs/the-eucharist-six-questions-with-patristic-sources/). That post asked what the Eucharist is. This one asks who may administer it, how those ministers were appointed, and what happened when churches divided.
 
 The goal is to get clarity on what the early Church believed, from its own writings. So the answers come from early patristic texts, from the New Testament to the late fourth century, not from later history or modern scholarship. The one exception is Question 3, which asks about churches today, so it cites those churches' own statements. Here is what I found.
 

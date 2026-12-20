@@ -6,11 +6,11 @@ import { test, expect } from "@playwright/test";
 const URL = "/blogs/who-may-celebrate-the-eucharist/";
 const EUCHARIST = "/blogs/the-eucharist-six-questions-with-patristic-sources/";
 
-test.describe("Who May Celebrate the Eucharist post", () => {
+test.describe("Who May Administer the Eucharist post", () => {
   test("renders the summary and all four questions", async ({ page }) => {
     await page.goto(URL);
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(
-      "Who May Celebrate the Eucharist? Authority, Succession and Schism in the Early Church"
+      "Who May Administer the Eucharist? Authority, Succession and Schism in the Early Church"
     );
     const h2s = await page.locator(".blog-body h2").evaluateAll((hs) => hs.map((h) => (h.textContent ?? "").trim()));
     expect(h2s).toEqual(["Summary", ...[1, 2, 3, 4].map((n) => `Question ${n}`)]);
