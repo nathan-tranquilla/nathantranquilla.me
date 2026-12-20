@@ -33,13 +33,6 @@ jobs:
     - name: Install Flox
       uses: flox/install-flox-action@v2
 
-    - name: Install dependencies
-      uses: flox/activate-action@v1
-      env:
-        FLOX_DISABLE_METRICS: true
-      with:
-        command: pnpm install
-
     # Plain step: flox/activate-action wraps its command in single quotes,
     # so keep quoting out of the command below.
     - name: Check input
@@ -47,6 +40,8 @@ jobs:
         DAYS: ${{ inputs.days }}
       run: '[[ "$DAYS" =~ ^[0-9]+$ ]] || { echo "days must be a number"; exit 1; }'
 
+    # The first rake call installs and compiles; that output goes to stderr,
+    # so only the report reaches the file. Brackets are quoted against globbing.
     - name: Query GA4
       uses: flox/activate-action@v1
       env:
@@ -55,7 +50,7 @@ jobs:
         GA4_PROPERTY_ID: ${{ secrets.GA4_PROPERTY_ID }}
         DAYS: ${{ inputs.days }}
       with:
-        command: mkdir -p reports && pnpm -s traffic $DAYS > reports/traffic-sources.txt && pnpm -s traffic $DAYS --csv > reports/traffic-sources.csv && pnpm -s analytics:report
+        command: rake "traffic[$DAYS]" > reports/traffic-sources.txt && rake "traffic[$DAYS,csv]" > reports/traffic-sources.csv && rake analytics_report
 
     - name: Commit report
       env:

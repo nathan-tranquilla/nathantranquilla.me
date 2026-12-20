@@ -3,7 +3,7 @@ import { execFileSync } from "node:child_process";
 import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import path from "node:path";
-// Compiled from src/utils/PostDates.res (run `pnpm res:build` first).
+// Compiled from src/utils/PostDates.res (rake test compiles it first).
 import * as PostDates from "../../src/utils/PostDates.res.mjs";
 
 // Intent (2026-12-20): a post's published and updated dates come from git
@@ -197,7 +197,8 @@ test("PostDates.forFile finds the repo from an absolute path, from any working d
 test("every deploy job that builds the site checks out full git history", () => {
   const yml = readFileSync(".github/workflows/deploy.yml", "utf8");
   const jobs = yml.split(/^jobs:\n/m)[1].split(/^  (?=[a-z][\w-]*:\n)/m).filter(Boolean);
-  const building = jobs.filter((job) => /astro build|rake build|pnpm build/.test(job));
+  // rake test builds dist/ for the suite; rake build is the deploy build.
+  const building = jobs.filter((job) => /command: rake (build|test)\b/.test(job));
   expect(building.map((job) => job.split(":")[0])).toEqual(["test", "build"]);
   for (const job of building) {
     expect(job, job.split(":")[0]).toMatch(/uses: actions\/checkout@v\d+\n\s+with:\n\s+fetch-depth: 0\n/);

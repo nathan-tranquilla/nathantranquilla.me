@@ -1,7 +1,8 @@
 import { defineConfig } from "@playwright/test";
 import { testServer } from "./src/scripts/ShipLib.res.mjs";
 
-// rake ship sets TEST_PORT so its run neither reuses nor disturbs the dev server on 4321.
+// rake test sets TEST_PORT (4332; rake ship uses 4331), so the run never reuses or disturbs
+// the dev server on 4321. rake test has compiled the ReScript already.
 const server = testServer(process.env);
 
 export default defineConfig({
@@ -23,7 +24,7 @@ export default defineConfig({
     },
   ],
   webServer: {
-    command: `flox activate -- pnpm dev --port ${server.port}`,
+    command: `flox activate -- pnpm astro dev --host --port ${server.port}`,
     url: `http://localhost:${server.port}`,
     reuseExistingServer: server.reuse,
   },

@@ -30,42 +30,22 @@ jobs:
     - name: Install Flox
       uses: flox/install-flox-action@v2
 
-    - name: Install dependencies
+    - name: Set up
       uses: flox/activate-action@v1
       env:
         FLOX_DISABLE_METRICS: true
       with:
-        command: pnpm install
+        command: rake setup
 
-    - name: Install Playwright browsers
-      uses: flox/activate-action@v1
-      env:
-        FLOX_DISABLE_METRICS: true
-      with:
-        command: npx playwright install chromium
-
-    - name: Build ReScript files
-      uses: flox/activate-action@v1
-      env:
-        FLOX_DISABLE_METRICS: true
-      with:
-        command: pnpm res:build
-
-    # The sitemap is a build artifact, so the suite needs dist/ to assert on it.
-    - name: Build site
-      uses: flox/activate-action@v1
-      env:
-        FLOX_DISABLE_METRICS: true
-      with:
-        command: pnpm astro build
-
+    # rake test builds dist/ first: the sitemap is a build artifact, so the
+    # suite needs it to assert on.
     - name: Run Playwright tests
       uses: flox/activate-action@v1
       env:
         FLOX_DISABLE_METRICS: true
         CI: true
       with:
-        command: pnpm test
+        command: rake test
 
   build:
     runs-on: ubuntu-latest
@@ -122,23 +102,10 @@ jobs:
     - name: Install Flox
       uses: flox/install-flox-action@v2
 
-    - name: Install dependencies
-      uses: flox/activate-action@v1
-      env:
-        FLOX_DISABLE_METRICS: true
-      with:
-        command: pnpm install
-
-    - name: Install Playwright browsers
-      uses: flox/activate-action@v1
-      env:
-        FLOX_DISABLE_METRICS: true
-      with:
-        command: npx playwright install chromium
-
+    # rake smoke installs the dependencies and the browser first.
     - name: Smoke test the deployed site
       uses: flox/activate-action@v1
       env:
         FLOX_DISABLE_METRICS: true
       with:
-        command: pnpm test:smoke
+        command: rake smoke

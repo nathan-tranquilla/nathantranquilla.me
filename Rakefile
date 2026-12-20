@@ -37,10 +37,16 @@ task :browsers => :install do
   sh "pnpm exec playwright install chromium", out: :err
 end
 
+# Generated, committed assets (their file tasks are below).
+FAVICONS = [16, 32, 48, 96, 180, 192, 256, 512].map { |px| "src/assets/favicon-nt-#{px}.png" }
+SILHOUETTE = "src/assets/profile-silhouette.svg"
+
 # The suite asserts on the build (the sitemap exists only in dist/), so it
 # needs one no older than the site. Compiled outputs count through the stamp.
+# The generated assets are left out: as prerequisites rake would redraw them,
+# and a redrawn PNG has new bytes. Their sources, in src/, still count.
 SITE_SOURCES = FileList["src/**/*", "public/**/*", "astro.config.mjs"]
-  .exclude("src/**/*.res.mjs") { |f| File.directory?(f) }
+  .exclude("src/**/*.res.mjs", *FAVICONS, SILHOUETTE) { |f| File.directory?(f) }
 DIST = "dist/index.html"
 file DIST => [COMPILED, *SITE_SOURCES] do
   sh "pnpm astro build", out: :err
@@ -116,7 +122,6 @@ SILHOUETTE_SCRIPT = "src/scripts/AvatarSilhouette.res.mjs"
 file FAVICON_SCRIPT => COMPILED
 file SILHOUETTE_SCRIPT => COMPILED
 
-FAVICONS = [16, 32, 48, 96, 180, 192, 256, 512].map { |px| "src/assets/favicon-nt-#{px}.png" }
 FAVICONS.each do |png|
   file png => ["src/assets/nt-mark.ts", FAVICON_SCRIPT] do
     sh "node #{FAVICON_SCRIPT}"
@@ -126,7 +131,6 @@ end
 desc "Redraw the favicon PNGs from the mark in src/assets/nt-mark.ts"
 task :favicons => FAVICONS
 
-SILHOUETTE = "src/assets/profile-silhouette.svg"
 file SILHOUETTE => ["src/assets/Profile.webp", SILHOUETTE_SCRIPT] do
   sh "node #{SILHOUETTE_SCRIPT}"
 end

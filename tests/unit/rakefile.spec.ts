@@ -148,6 +148,16 @@ test.describe("dist/ is rebuilt for the suite only when the site changed", () =>
       expect(wouldRun(dir, "dist/index.html")).toEqual(["dist/index.html"]);
     });
   }
+  // Redrawing a committed PNG changes its bytes, so building for the suite
+  // (in a fresh clone, ship's worktree or CI) must never redraw one, even
+  // when the mark looks newer than the PNGs, as a checkout can leave it.
+  test("never redraws the committed favicons or silhouette", () => {
+    const assets = ["src/assets/nt-mark.ts", "src/assets/Profile.webp", "src/scripts/FaviconNt.res.mjs",
+      "src/scripts/AvatarSilhouette.res.mjs", "src/assets/favicon-nt-16.png", "src/assets/profile-silhouette.svg"];
+    for (const f of assets) add(dir, f, OLD);
+    stamp(dir, ["src/assets/nt-mark.ts", "src/assets/Profile.webp"], new Date("2026-10-01T00:00:00Z"));
+    expect(wouldRun(dir, "dist/index.html")).toEqual(["dist/index.html"]);
+  });
   test("a compiled output rewritten does not count; the compile does", () => {
     add(dir, "src/A.res.mjs", new Date("2026-10-01T00:00:00Z"));
     expect(wouldRun(dir, "dist/index.html")).toEqual([]);
@@ -230,4 +240,11 @@ test.describe("rake traffic: the report on stdout, as the script printed it", ()
       fs.rmSync(tmp, { recursive: true, force: true });
     }
   });
+});
+
+// Rake is the only way in: package.json keeps the dependencies and nothing to run.
+test("package.json has no scripts", () => {
+  const pkg = JSON.parse(fs.readFileSync(path.join(ROOT, "package.json"), "utf8"));
+  expect(pkg).not.toHaveProperty("scripts");
+  expect(Object.keys(pkg.dependencies).length).toBeGreaterThan(0);
 });
