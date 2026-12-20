@@ -14,25 +14,18 @@ import rehypeFaq from "./src/utils/rehype-faq.mjs";
 import rehypeQuoteSources from "./src/utils/rehype-quote-sources.mjs";
 // Compiled from ReScript: run `pnpm res:build` before astro.
 import remarkPostDates from "./src/utils/RemarkPostDates.res.mjs";
+import * as PostDates from "./src/utils/PostDates.res.mjs";
 
-// Post publish dates, read straight off the markdown, so the sitemap can tell
-// crawlers what changed. Only posts get a lastmod: a made-up timestamp on a
-// static page is worse than none, because Google discounts sitemaps whose
-// lastmod it finds unreliable.
+// Post dates come from git history (src/utils/PostDates.res), the same
+// dates the byline shows, so the sitemap tells crawlers when a post's content
+// last changed. Only posts get a lastmod: a made-up timestamp on a static page
+// is worse than none, because Google discounts sitemaps whose lastmod it finds
+// unreliable.
 const POSTS_DIR = "src/pages/blogs";
-const postDates = Object.fromEntries(
-  fs
-    .readdirSync(POSTS_DIR)
-    .filter((f) => f.endsWith(".md"))
-    .map((f) => {
-      const src = fs.readFileSync(path.join(POSTS_DIR, f), "utf8");
-      const date = src.match(/^date:\s*"?(\d{4})\/(\d{2})\/(\d{2})"?/m);
-      const updated = src.match(/^updated:\s*"?(\d{4})\/(\d{2})\/(\d{2})"?/m);
-      const d = updated ?? date;
-      return [f.replace(/\.md$/, ""), d ? `${d[1]}-${d[2]}-${d[3]}` : null];
-    })
-    .filter(([, d]) => d)
-);
+const postUpdated = (slug) => {
+  const file = path.resolve(POSTS_DIR, `${slug}.md`);
+  return fs.existsSync(file) ? PostDates.forFile(file).updated.replaceAll("/", "-") : null;
+};
 
 // Short-link redirect pages (/<hash>/) are not content; keep them out of the
 // sitemap so crawlers index the posts they point to.
@@ -74,7 +67,7 @@ export default defineConfig({
       filter: (page) => !shortLinks.has(page),
       serialize(item) {
         const slug = item.url.match(/\/blogs\/([a-z0-9-]+)\/?$/)?.[1];
-        const date = slug && postDates[slug];
+        const date = slug && postUpdated(slug);
         if (date) item.lastmod = new Date(`${date}T00:00:00Z`).toISOString();
         return item;
       },

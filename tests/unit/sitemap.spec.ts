@@ -1,5 +1,6 @@
 import { test, expect } from "@playwright/test";
 import fs from "node:fs";
+import { gitPostDates } from "../helpers/posts";
 
 // @astrojs/sitemap runs at build time only, so the dev server never serves
 // this. Read what the build produced instead of fetching it.
@@ -22,13 +23,13 @@ test("sitemap carries lastmod so crawlers can prioritise recrawls", () => {
   expect(posts.filter((u) => !u.includes("<lastmod>"))).toEqual([]);
 });
 
-test("a post's lastmod matches its publish date, not the build time", () => {
+test("every post's lastmod is its git updated date, not the build time", async () => {
   const xml = fs.readFileSync(SITEMAP, "utf8");
   const block = (slug: string) =>
-    xml.match(new RegExp(`<url>(?:(?!</url>).)*${slug}(?:(?!</url>).)*</url>`, "s"))?.[0];
+    xml.match(new RegExp(`<url>(?:(?!</url>).)*/blogs/${slug}/(?:(?!</url>).)*</url>`, "s"))?.[0];
 
-  expect(block("taking-responsibility-for-your-ai-generated-code")).toContain(
-    "<lastmod>2026-09-23"
-  );
-  expect(block("why-rescript-is-next-gen")).toContain("<lastmod>2025-10-13");
+  // Intent (2026-12-20): the same git dates as the byline (src/utils/PostDates.res).
+  for (const [slug, { updated }] of Object.entries(await gitPostDates())) {
+    expect(block(slug)?.match(/<lastmod>([^<]*)<\/lastmod>/)?.[1], slug).toBe(`${updated.replaceAll("/", "-")}T00:00:00.000Z`);
+  }
 });
