@@ -6,11 +6,31 @@ task :default do
   sh "rake -T"
 end 
 
-file 'node_modules' do 
-  sh "pnpm install"
-end 
+# What each task needs is declared, and rake decides what is up to date from
+# file timestamps. Build steps send their output to stderr, so a task whose
+# stdout is a report (rake traffic) stays clean even when it compiles first.
 
-task :install => 'node_modules'
+# pnpm rewrites this file on every install.
+NODE_MODULES = "node_modules/.modules.yaml"
+file NODE_MODULES => ["package.json", "pnpm-lock.yaml"] do
+  sh "pnpm install", out: :err
+end
+
+desc "Install dependencies (when package.json or the lockfile changed)"
+task :install => NODE_MODULES
+
+# ReScript compiles the whole project and rewrites only the outputs whose
+# module changed, so no output's timestamp says "compiled". The stamp does:
+# rake decides whether to compile, the compiler decides what.
+RES_SOURCES = FileList["src/**/*.res"]
+COMPILED = "lib/rake-compile.stamp"
+file COMPILED => [NODE_MODULES, "rescript.json", *RES_SOURCES] do
+  sh "pnpm rescript", out: :err
+  touch COMPILED
+end
+
+desc "Compile ReScript (when a .res file or rescript.json changed)"
+task :compile => COMPILED
 
 task :clean do 
   sh "rm -rf node_modules"
