@@ -13,14 +13,14 @@ let ga = Ga4.ga4()
 
 // A row's dimension values, then its metric values as numbers, in one list,
 // the way the rows are destructured below.
-let values = (r: Ga4.row): array<unknown> =>
+let values = (r: Ga4Client.row): array<unknown> =>
   Array.concat(
     r.dimensionValues->Array.map(v => v.value->Obj.magic),
     r.metricValues->Array.map(v => Node.toNumber(v.value)->Obj.magic),
   )
 // Element i of such a row, as whatever type the field it fills expects.
 let at = (v: array<unknown>, i): 'a => v->Array.getUnsafe(i)->Obj.magic
-let rowsOf = (report: Ga4.report) => report.rows->Nullable.toOption->Option.getOr([])->Array.map(values)
+let rowsOf = (report: Ga4Client.reportResponse) => report.rows->Nullable.toOption->Option.getOr([])->Array.map(values)
 
 let landing = async dateRanges => {
   let report = await ga.run({

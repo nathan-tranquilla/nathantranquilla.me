@@ -27,8 +27,8 @@ let report = await Ga4.ga4().run({
 })
 
 type row = {post: string, channel: string, source: string, sessions: float, engaged: float}
-let dim = (r: Ga4.row, i) => (r.dimensionValues->Array.getUnsafe(i)).value
-let metric = (r: Ga4.row, i) => Node.toNumber((r.metricValues->Array.getUnsafe(i)).value)
+let dim = (r: Ga4Client.row, i) => (r.dimensionValues->Array.getUnsafe(i)).value
+let metric = (r: Ga4Client.row, i) => Node.toNumber((r.metricValues->Array.getUnsafe(i)).value)
 
 let rows = report.rows->Nullable.toOption->Option.getOr([])->Array.map(r => {
   post: r->dim(0)->String.replaceRegExp(/^\/blogs\//, "")->String.replaceRegExp(/\/$/, ""),

@@ -1,17 +1,9 @@
 // GA4 Data API client for the analytics scripts. Credentials come from the
 // environment or .env.local (gitignored); in practice only CI has them.
 
-type value = {value: string}
-type row = {dimensionValues: array<value>, metricValues: array<value>}
-type report = {rows: Nullable.t<array<row>>}
-
-type client
-@module("@google-analytics/data") @new
-external makeClient: {"credentials": JSON.t} => client = "BetaAnalyticsDataClient"
-@send external runReport: (client, 'request) => promise<array<report>> = "runReport"
-
 // A request is any GA4 runReport request; property and limit are filled in.
-type t = {run: 'request. 'request => promise<report>}
+// The client and the response's types are Ga4Client's.
+type t = {run: 'request. 'request => promise<Ga4Client.reportResponse>}
 
 let ga4 = (): t => {
   if Node.existsSync(".env.local") {
@@ -33,12 +25,12 @@ let ga4 = (): t => {
   let propertyId = Node.processEnv->Dict.get("GA4_PROPERTY_ID")
   switch (json, propertyId) {
   | (Some(json), Some(propertyId)) if json !== "" && propertyId !== "" =>
-    let client = makeClient({"credentials": JSON.parseOrThrow(json)})
+    let client = Ga4Client.makeClient({"credentials": Ga4Client.parseCredentials(json)})
     let property = `properties/${propertyId}`
     {
       run: request =>
         client
-        ->runReport(Object.assign({"property": property, "limit": 10000}->Obj.magic, request->Obj.magic))
+        ->Ga4Client.runReport(Object.assign({"property": property, "limit": 10000}->Obj.magic, request->Obj.magic))
         ->Promise.thenResolve(r => r->Array.getUnsafe(0)),
     }
   | _ =>

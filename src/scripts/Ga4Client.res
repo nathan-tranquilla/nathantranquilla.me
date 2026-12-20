@@ -42,6 +42,9 @@ external runReportWithFilter: (
   },
 ) => promise<array<reportResponse>> = "runReport"
 
+// Run any report request; the response's rows are read as `row`s.
+@send external runReport: (client, 'request) => promise<array<reportResponse>> = "runReport"
+
 // Helper: extract path -> view count pairs from response rows
 let extractPathViewCounts = (response: reportResponse): array<(string, int)> => {
   switch response.rows->Nullable.toOption {
