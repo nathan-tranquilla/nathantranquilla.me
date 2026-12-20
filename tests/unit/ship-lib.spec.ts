@@ -10,7 +10,7 @@ import {
   testServer,
   WORKTREE_TEST,
   testsFailedMessage,
-} from "../../scripts/ship-lib.mjs";
+} from "../../src/scripts/ShipLib.res.mjs";
 
 // rake ship is the only way main moves from this machine: it tests the exact
 // commit in a throwaway worktree on its own port, pushes that commit, then

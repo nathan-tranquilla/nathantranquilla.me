@@ -1,5 +1,5 @@
 import { defineConfig } from "@playwright/test";
-import { testServer } from "./scripts/ship-lib.mjs";
+import { testServer } from "./src/scripts/ShipLib.res.mjs";
 
 // rake ship sets TEST_PORT so its run neither reuses nor disturbs the dev server on 4321.
 const server = testServer(process.env);

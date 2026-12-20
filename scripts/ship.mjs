@@ -15,7 +15,7 @@ import { execSync } from "node:child_process";
 import { existsSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { WORKTREE_TEST, afterMainMovedDecision, testsFailedMessage } from "./ship-lib.mjs";
+import { WORKTREE_TEST, afterMainMovedDecision, testsFailedMessage } from "../src/scripts/ShipLib.res.mjs";
 
 const DRY = process.env.DRY === "1";
 const TEST_PORT = "4331";

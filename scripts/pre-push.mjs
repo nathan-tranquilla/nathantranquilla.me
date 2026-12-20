@@ -1,5 +1,5 @@
-// git pre-push hook body (.githooks/pre-push): only `rake ship` (or CI) may move main. See ship-lib.mjs.
-import { prePushDecision } from "./ship-lib.mjs";
+// git pre-push hook body (.githooks/pre-push): only `rake ship` (or CI) may move main. See src/scripts/ShipLib.res.
+import { prePushDecision } from "../src/scripts/ShipLib.res.mjs";
 
 let input = "";
 process.stdin.setEncoding("utf8");
