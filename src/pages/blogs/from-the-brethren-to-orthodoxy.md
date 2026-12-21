@@ -48,7 +48,7 @@ I didn't feel safe in either. It just didn't strike me as being what church is. 
 
 ## Wider, but Not Wide Enough
 
-I searched wider, though not wide enough yet. I visited some Anglican churches. They were nice, but for whatever reason I just didn't settle on them. They often had other causes and fads of the day tied up in them, like an environmental movement. Some also embraced the LGBTQ movement, and it seemed at odds to me for a church to hold up the ideals of Christ and that movement at the same time. Some also had women ministers, which was different from the tradition I grew up in. It didn't show up as something familiar to me.
+I searched wider, though not wide enough yet. I visited some Anglican churches. They were nice, but for whatever reason I just didn't settle on them. They often had other causes and fads of the day tied up in them, like an environmental movement. Some also embraced the LGBTQ movement, and it seemed at odds to me for a church to hold up the ideals of Christ and that movement at the same time. Some also had women ministers, which was different from the tradition I grew up in.[†](#notes) It didn't show up as something familiar to me.
 
 I explored as far as Catholicism, but I only dipped my toe in, really. Honestly, while I liked the structure and the rigor, it felt hollow to me. There was far too much reliance on tradition and not enough substance. It just didn't feel like a place I could commit my future to.
 
@@ -101,3 +101,7 @@ I have only been going a few months. In that time, those close to me have challe
 What I came to realize is that I must connect myself back into the living Church. I found myself settling in Orthodoxy. Right now I am still pursuing membership there. It is a process that involves becoming a catechumen and finally being baptized into the Church. I am not a catechumen yet. I have expressed my intent, and it is up to the Church at this point, so I am in the queue, essentially.
 
 This is my journey up to this point. This is my reasoning, and how I arrived at this conclusion. I hope to follow up at some point with what life is like inside the Orthodox Church.
+
+## Notes
+
+† On women in the Orthodox Church: it ordains only men as priests, but women have a place of service in the church. It canonizes both men and women as saints, and holds Mary in the highest esteem of all.
