@@ -54,7 +54,9 @@ I explored as far as Catholicism, but I only dipped my toe in, really. I liked t
 
 ## Bringing It Home
 
-I found more rigor in the Anglican and Catholic traditions, like their reading schedules. I brought some of it back to my home church, the Brethren church I grew up in, and helped change the structure a little. I spent about a year preaching through one of the Gospels there. I think those were positive changes, and they are still serving the community there today.
+At this point I came to realize that the Catholic and Anglican services have a form to them, and the form is meant to carry the whole ceremony. Because the ceremony carries it, there is less pretense. In the Protestant churches, I felt there was pressure on pastors to produce content that seemed fresh and genuine every week. It just isn't possible for a pastor to grow at that pace and keep bringing fresh content that is deep and impactful. Yet the delivery in most Protestant churches is a message of teaching and illumination. That must come either from constant growth or from deep wells of years of growth, which, to be frank, I haven't seen.
+
+I also realized that the form and the ceremony were more robust against change. That is what made me head back to my home church, the Brethren church I grew up in. I wanted to help bring that robustness of tradition back there. I had found more rigor in the Anglican and Catholic traditions, like their reading schedules. I brought some of it with me and helped change the structure a little. I spent about a year preaching through one of the Gospels there. I think those were positive changes, and they are still serving the community there today.
 
 ## Looking for a Ballast
 
