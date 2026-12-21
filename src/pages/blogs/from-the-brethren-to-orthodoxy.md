@@ -24,7 +24,7 @@ I searched around my city for over ten years. I counted them up the other day, a
 
 Some I went to for just a few weeks, and some I attended for a year or two. I took long breaks in between, because I found the search exhausting. Sunday was the one time of the week when I could relax and rest, and I was spending it on something that drained me. Every new church got my hopes up that perhaps I had found my church, and every disappointment crashed them. It was extremely taxing, and honestly, it brought me to despair.
 
-I don't really know what I was looking for, and I don't think I could have put it into words at the time. Many churches I knew right away were wrong for me. With others I thought, "This will do," and I forced myself to go, because I wanted to go to church. But for reasons I can't really explain, I would eventually get to the point where I felt like I couldn't go anymore.
+I don't really know what I was looking for, and I don't think I could have put it into words at the time. Many churches I knew right away were wrong for me. With others I thought, "This will do," and I forced myself to go, because I wanted to go to church. But for reasons I couldn't really explain at the time, I would eventually get to the point where I felt like I couldn't go anymore.
 
 ## What I Kept Finding
 
