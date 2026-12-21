@@ -48,7 +48,7 @@ I didn't feel safe in either. It just didn't strike me as being what church is. 
 
 ## Wider, but Not Wide Enough
 
-I searched wider, though not wide enough yet. I visited some Anglican churches. They were nice, but for whatever reason I just didn't settle on them. They often had other causes and fads of the day tied up in them, like an environmental movement or an LGBTQ movement. There were also women ministers, which was not acceptable in my tradition. It didn't show up as something familiar to me.
+I searched wider, though not wide enough yet. I visited some Anglican churches. They were nice, but for whatever reason I just didn't settle on them. They often had other causes and fads of the day tied up in them, like an environmental movement. Some also embraced the LGBTQ movement, and it seemed at odds to me for a church to hold up the ideals of Christ and that movement at the same time. Some also had women ministers, which was different from the tradition I grew up in. It didn't show up as something familiar to me.
 
 I explored as far as Catholicism, but I only dipped my toe in, really. Honestly, while I liked the structure and the rigor, it felt hollow to me. There was far too much reliance on tradition and not enough substance. It just didn't feel like a place I could commit my future to.
 
