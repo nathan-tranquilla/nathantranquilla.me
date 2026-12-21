@@ -23,18 +23,18 @@ teach-claude-your-project-once-benefit-forever  (7 sessions)
 strong-type-systems-are-required-for-a-safer-web  (6 sessions)
   100%  Direct               6   (direct) 6
 
+typescript-has-a-big-problem  (6 sessions)
+  100%  Direct               6   (direct) 6
+
+coding-is-not-for-humans  (6 sessions)
+   83%  Direct               5   (direct) 5
+   17%  Referral             1   share 1
+
 i-am-a-web-developer-and-here-is-why-i-dont-use-typescript  (5 sessions)
   100%  Direct               5   (direct) 5
 
 making-my-money-decisions-mechanical-with-ai-and-plain-text-accounting  (5 sessions)
   100%  Direct               5   (direct) 5
-
-typescript-has-a-big-problem  (5 sessions)
-  100%  Direct               5   (direct) 5
-
-coding-is-not-for-humans  (5 sessions)
-   80%  Direct               4   (direct) 4
-   20%  Referral             1   share 1
 
 when-two-ai-pipelines-meet--turning-curated-data-into-a-daily-api  (5 sessions)
    80%  Direct               4   (direct) 4
@@ -46,6 +46,10 @@ ai-powered-video-curation-from-naive-search-to-confident-matches  (4 sessions)
 the-reality-of-rescript-optimization-claims  (4 sessions)
   100%  Direct               4   (direct) 4
 
+the-eucharist-six-questions-with-patristic-sources  (4 sessions)
+   50%  Direct               2   (direct) 2
+   50%  Referral             2   share 2
+
 5-ways-rescript-fixes-typescript  (3 sessions)
   100%  Direct               3   (direct) 3
 
@@ -56,16 +60,19 @@ the-4-pillars-of-next-gen-web-dev  (3 sessions)
    67%  Direct               2   (direct) 2
    33%  Referral             1   share 1
 
-the-eucharist-six-questions-with-patristic-sources  (2 sessions)
-  100%  Referral             2   share 2
+who-may-administer-the-eucharist  (2 sessions)
+  100%  Direct               2   (direct) 2
+
+from-the-brethren-to-orthodoxy  (1 sessions)
+  100%  Direct               1   (direct) 1
 
 why-rescript-is-next-gen  (1 sessions)
   100%  Direct               1   (direct) 1
 
-All posts  (120 sessions)
-   76%  Direct              91
+All posts  (127 sessions)
+   77%  Direct              98
     8%  Referral            10
-    8%  Organic Social       9
+    7%  Organic Social       9
     5%  Organic Search       6
-    3%  Unassigned           3
+    2%  Unassigned           3
     1%  Organic Video        1
