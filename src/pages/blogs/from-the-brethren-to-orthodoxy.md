@@ -14,7 +14,7 @@ When I stepped outside the boundaries of my own church in search of a new one, I
 
 I grew up in a Brethren church. We had the Lord's table every week, and it was the primary focus of our gathering. Everything else in the church was arranged around it.
 
-It was a church you could live your whole life inside. There was a strong youth presence, with Awana and youth groups, shared meals and potlucks. It also did something really well: it connected people across the region. Churches would come together at summer camps and youth events, and the young people would meet there. People found their partner in life at those events.
+It was a church you could live your whole life inside. There was a strong youth presence, with Awana and youth groups, shared meals and potlucks. It also did something really well: it connected people across the region. Churches would come together at summer camps and youth events, and the young people would meet there. People found their partner in life at those events, like I did.
 
 Eventually, I left in search of something new. Sometimes you just have to get out there and explore. But going out there, I found the bar had been set extremely high.
 
