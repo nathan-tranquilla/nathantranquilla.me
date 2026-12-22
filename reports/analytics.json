@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-21T11:01:36.859Z",
+  "generatedAt": "2026-12-22T11:01:35.752Z",
   "ranges": {
     "7": {
-      "startDate": "2026-12-15",
-      "endDate": "2026-12-21",
+      "startDate": "2026-12-16",
+      "endDate": "2026-12-22",
       "posts": {
         "the-eucharist-six-questions-with-patristic-sources": {
           "sessions": 4,
@@ -127,8 +127,8 @@
       }
     },
     "30": {
-      "startDate": "2026-11-22",
-      "endDate": "2026-12-21",
+      "startDate": "2026-11-23",
+      "endDate": "2026-12-22",
       "posts": {
         "filling-the-test-driven-development-gap-between-figma-and-your-component": {
           "sessions": 11,
@@ -457,23 +457,19 @@
       }
     },
     "90": {
-      "startDate": "2026-09-23",
-      "endDate": "2026-12-21",
+      "startDate": "2026-09-24",
+      "endDate": "2026-12-22",
       "posts": {
         "taking-responsibility-for-your-ai-generated-code": {
-          "sessions": 37,
+          "sessions": 29,
           "channels": {
-            "direct": 19,
-            "social": 8,
+            "direct": 17,
+            "social": 2,
             "search": 1,
             "referral": 5,
             "other": 4
           },
           "sources": [
-            {
-              "source": "linkedin.com",
-              "sessions": 7
-            },
             {
               "source": "teams.public.onecdn.static.microsoft",
               "sessions": 5
@@ -487,6 +483,10 @@
               "sessions": 1
             },
             {
+              "source": "linkedin.com",
+              "sessions": 1
+            },
+            {
               "source": "t.co",
               "sessions": 1
             },
@@ -496,8 +496,8 @@
             }
           ],
           "shortLinkVisits": 3,
-          "views": 50,
-          "engagedSecondsPerView": 13,
+          "views": 37,
+          "engagedSecondsPerView": 17,
           "shares": {
             "native": 1,
             "clipboard": 1,
@@ -883,8 +883,8 @@
       }
     },
     "prev7": {
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-14",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-15",
       "posts": {
         "coding-is-not-for-humans": {
           "sessions": 1,
@@ -906,44 +906,6 @@
           }
         },
         "i-am-a-web-developer-and-here-is-why-i-dont-use-typescript": {
-          "sessions": 1,
-          "channels": {
-            "direct": 1,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 1,
-          "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "teach-claude-your-project-once-benefit-forever": {
-          "sessions": 1,
-          "channels": {
-            "direct": 1,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 1,
-          "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "when-two-ai-pipelines-meet--turning-curated-data-into-a-daily-api": {
           "sessions": 1,
           "channels": {
             "direct": 1,
@@ -985,7 +947,7 @@
     },
     "all": {
       "startDate": "2015-08-14",
-      "endDate": "2026-12-21",
+      "endDate": "2026-12-22",
       "posts": {
         "i-am-a-web-developer-and-here-is-why-i-dont-use-typescript": {
           "sessions": 41,
