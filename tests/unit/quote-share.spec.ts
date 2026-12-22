@@ -15,7 +15,7 @@ const CYRIL = {
   text: [
     "“Even of itself the teaching of the Blessed Paul is sufficient to give you a full assurance concerning those Divine Mysteries, of which having been deemed worthy, ye are become of the same body and blood with Christ. […] Since then He Himself declared and said of the Bread, This is My Body, who shall dare to doubt any longer? And since He has Himself affirmed and said, This is My Blood, who shall ever hesitate, saying, that it is not His blood?”",
     "Cyril of Jerusalem, Catechetical Lecture 22 (Mystagogical 4), section 1",
-    "https://www.catholicculture.org/culture/library/fathers/view.cfm?recnum=2430",
+    "https://ccel.org/ccel/schaff/npnf207.ii.xxvi.html",
   ].join("\n"),
 };
 
@@ -25,7 +25,7 @@ const DIDACHE = {
   text: [
     "“but to us Thou didst freely give spiritual food and drink and life eternal through Thy Servant.”",
     "Didache 10:3",
-    "https://bkv.unifr.ch/works/cpg-1753/versions/the-teaching-of-the-twelve-apostles/divisions/11",
+    "https://ccel.org/ccel/schaff/anf07.viii.iii.x.html",
   ].join("\n"),
 };
 
@@ -35,7 +35,7 @@ const AMBROSE = {
   text: [
     "“Moses was holding a rod, he cast it down and it became a serpent. Again, he took hold of the tail of the serpent and it returned to the nature of a rod. […] The streams of Egypt were running with a pure flow of water; of a sudden from the veins of the sources blood began to burst forth, and none could drink of the river. Again, at the prophet’s prayer the blood ceased, and the nature of water returned.”",
     "Ambrose of Milan, On the Mysteries 9.51",
-    "https://biblehub.com/library/ambrose/works_and_letters_of_st_ambrose/chapter_ix_in_order_that.htm",
+    "https://ccel.org/ccel/schaff/npnf210.iv.v.x.html",
   ].join("\n"),
 };
 
@@ -249,12 +249,12 @@ test.describe("sending", () => {
       ],
     ]);
     expect(events[0][2].quote_version).toMatch(/^[0-9a-f]{8}$/);
-    expect(JSON.stringify(events)).not.toMatch(/Blessed Paul|Divine Mysteries|catholicculture/);
+    expect(JSON.stringify(events)).not.toMatch(/Blessed Paul|Divine Mysteries|npnf207/);
   });
 
   // A quote that already opens and closes with quotation marks (Justin,
   // Dialogue 41) is sent as it is, not wrapped again; one with marks only
-  // inside (Clement, The Instructor) is still wrapped.
+  // inside (Clement, The Instructor 2.2) is still wrapped.
   for (const [name, check] of [
     [
       "Share quote: Justin Martyr, Dialogue with Trypho 41",
@@ -264,7 +264,7 @@ test.describe("sending", () => {
       },
     ],
     [
-      "Share quote: Clement of Alexandria, The Instructor",
+      "Share quote: Clement of Alexandria, The Instructor 2.2",
       (line: string) => {
         expect(line).toMatch(/^“And He blessed/);
         expect(line).toMatch(/gladness\.”$/);
@@ -362,7 +362,7 @@ test("without JavaScript no Share control shows, and the citation link remains",
   await expect(page.locator(".blog-body figcaption button:visible")).toHaveCount(0);
   await expect(page.locator(".blog-body figcaption").getByRole("button")).toHaveCount(0);
   await expect(
-    page.locator(".blog-body figcaption a[href='https://www.catholicculture.org/culture/library/fathers/view.cfm?recnum=2430']").first()
+    page.locator(".blog-body figcaption a[href='https://ccel.org/ccel/schaff/npnf207.ii.xxvi.html']").first()
   ).toBeVisible();
   await context.close();
 });
