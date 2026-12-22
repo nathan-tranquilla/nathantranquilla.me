@@ -70,13 +70,19 @@ He argues against Gnostics that bodies nourished by the Eucharist have hope of r
 
 Source: Irenaeus, [*Against Heresies* 4.18.5](https://ccel.org/ccel/schaff/anf01.ix.vi.xix.html) (Roberts-Donaldson translation, ccel.org)
 
-### Cyril of Jerusalem (about 350), Catechetical Lecture 22 (Mystagogical 4), sections 1 and 3
+### Cyril of Jerusalem (about 350), Catechetical Lecture 22 (Mystagogical 4), sections 1 to 3
 
 He tells the newly baptized to trust Christ's words over taste and sight. He begins with Christ's own words at the Last Supper and asks who could doubt them.
 
 > Even of itself the teaching of the Blessed Paul is sufficient to give you a full assurance concerning those Divine Mysteries, of which having been deemed worthy, ye are become of the same body and blood with Christ. […] Since then He Himself declared and said of the Bread, This is My Body, who shall dare to doubt any longer? And since He has Himself affirmed and said, This is My Blood, who shall ever hesitate, saying, that it is not His blood?
 
 Source: Cyril of Jerusalem, [*Catechetical Lecture* 22 (Mystagogical 4), section 1](https://ccel.org/ccel/schaff/npnf207.ii.xxvi.html) (NPNF translation, ccel.org)
+
+Then he points to Cana. If Christ could turn water into wine, he can turn wine into his blood.
+
+> He once in Cana of Galilee, turned the water into wine, akin to blood, and is it incredible that He should have turned wine into blood? When called to a bodily marriage, He miraculously wrought that wonderful work; and on the children of the bride-chamber, shall He not much rather be acknowledged to have bestowed the fruition of His Body and Blood?
+
+Source: Cyril of Jerusalem, [*Catechetical Lecture* 22 (Mystagogical 4), section 2](https://ccel.org/ccel/schaff/npnf207.ii.xxvi.html) (NPNF translation, ccel.org)
 
 Then he draws the conclusion.
 
