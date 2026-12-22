@@ -93,13 +93,13 @@ test.describe("The Eucharist post", () => {
     "https://www.bible.com/bible/1/act.20.7",
     "https://www.biblestudytools.com/concordances/treasury-of-scripture-knowledge/acts-2-46.html",
     "https://ccel.org/ccel/schaff/npnf207.ii.xxvi.html",
-    "https://www.newadvent.org/fathers/310121.htm",
+    "https://ccel.org/ccel/schaff/npnf207.ii.xxv.html",
     "https://www.christianitytoday.com/?p=20237",
     "https://www.eaglebrookchurch.com/questions-about-communion/",
     "https://ccel.org/ccel/schaff/anf02.vi.iii.ii.ii.html",
-    "https://www.newadvent.org/fathers/0103418.htm",
-    "https://www.newadvent.org/fathers/0103502.htm",
-    "https://www.newadvent.org/fathers/200182.htm",
+    "https://ccel.org/ccel/schaff/anf01.ix.vi.xix.html",
+    "https://ccel.org/ccel/schaff/anf01.ix.vii.iii.html",
+    "https://ccel.org/ccel/schaff/npnf110.iii.LXXVIII.html",
   ];
 
   test("keeps every source link it was published with", async ({ page }) => {

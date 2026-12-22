@@ -68,7 +68,7 @@ He argues against Gnostics that bodies nourished by the Eucharist have hope of r
 
 > For as the bread, which is produced from the earth, when it receives the invocation of God, is no longer common bread, but the Eucharist, consisting of two realities, earthly and heavenly; so also our bodies, when they receive the Eucharist, are no longer corruptible, having the hope of the resurrection to eternity.
 
-Source: Irenaeus, [*Against Heresies* 4.18.5](https://www.newadvent.org/fathers/0103418.htm) (Roberts-Donaldson translation, newadvent.org)
+Source: Irenaeus, [*Against Heresies* 4.18.5](https://ccel.org/ccel/schaff/anf01.ix.vi.xix.html) (Roberts-Donaldson translation, ccel.org)
 
 ### Cyril of Jerusalem (about 350), Catechetical Lecture 22 (Mystagogical 4), sections 1 and 3
 
@@ -96,7 +96,7 @@ The bread from the earth is ordinary until it receives the invocation of God. Af
 
 > when it receives the invocation of God, is no longer common bread, but the Eucharist, consisting of two realities, earthly and heavenly.
 
-Source: Irenaeus, [*Against Heresies* 4.18.5](https://www.newadvent.org/fathers/0103418.htm) (Roberts-Donaldson translation, newadvent.org)
+Source: Irenaeus, [*Against Heresies* 4.18.5](https://ccel.org/ccel/schaff/anf01.ix.vi.xix.html) (Roberts-Donaldson translation, ccel.org)
 
 ### Justin Martyr (about 155), First Apology 66
 
@@ -112,7 +112,7 @@ Cyril warns that the holy ointment is not just ointment. He compares it to the E
 
 > But beware of supposing this to be plain ointment. For as the Bread of the Eucharist, after the invocation of the Holy Ghost, is mere bread no longer, but the Body of Christ, so also this holy ointment is no more simple ointment, nor (so to say) common, after invocation, but it is Christ's gift of grace, and, by the advent of the Holy Ghost, is made fit to impart His Divine Nature.
 
-Source: Cyril of Jerusalem, [*Catechetical Lecture* 21 (Mystagogical 3), section 3](https://www.newadvent.org/fathers/310121.htm) (NPNF translation, newadvent.org)
+Source: Cyril of Jerusalem, [*Catechetical Lecture* 21 (Mystagogical 3), section 3](https://ccel.org/ccel/schaff/npnf207.ii.xxv.html) (NPNF translation, ccel.org)
 
 ### Ambrose of Milan (about 380s), On the Mysteries 9, sections 51 to 54
 
@@ -192,13 +192,13 @@ Section 2:
 
 > He has acknowledged the cup (which is a part of the creation) as His own blood, from which He bedews our blood; and the bread (also a part of the creation) He has established as His own body, from which He gives increase to our bodies.
 
-Source: Irenaeus, [*Against Heresies* 5.2.2](https://www.newadvent.org/fathers/0103502.htm) (Roberts-Donaldson translation, newadvent.org)
+Source: Irenaeus, [*Against Heresies* 5.2.2](https://ccel.org/ccel/schaff/anf01.ix.vii.iii.html) (Roberts-Donaldson translation, ccel.org)
 
 Section 3:
 
 > that [flesh] which is nourished by the cup which is His blood, and receives increase from the bread which is His body.
 
-Source: Irenaeus, [*Against Heresies* 5.2.3](https://www.newadvent.org/fathers/0103502.htm) (Roberts-Donaldson translation, newadvent.org)
+Source: Irenaeus, [*Against Heresies* 5.2.3](https://ccel.org/ccel/schaff/anf01.ix.vii.iii.html) (Roberts-Donaldson translation, ccel.org)
 
 ### Clement of Alexandria (about 190 to 200), The Instructor
 
@@ -222,11 +222,11 @@ The same section says "we become partakers of the divine nature."
 
 He reads the Last Supper against the Passover. As the Passover was kept in remembrance of the miracles in Egypt, the Eucharist is kept in remembrance of Christ, and it takes the place of the old rite. The remission of sins is his reason the old rite is no longer needed.
 
-> Do you see how He removes and draws them off from Jewish customs. For like as you did that, He says, in remembrance of the miracles in Egypt, so do this likewise in remembrance of me. That was shed for the preservation of the firstborn, this for the remission of the sins of the whole world. For, This, says He, is my blood, which is shed for the remission of sins. But this He said, indicating thereby, that His passion and His cross are a mystery, by this too again comforting His disciples. And like as Moses says, This shall be to you for an everlasting memorial, Exodus 12:14 so He too, in remembrance of me, until I come. Therefore also He says, With desire I have desired to eat this passover, Luke 22:15 that is, to deliver you the new rites, and to give a passover, by which I am to make you spiritual.
+> Seest thou how He removes and draws them off from Jewish customs. For like as ye did that, He saith, in remembrance of the miracles in Egypt, so do this likewise in remembrance of me. That was shed for the preservation of the firstborn, this for the remission of the sins of the whole world. For, "This," saith He, "is my blood, which is shed for the remission of sins." But this He said, indicating thereby, that His passion and His cross are a mystery, by this too again comforting His disciples. And like as Moses saith, "This shall be to you for an everlasting memorial," so He too, "in remembrance of me," until I come. Therefore also He saith, "With desire I have desired to eat this passover," that is, to deliver you the new rites, and to give a passover, by which I am to make you spiritual.
 >
-> And He Himself drank of it. For lest on hearing this, they should say, What then? Do we drink blood, and eat flesh? And then be perplexed (for when He began to discourse concerning these things, even at the very sayings many were offended), therefore lest they should be troubled then likewise, He first did this Himself, leading them to the calm participation of the mysteries. Therefore He Himself drank His own blood. What then must we observe that other ancient rite also? Some one may say. By no means. For on this account He said, Do this, that He might withdraw them from the other. For if this works remission of sins, as it surely does work it, the other is now superfluous.
+> And He Himself drank of it. For lest on hearing this, they should say, What then? do we drink blood, and eat flesh? and then be perplexed (for when He began to discourse concerning these things, even at the very sayings many were offended), therefore lest they should be troubled then likewise, He first did this Himself, leading them to the calm participation of the mysteries. Therefore He Himself drank His own blood. What then must we observe that other ancient rite also? some one may say. By no means. For on this account He said, "Do this," that He might withdraw them from the other. For if this worketh remission of sins, as it surely doth work it, the other is now superfluous.
 
-Source: John Chrysostom, [*Homily 82 on Matthew*](https://www.newadvent.org/fathers/200182.htm) (NPNF translation, newadvent.org)
+Source: John Chrysostom, [*Homily 82 on Matthew*](https://ccel.org/ccel/schaff/npnf110.iii.LXXVIII.html) (NPNF translation, ccel.org)
 
 ### Ambrose of Milan (about 390), De Sacramentis IV.28
 

@@ -36,7 +36,7 @@ Nothing is done in the Church without the bishop. A valid Eucharist is one the b
 
 > Let that be deemed a proper Eucharist, which is [administered] either by the bishop, or by one to whom he has entrusted it. … It is not lawful without the bishop either to baptize or to celebrate a love-feast; but whatsoever he shall approve of, that is also pleasing to God, so that everything that is done may be secure and valid.
 
-Source: Ignatius of Antioch, [*Smyrnaeans* 8](https://bkv.unifr.ch/en/works/cpg-1025/versions/epistles-of-ignatius/divisions/85) (the page names no translator and also carries a second, longer wording of the second sentence, which is not used here, bkv.unifr.ch)
+Source: Ignatius of Antioch, [*Smyrnaeans* 8](https://ccel.org/ccel/schaff/anf01.v.vii.viii.html) (the page names no translator and also carries a second, longer wording of the second sentence, which is not used here; a footnote marker is omitted, ccel.org)
 
 ### Justin Martyr (about 155), First Apology 65
 
@@ -44,7 +44,7 @@ The president takes the bread and cup and gives thanks, the people say Amen, and
 
 > There is then brought to the president of the brethren bread and a cup of wine mixed with water; and he taking them, gives praise and glory to the Father of the universe … all the people present express their assent by saying Amen. … those who are called by us deacons give to each of those present to partake of the bread and wine mixed with water over which the thanksgiving was pronounced
 
-Source: Justin Martyr, [*First Apology* 65](https://bkv.unifr.ch/en/works/cpg-1073a/versions/the-first-apology-of-justin/divisions/66) (the page names no translator; a footnote marker is omitted, bkv.unifr.ch)
+Source: Justin Martyr, [*First Apology* 65](https://ccel.org/ccel/schaff/anf01.viii.ii.lxv.html) (the page names no translator; a footnote marker is omitted, ccel.org)
 
 ### Didache 15 (late first or early second century)
 
@@ -52,7 +52,7 @@ The community is told to appoint bishops and deacons, who serve alongside prophe
 
 > Appoint, therefore, for yourselves, bishops and deacons worthy of the Lord
 
-Source: [*Didache* 15](https://bkv.unifr.ch/works/cpg-1753/versions/the-teaching-of-the-twelve-apostles/divisions/16/) (chapter XV; the page names no translator, bkv.unifr.ch)
+Source: [*Didache* 15](https://ccel.org/ccel/schaff/anf07.viii.iii.xv.html) (chapter XV; the page names no translator, ccel.org)
 
 ### Didache 10:7
 
@@ -60,7 +60,7 @@ Visiting prophets were allowed to give thanks freely, so the rule was not rigid 
 
 > But permit the prophets to make Thanksgiving as much as they desire.
 
-Source: [*Didache* 10:7](https://bkv.unifr.ch/works/cpg-1753/versions/the-teaching-of-the-twelve-apostles/divisions/11) (chapter X; the page names no translator, bkv.unifr.ch)
+Source: [*Didache* 10:7](https://ccel.org/ccel/schaff/anf07.viii.iii.x.html) (chapter X; the page names no translator, ccel.org)
 
 ### Clement of Rome (about 96), 1 Clement 44
 
@@ -68,7 +68,7 @@ The apostles knew there would be strife over the office of the episcopate. They 
 
 > there would be strife on account of the office of the episcopate. For this reason, therefore, inasmuch as they had obtained a perfect fore-knowledge of this, they appointed those [ministers] already mentioned, and afterwards gave instructions, that when these should fall asleep, other approved men should succeed them in their ministry. We are of opinion, therefore, that those appointed by them, or afterwards by other eminent men, with the consent of the whole Church, and who have blamelessly served the flock of Christ in a humble, peaceable, and disinterested spirit, and have for a long time possessed the good opinion of all, cannot be justly dismissed from the ministry.
 
-Source: Clement of Rome, [*1 Clement* 44](https://bkv.unifr.ch/en/works/cpg-1001/versions/clem-1clem-anf/divisions/45) (chapter XLIV; the page names no translator; footnote markers inside the quote are omitted, bkv.unifr.ch)
+Source: Clement of Rome, [*1 Clement* 44](https://ccel.org/ccel/schaff/anf01.ii.ii.xliv.html) (chapter XLIV; the page names no translator; footnote markers inside the quote are omitted, ccel.org)
 
 ### Cyprian of Carthage (about 253), Epistle 62
 
@@ -76,7 +76,7 @@ He ties the priest’s authority to imitating what Christ did.
 
 > that priest truly discharges the office of Christ, who imitates that which Christ did
 
-Source: Cyprian of Carthage, [*Epistle* 62, section 14](https://bkv.unifr.ch/en/works/cpl-50-1/versions/the-epistles-of-cyprian/divisions/297) (the page names no translator, bkv.unifr.ch)
+Source: Cyprian of Carthage, [*Epistle* 62, section 14](https://ccel.org/ccel/schaff/anf05.iv.iv.lxii.html) (the page names no translator, ccel.org)
 
 ### Cyril of Jerusalem (about 350), Catechetical Lecture 23 (Mystagogical 5)
 
@@ -84,7 +84,7 @@ By the fourth century the ministers are distinct: deacon, presbyters, and the pr
 
 > the Deacon who gives to the Priest water to wash, and to the Presbyters who stand round God’s altar.
 
-Source: Cyril of Jerusalem, [*Catechetical Lecture* 23 (Mystagogical 5)](https://www.newadvent.org/fathers/310123.htm) (Gifford translation, NPNF, newadvent.org)
+Source: Cyril of Jerusalem, [*Catechetical Lecture* 23 (Mystagogical 5)](https://ccel.org/ccel/schaff/npnf207.ii.xxvii.html) (Gifford translation, NPNF; a footnote marker is omitted, ccel.org)
 
 ## Question 2
 
@@ -106,7 +106,7 @@ The apostles themselves appointed the first bishops and deacons, after testing t
 
 > they appointed the first-fruits [of their labours], having first proved them by the Spirit, to be bishops and deacons of those who should afterwards believe
 
-Source: Clement of Rome, [*1 Clement* 42](https://bkv.unifr.ch/en/works/cpg-1001/versions/clem-1clem-anf/divisions/43) (chapter XLII; the page names no translator, bkv.unifr.ch)
+Source: Clement of Rome, [*1 Clement* 42](https://ccel.org/ccel/schaff/anf01.ii.ii.xlii.html) (chapter XLII; the page names no translator; a footnote marker is omitted, ccel.org)
 
 ### Clement of Rome, 1 Clement 44
 
@@ -114,7 +114,7 @@ The apostles appointed the ministers and instructed that approved men should suc
 
 > other approved men should succeed them in their ministry … those appointed by them, or afterwards by other eminent men, with the consent of the whole Church, and who have blamelessly served the flock of Christ in a humble, peaceable, and disinterested spirit, and have for a long time possessed the good opinion of all, cannot be justly dismissed from the ministry.
 
-Source: Clement of Rome, [*1 Clement* 44](https://bkv.unifr.ch/en/works/cpg-1001/versions/clem-1clem-anf/divisions/45) (chapter XLIV; the page names no translator; footnote markers inside the quote are omitted, bkv.unifr.ch)
+Source: Clement of Rome, [*1 Clement* 44](https://ccel.org/ccel/schaff/anf01.ii.ii.xliv.html) (chapter XLIV; the page names no translator; footnote markers inside the quote are omitted, ccel.org)
 
 ### Irenaeus (about 180), Against Heresies 3.3.2 and 3.3.3
 
@@ -122,11 +122,11 @@ Irenaeus says the apostles’ tradition can be traced in every church through th
 
 > which comes down to our time by means of the successions of the bishops
 
-Source: Irenaeus, [*Against Heresies* 3.3.2](https://bkv.unifr.ch/works/cpg-1306/versions/against-heresies/divisions/413/) (the page names no translator; New Advent names Roberts and Rambaut, bkv.unifr.ch)
+Source: Irenaeus, [*Against Heresies* 3.3.2](https://ccel.org/ccel/schaff/anf01.ix.iv.iv.html) (the page names no translator; New Advent names Roberts and Rambaut, ccel.org)
 
 > committed into the hands of Linus the office of the episcopate
 
-Source: Irenaeus, [*Against Heresies* 3.3.3](https://bkv.unifr.ch/works/cpg-1306/versions/against-heresies/divisions/414/) (the page names no translator; New Advent names Roberts and Rambaut, bkv.unifr.ch)
+Source: Irenaeus, [*Against Heresies* 3.3.3](https://ccel.org/ccel/schaff/anf01.ix.iv.iv.html) (the page names no translator; New Advent names Roberts and Rambaut, ccel.org)
 
 ### Hippolytus (attributed) (about 215), Apostolic Tradition 2
 
@@ -142,7 +142,7 @@ The bishop is chosen in the presence of the people who know him, the neighbourin
 
 > And the bishop should be chosen in the presence of the people, who have most fully known the life of each one … all the neighbouring bishops of the same province should assemble with that people … by the suffrage of the whole brotherhood, and by the sentence of the bishops who had assembled in their presence
 
-Source: Cyprian of Carthage, [*Epistle* 67](https://bkv.unifr.ch/en/works/cpl-50-1/versions/the-epistles-of-cyprian/divisions/327) (the page names no translator; footnote marker omitted, bkv.unifr.ch)
+Source: Cyprian of Carthage, [*Epistle* 67](https://ccel.org/ccel/schaff/anf05.iv.iv.lxvii.html) (the page names no translator; footnote marker omitted, ccel.org)
 
 ### Council of Nicaea (325), Canon 4
 
@@ -158,7 +158,7 @@ A bishop is to be ordained by two or three bishops.
 
 > Let a bishop be ordained by three or two bishops
 
-Source: [*Apostolic Constitutions* VIII.27](https://bkv.unifr.ch/works/cpg-1730/versions/constitutions-of-the-holy-apostles/divisions/242/) (the page names no translator, bkv.unifr.ch)
+Source: [*Apostolic Constitutions* VIII.27](https://ccel.org/ccel/schaff/anf07.ix.ix.iii.html) (the page names no translator, ccel.org)
 
 ## Question 3
 
@@ -244,7 +244,7 @@ The same chapter quotes Irenaeus’s letter on Anicetus and Polycarp, who disagr
 
 > He fittingly admonishes Victor that he should not cut off whole churches of God which observed the tradition of an ancient custom
 
-Source: Eusebius, [*Church History* 5.24](https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/140/) (bkv.unifr.ch)
+Source: Eusebius, [*Church History* 5.24](https://ccel.org/ccel/schaff/npnf201.iii.x.xxv.html) (ccel.org)
 
 ### Cyprian of Carthage (about 251, Felicissimus and five presbyters), Epistle 39
 
@@ -252,11 +252,11 @@ The heading calls them “Five Schismatic Presbyters of the Faction of Felicissi
 
 Secondary sources say the schism later died away, but the epistles read here do not state how or whether it ended in reconciliation, or whether the wider Church agreed with Cyprian, so that is outside the scope of this study. For readers who want more, two outside articles: the [Catholic Encyclopedia entry on Felicissimus](https://www.newadvent.org/cathen/06027c.htm) and Schaff, [History of the Christian Church, on the schism of Felicissimus](https://www.ccel.org/ccel/schaff/hcc2.v.vi.xviii.html).
 
-Schaff lists Cyprian’s Epistles 38 to 40, 42 and 55 as the primary sources, using the Oxford numbering, so those numbers do not match bkv and New Advent (Epistle 39 there is Oxford 43). In the New Advent numbering, Epistles 39, 41 and 54 name Felicissimus, and in Epistle 54 Cyprian still describes him as excluded from the Church.
+Schaff lists Cyprian’s Epistles 38 to 40, 42 and 55 as the primary sources, using the Oxford numbering, so those numbers do not match CCEL, bkv and New Advent (Epistle 39 there is Oxford 43). In the New Advent numbering, Epistles 39, 41 and 54 name Felicissimus, and in Epistle 54 Cyprian still describes him as excluded from the Church.
 
 > let them remain outside the Church alone who have departed from the Church.
 
-Source: Cyprian of Carthage, [*Epistle* 39, section 5](https://bkv.unifr.ch/works/cpl-50-1/versions/the-epistles-of-cyprian/divisions/139) (the title line is on [the letter’s first page](https://bkv.unifr.ch/en/works/cpl-50-1/versions/the-epistles-of-cyprian/divisions/134); the pages name no translator, bkv.unifr.ch)
+Source: Cyprian of Carthage, [*Epistle* 39, section 5](https://ccel.org/ccel/schaff/anf05.iv.iv.xxxix.html) (the page names no translator, ccel.org)
 
 ### Eusebius (about 256, Stephen against Helenus, Firmilian and others over rebaptism), Church History 7.5
 
@@ -264,11 +264,11 @@ Dionysius of Alexandria reports that Stephen had written that he would not commu
 
 > saying that he would not commune with them for this same cause; namely, that they re-baptized heretics.
 
-Source: Eusebius, [*Church History* 7.5, section 4](https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/198) (Dionysius’s letter to Xystus, on Stephen, bkv.unifr.ch)
+Source: Eusebius, [*Church History* 7.5, section 4](https://ccel.org/ccel/schaff/npnf201.iii.xii.vi.html) (Dionysius’s letter to Xystus, on Stephen, ccel.org)
 
 > all the churches throughout the East and beyond, which formerly were divided, have become united.
 
-Source: Eusebius, [*Church History* 7.5, section 1](https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/198) (a different letter, on churches that had been divided, bkv.unifr.ch)
+Source: Eusebius, [*Church History* 7.5, section 1](https://ccel.org/ccel/schaff/npnf201.iii.xii.vi.html) (a different letter, on churches that had been divided, ccel.org)
 
 ### Council of Nicaea (June 325, Meletian schism in Egypt), synodal letter on Meletius
 
@@ -280,11 +280,11 @@ The same letter says the synod unanimously decreed that Arius and his opinion be
 
 > The Synod, then, being disposed to deal gently with Meletius … decreed that he should remain in his own city, but have no authority either to ordain, or to administer affairs, or to make appointments … should enjoy the bare title of his rank.
 
-Source: Council of Nicaea, [*Synodal Letter*](https://tertullian.org/fathers2/NPNF2-14/Npnf2-14-27.htm) (on Meletius; short pieces from separate parts of the letter, NPNF translation, tertullian.org)
+Source: Council of Nicaea, [*Synodal Letter*](https://ccel.org/ccel/schaff/npnf214.vii.ix.html) (on Meletius; short pieces from separate parts of the letter, NPNF translation, ccel.org)
 
 > it was unanimously decreed that he and his impious opinion should be anathematized.
 
-Source: Council of Nicaea, [*Synodal Letter*](https://tertullian.org/fathers2/NPNF2-14/Npnf2-14-27.htm) (on Arius, NPNF translation, tertullian.org)
+Source: Council of Nicaea, [*Synodal Letter*](https://ccel.org/ccel/schaff/npnf214.vii.ix.html) (on Arius, NPNF translation, ccel.org)
 
 ### Optatus of Milevis (about 366 to 385), Against the Donatists, Book 1, chapter 3
 
