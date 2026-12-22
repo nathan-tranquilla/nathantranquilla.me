@@ -48,9 +48,9 @@ Source: Ignatius of Antioch, [*Smyrnaeans* 6](https://ccel.org/ccel/lightfoot/fa
 
 ### Ignatius, Romans 7
 
-Partly figurative, since he is speaking of his own death.
+Partly figurative, since he is speaking of his own death. But the contrast makes his meaning clear: he turns from corruptible food to the bread of God, which he names as the flesh of Jesus Christ, and to the drink of God, which is his blood.
 
-> I desire the bread of God, the heavenly bread, the bread of life, which is the flesh of Jesus Christ, the Son of God.
+> I have no delight in corruptible food, nor in the pleasures of this life. I desire the bread of God, the heavenly bread, the bread of life, which is the flesh of Jesus Christ, the Son of God, who became afterwards of the seed of David and Abraham; and I desire the drink of God, namely His blood, which is incorruptible love and eternal life.
 
 Source: Ignatius, [*Romans* 7](https://ccel.org/ccel/schaff/anf01.v.v.vii.html) (Roberts-Donaldson translation, ccel.org)
 
