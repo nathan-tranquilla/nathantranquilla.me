@@ -212,7 +212,7 @@ Rome declared Anglican ordinations invalid.
 
 > absolutely null and utterly void
 
-Source: Leo XIII, [*Apostolicae Curae*](https://www.newadvent.org/library/docs_le13ac.htm) (no translator named, newadvent.org)
+Source: Leo XIII, [*Apostolicae Curae*](https://www.papalencyclicals.net/leo13/l13curae.htm) (no translator named, papalencyclicals.net)
 
 ### Baltic and Nordic Lutherans, Porvoo
 
@@ -250,7 +250,7 @@ Source: Eusebius, [*Church History* 5.24](https://ccel.org/ccel/schaff/npnf201.i
 
 The heading calls them “Five Schismatic Presbyters of the Faction of Felicissimus” and says Felicissimus is to be avoided. Cyprian treats them as outside the Church. The issue, in one sentence: the heading says the five presbyters granted peace to the lapsed (those who fell away under persecution) without discrimination and stirred up schism against Cyprian.
 
-Secondary sources say the schism later died away, but the epistles read here do not state how or whether it ended in reconciliation, or whether the wider Church agreed with Cyprian, so that is outside the scope of this study. For readers who want more, two outside articles: the [Catholic Encyclopedia entry on Felicissimus](https://www.newadvent.org/cathen/06027c.htm) and Schaff, [History of the Christian Church, on the schism of Felicissimus](https://www.ccel.org/ccel/schaff/hcc2.v.vi.xviii.html).
+Secondary sources say the schism later died away, but the epistles read here do not state how or whether it ended in reconciliation, or whether the wider Church agreed with Cyprian, so that is outside the scope of this study. For readers who want more: Schaff, [History of the Christian Church, on the schism of Felicissimus](https://www.ccel.org/ccel/schaff/hcc2.v.vi.xviii.html).
 
 Schaff lists Cyprian’s Epistles 38 to 40, 42 and 55 as the primary sources, using the Oxford numbering, so those numbers do not match CCEL, bkv and New Advent (Epistle 39 there is Oxford 43). In the New Advent numbering, Epistles 39, 41 and 54 name Felicissimus, and in Epistle 54 Cyprian still describes him as excluded from the Church.
 
@@ -290,7 +290,7 @@ Source: Council of Nicaea, [*Synodal Letter*](https://ccel.org/ccel/schaff/npnf2
 
 Optatus argues that schismatics should still be called brethren. He writes as a Catholic bishop against the Donatists, so this is one side’s account. In chapter 2, just before, he blames “the authors of the schism” for breaking a peace that had been given, and charges them with re-baptizing the faithful. The 1917 translation is not public domain as far as I can tell, so the quotes are kept short.
 
-Background, outside the scope of this study: the Donatist schism began in Carthage around 311, in a dispute over the consecration of Bishop Caecilian, whom opponents rejected because one of his consecrators was alleged to have handed over the Scriptures during persecution. As far as I could see, the basic outline is told the same way in the secondary sources I looked at, but I did not survey scholarship on the causes or on whether the charge was true. Further reading: the Catholic Encyclopedia article [“Donatists”](https://www.newadvent.org/cathen/05121a.htm), which itself flags some uncertain points, such as the date of Felix’s trial and the identity of the Donatus in the Roman hearing.
+Background, outside the scope of this study: the Donatist schism began in Carthage around 311, in a dispute over the consecration of Bishop Caecilian, whom opponents rejected because one of his consecrators was alleged to have handed over the Scriptures during persecution. As far as I could see, the basic outline is told the same way in the secondary sources I looked at, but I did not survey scholarship on the causes or on whether the charge was true. Further reading: Schaff, [History of the Christian Church, on the Donatist schism](https://ccel.org/ccel/schaff/hcc3.iii.ix.ii.html).
 
 > They therefore are without doubt brothers, though not good brothers.
 
