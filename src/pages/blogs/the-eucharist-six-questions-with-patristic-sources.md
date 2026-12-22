@@ -170,11 +170,11 @@ Source: [*Didache* 10:3](https://ccel.org/ccel/schaff/anf07.viii.iii.x.html) (Ro
 
 ### Ignatius of Antioch (about 110), Ephesians 20
 
-The shared bread is a remedy against death and a cleansing from evil.
+The shared bread is the medicine of immortality and a remedy against death.
 
-> breaking one and the same bread, which is the medicine of immortality, and the antidote which prevents us from dying, but a cleansing remedy driving away evil, [which causes] that we should live in God through Jesus Christ.
+> breaking one and the same bread, which is the medicine of immortality, and the antidote to prevent us from dying, but [which causes] that we should live for ever in Jesus Christ.
 
-Source: Ignatius of Antioch, [*Ephesians* 20](https://ccel.org/ccel/schaff/anf01.v.ii.xxi.html) (Roberts-Donaldson translation, longer version, ccel.org)
+Source: Ignatius of Antioch, [*Ephesians* 20](https://ccel.org/ccel/schaff/anf01.v.ii.xx.html) (Roberts-Donaldson translation, ccel.org)
 
 ### Justin Martyr (about 155), Dialogue with Trypho 41
 

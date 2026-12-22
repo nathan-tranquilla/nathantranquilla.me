@@ -69,7 +69,7 @@ test.describe("The Eucharist post", () => {
     "https://biblehub.com/encyclopedia/1_corinthians/10-16.htm",
     "https://ccel.org/ccel/schaff/npnf210.iv.v.x.html",
     "https://ccel.org/ccel/schaff/anf01.viii.ii.lxvi.html",
-    "https://ccel.org/ccel/schaff/anf01.v.ii.xxi.html",
+    "https://ccel.org/ccel/schaff/anf01.v.ii.xx.html",
     "https://ccel.org/ccel/schaff/anf01.v.v.vii.html",
     "https://ccel.org/ccel/schaff/anf01.viii.iv.xli.html",
     "https://ccel.org/ccel/schaff/anf07.viii.iii.x.html",
