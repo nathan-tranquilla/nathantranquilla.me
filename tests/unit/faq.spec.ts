@@ -14,8 +14,8 @@ const QUESTIONS = [
   "What did the early Church Fathers believe about the nature of the Eucharist: truly the body and blood of Christ, or merely a memorial?",
   "When and how does the bread and wine become the body and blood of Christ?",
   "What did the Fathers believe communion accomplished for them?",
-  "Which churches today hold that the Eucharist is only a memorial, and not truly the body and blood of Christ?",
   "How often did the early Church gather around the Lord’s table?",
+  "Which churches today hold that the Eucharist is only a memorial, and not truly the body and blood of Christ?",
   "Which denominations have moved from the table to the preacher and sermon as the center of the gathering?",
 ];
 
@@ -86,7 +86,7 @@ test.describe("the Eucharist summary as an FAQ", () => {
       "The sources I checked, from Paul to about AD 350, call it the body and blood of Christ. None describes it only as a memorial. They do not explain how."
     );
     expect(dds[2]).toContain("the remission of sins (Chrysostom, Ambrose)");
-    expect(norm(dds[4])).toContain("The Didache and Justin make it every Lord’s Day.");
+    expect(norm(dds[3])).toContain("The Didache and Justin make it every Lord’s Day.");
     expect(dds.join(" ")).not.toContain("What the Fathers believed about the Eucharist.");
   });
 

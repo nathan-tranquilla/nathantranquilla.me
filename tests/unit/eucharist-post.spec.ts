@@ -129,10 +129,10 @@ test.describe("The Eucharist post", () => {
     // PDFs, a page scan, and bible.com, which refuses automated requests.
     expect(hrefs.filter((h) => !/#:~:text=[^,]+(,[^,]+)?$/.test(h))).toEqual([
       "https://archive.org/details/stambroseonmyste00ambr/page/116/mode/1up#",
-      "https://men.ag.org/-/media/Men/DiscipleshipResources/16-Fundamental-Truths-revised/6-Ordances-of-the-Church---revised.pdf#",
-      "https://web.archive.org/web/20190922183139/https://sb-web.s3-us-west-1.amazonaws.com/saddleback.com/connect/smallgroups/downloads/Celebrating+The+Lord_s+Supper+in+your+Small+Group.pdf#",
       "https://bible.com/bible/1/ACT.2.42,46-47#",
       "https://www.bible.com/bible/1/act.20.7#",
+      "https://men.ag.org/-/media/Men/DiscipleshipResources/16-Fundamental-Truths-revised/6-Ordances-of-the-Church---revised.pdf#",
+      "https://web.archive.org/web/20190922183139/https://sb-web.s3-us-west-1.amazonaws.com/saddleback.com/connect/smallgroups/downloads/Celebrating+The+Lord_s+Supper+in+your+Small+Group.pdf#",
     ]);
   });
 

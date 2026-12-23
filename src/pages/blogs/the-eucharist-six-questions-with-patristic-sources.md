@@ -19,8 +19,8 @@ A follow-up asks who may administer it: [Who May Administer the Eucharist?](/blo
 <div><dt>What did the early Church Fathers believe about the nature of the Eucharist: truly the body and blood of Christ, or merely a memorial?</dt> <dd>The sources I checked, from Paul to about AD 350, call it the body and blood of Christ. None describes it only as a memorial. They do not explain how. <a href="#question-1" data-faq-more aria-label="See more: Question 1">See more</a></dd></div>
 <div><dt>When and how does the bread and wine become the body and blood of Christ?</dt> <dd>The Fathers I checked tie it to a prayer or invocation in the liturgy. Before that, it is ordinary bread and wine. They do not explain how. <a href="#question-2" data-faq-more aria-label="See more: Question 2">See more</a></dd></div>
 <div><dt>What did the Fathers believe communion accomplished for them?</dt> <dd>Eternal life and protection from death (Ignatius, Irenaeus, Cyprian, Basil), union with Christ (Cyprian, Cyril, Augustine), and the remission of sins (Chrysostom, Ambrose). John of Damascus later gathers these together. <a href="#question-3" data-faq-more aria-label="See more: Question 3">See more</a></dd></div>
-<div><dt>Which churches today hold that the Eucharist is only a memorial, and not truly the body and blood of Christ?</dt> <dd>Several do, but not all of Protestantism. Catholics, Lutherans, Anglicans and the Reformed broadly agree that Christ is truly present, and they differ on how. Some evangelical groups affirm a spiritual presence, and one leaves the question open. <a href="#question-4" data-faq-more aria-label="See more: Question 4">See more</a></dd></div>
-<div><dt>How often did the early Church gather around the Lord’s table?</dt> <dd>The sources show a regular gathering to break bread. Acts shows daily gatherings early and a first-day-of-the-week gathering later. The Didache and Justin make it every Lord’s Day. <a href="#question-5" data-faq-more aria-label="See more: Question 5">See more</a></dd></div>
+<div><dt>How often did the early Church gather around the Lord’s table?</dt> <dd>The sources show a regular gathering to break bread. Acts shows daily gatherings early and a first-day-of-the-week gathering later. The Didache and Justin make it every Lord’s Day. <a href="#question-4" data-faq-more aria-label="See more: Question 4">See more</a></dd></div>
+<div><dt>Which churches today hold that the Eucharist is only a memorial, and not truly the body and blood of Christ?</dt> <dd>Several do, but not all of Protestantism. Catholics, Lutherans, Anglicans and the Reformed broadly agree that Christ is truly present, and they differ on how. Some evangelical groups affirm a spiritual presence, and one leaves the question open. <a href="#question-5" data-faq-more aria-label="See more: Question 5">See more</a></dd></div>
 <div><dt>Which denominations have moved from the table to the preacher and sermon as the center of the gathering?</dt> <dd>The sources show a clear drop in how often the Supper is held in Reformed, Anglican and Southern Baptist churches. None shows the sermon replacing the table, and more megachurches now hold communion at every service. <a href="#question-6" data-faq-more aria-label="See more: Question 6">See more</a></dd></div>
 </dl>
 
@@ -262,6 +262,54 @@ Source: John of Damascus, [*Exact Exposition of the Orthodox Faith* 4.13](https:
 
 ## Question 4
 
+*How often did the early Church gather around the Lord's table?*
+
+Short answer: The sources I checked show a regular gathering to break bread. Acts shows daily gatherings early on and a first-day-of-the-week gathering later. The Didache and Justin make it every Lord's Day. Acts does not say outright that every breaking of bread was the Eucharist, so I treat those lines as the New Testament pattern, not as proof.
+
+### Luke, Acts 2:42 and 2:46
+
+The first believers kept the breaking of bread alongside the apostles' teaching, and did it daily.
+
+> And they continued stedfastly in the apostles' doctrine and fellowship, and in breaking of bread, and in prayers.
+
+Source: Luke, [Acts 2:42](https://bible.com/bible/1/ACT.2.42,46-47#) (KJV translation, bible.com)
+
+> And they, continuing daily with one accord in the temple, and breaking bread from house to house, did eat their meat with gladness and singleness of heart.
+
+Source: Luke, [Acts 2:46](https://www.biblestudytools.com/concordances/treasury-of-scripture-knowledge/acts-2-46.html) (KJV translation, biblestudytools.com)
+
+### Luke, Acts 20:7
+
+At Troas the disciples gathered on the first day of the week to break bread, and Paul preached then.
+
+> And upon the first day of the week, when the disciples came together to break bread, Paul preached unto them, ready to depart on the morrow; and continued his speech until midnight.
+
+Source: Luke, [Acts 20:7](https://www.bible.com/bible/1/act.20.7#) (KJV translation, bible.com)
+
+### Didache 14:1 (first or early second century; the date is debated)
+
+Every Lord's Day the community is to gather, break bread, and give thanks, after confessing sins.
+
+> But every Lord's day do ye gather yourselves together, and break bread, and give thanksgiving after having confessed your transgressions, that your sacrifice may be pure.
+
+Source: [*Didache* 14:1](https://ccel.org/ccel/schaff/anf07.viii.iii.xiv.html#:~:text=But%20every%20Lord%E2%80%99s,sacrifice%20may%20be%20pure) (the page does not name a translator, ccel.org)
+
+### Justin Martyr (about 155), First Apology 67
+
+Weekly Sunday worship has readings, the president's instruction, prayers, and a distribution of the eucharistic bread and wine. Deacons carry portions to absent members. The table follows the sermon in the same gathering.
+
+> And on the day called Sunday, all who live in cities or in the country gather together to one place, and the memoirs of the apostles or the writings of the prophets are read, as long as time permits; then, when the reader has ceased, the president verbally instructs, and exhorts to the imitation of these good things.
+
+Source: Justin Martyr, [*First Apology* 67](https://ccel.org/ccel/schaff/anf01.viii.ii.lxvii.html) (Roberts-Donaldson translation, ccel.org)
+
+The text continues:
+
+> and there is a distribution to each, and a participation of that over which thanks have been given.
+
+Source: Justin Martyr, [*First Apology* 67](https://ccel.org/ccel/schaff/anf01.viii.ii.lxvii.html) (Roberts-Donaldson translation, ccel.org)
+
+## Question 5
+
 *Which churches today hold that the Eucharist is only a memorial, and not truly the body and blood of Christ?*
 
 Short answer: Several branches do, but not all of Protestantism. R.C. Sproul writes that there is major "agreement among Roman Catholics, Lutherans, Anglicans, and the Reformed that Christ is truly present." The remaining debate among them is about the mode of that presence. Not every evangelical group says "only a memorial," either: some affirm a spiritual presence, and one leaves the question open.
@@ -343,54 +391,6 @@ A denominational official denies transubstantiation and denies that the ordinanc
 The signs "must be distinguished from what they signify."
 
 Source: [blogs.efca.org](https://blogs.efca.org/strands-of-thought/posts/the-ordinances-and-the-efca-what-we-affirm-what-we-deny)
-
-## Question 5
-
-*How often did the early Church gather around the Lord's table?*
-
-Short answer: The sources I checked show a regular gathering to break bread. Acts shows daily gatherings early on and a first-day-of-the-week gathering later. The Didache and Justin make it every Lord's Day. Acts does not say outright that every breaking of bread was the Eucharist, so I treat those lines as the New Testament pattern, not as proof.
-
-### Luke, Acts 2:42 and 2:46
-
-The first believers kept the breaking of bread alongside the apostles' teaching, and did it daily.
-
-> And they continued stedfastly in the apostles' doctrine and fellowship, and in breaking of bread, and in prayers.
-
-Source: Luke, [Acts 2:42](https://bible.com/bible/1/ACT.2.42,46-47#) (KJV translation, bible.com)
-
-> And they, continuing daily with one accord in the temple, and breaking bread from house to house, did eat their meat with gladness and singleness of heart.
-
-Source: Luke, [Acts 2:46](https://www.biblestudytools.com/concordances/treasury-of-scripture-knowledge/acts-2-46.html) (KJV translation, biblestudytools.com)
-
-### Luke, Acts 20:7
-
-At Troas the disciples gathered on the first day of the week to break bread, and Paul preached then.
-
-> And upon the first day of the week, when the disciples came together to break bread, Paul preached unto them, ready to depart on the morrow; and continued his speech until midnight.
-
-Source: Luke, [Acts 20:7](https://www.bible.com/bible/1/act.20.7#) (KJV translation, bible.com)
-
-### Didache 14:1 (first or early second century; the date is debated)
-
-Every Lord's Day the community is to gather, break bread, and give thanks, after confessing sins.
-
-> But every Lord's day do ye gather yourselves together, and break bread, and give thanksgiving after having confessed your transgressions, that your sacrifice may be pure.
-
-Source: [*Didache* 14:1](https://ccel.org/ccel/schaff/anf07.viii.iii.xiv.html#:~:text=But%20every%20Lord%E2%80%99s,sacrifice%20may%20be%20pure) (the page does not name a translator, ccel.org)
-
-### Justin Martyr (about 155), First Apology 67
-
-Weekly Sunday worship has readings, the president's instruction, prayers, and a distribution of the eucharistic bread and wine. Deacons carry portions to absent members. The table follows the sermon in the same gathering.
-
-> And on the day called Sunday, all who live in cities or in the country gather together to one place, and the memoirs of the apostles or the writings of the prophets are read, as long as time permits; then, when the reader has ceased, the president verbally instructs, and exhorts to the imitation of these good things.
-
-Source: Justin Martyr, [*First Apology* 67](https://ccel.org/ccel/schaff/anf01.viii.ii.lxvii.html) (Roberts-Donaldson translation, ccel.org)
-
-The text continues:
-
-> and there is a distribution to each, and a participation of that over which thanks have been given.
-
-Source: Justin Martyr, [*First Apology* 67](https://ccel.org/ccel/schaff/anf01.viii.ii.lxvii.html) (Roberts-Donaldson translation, ccel.org)
 
 ## Question 6
 

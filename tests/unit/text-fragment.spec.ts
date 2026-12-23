@@ -34,7 +34,7 @@ test("an ellipsis is never spanned: start before the first, end after the last",
 });
 
 test("a short quote with an ellipsis still takes each anchor from its own side", () => {
-  // Saddleback (Eucharist post, Question 4): nine words, three dots, no spaces
+  // Saddleback (Eucharist post, Question 5): nine words, three dots, no spaces
   expect(fragment("We just observe the elements...the bread and the juice.")).toBe(
     "#:~:text=We%20just%20observe%20the,bread%20and%20the%20juice"
   );
@@ -67,7 +67,7 @@ test("curly quotation marks at the edges are trimmed", () => {
 });
 
 test("a dash is encoded, so it cannot be read as a prefix or suffix marker", () => {
-  // Eagle Brook (Eucharist post, Question 4)
+  // Eagle Brook (Eucharist post, Question 5)
   expect(fragment("The supper re-presents the presence of the risen Christ in the church.")).toBe(
     "#:~:text=The%20supper%20re%2Dpresents%20the,Christ%20in%20the%20church"
   );
