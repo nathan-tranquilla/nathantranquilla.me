@@ -1,6 +1,6 @@
 ---
 name: first-draft
-description: Take a blog post from idea to first draft with the author (idea blurb, agreed breakdown, then the draft built one paragraph at a time from the author's voice-note dumps), capturing them faithfully without inventing, in the house voice (grade 10 reading level, no em dashes, no AI tells). TRIGGER WHEN: the user pitches a post idea, wants to outline or dictate a post, sends a voice-note dump for a paragraph, or wants to start or continue a draft for `src/pages/blogs/`. For critiquing or editing an existing draft, use `blog-review` instead.
+description: Take a blog post from idea to first draft with the author (idea blurb, agreed breakdown, then the draft built one paragraph at a time from the author's voice-note dumps), capturing them faithfully without inventing, in the house voice (grade 10 reading level, no em dashes, no AI tells). TRIGGER WHEN: the user pitches a post idea, wants to outline or dictate a post, sends a voice-note dump for a paragraph, wants to start or continue a draft for `src/pages/blogs/`, or says "reprint" or "resume" while reading a draft. For critiquing or editing an existing draft, use `blog-review` instead.
 ---
 
 # First Draft
@@ -57,6 +57,21 @@ This is how every new post is written, up to the first draft. Do not skip ahead.
    Say so, and list the loose ends: headings that no longer fit their section, parked
    decisions, and anything that must be true before publishing. What happens next
    (critique, editing, publishing) is `blog-review`.
+
+6. **Read and revise.** Once a draft exists, whether built paragraph by paragraph or
+   written whole at the author's request, the author reads it and sends criticisms and
+   edits one at a time. Apply each to the draft file, show what changed, and flag what
+   the change disturbs elsewhere (a repeat, a dangling "it", a link that moved).
+
+   - **"Reprint"** means the whole post, top to bottom: the title as `#`, then the body,
+     clean, with no commentary inside it. Notes, if any, go after a rule (`---`).
+   - **"Resume"** means reprint from the section where the author's last criticism or
+     edit landed, down to the end. Use the earliest section changed since the last
+     reprint or resume, so every edit since then is reread in place. Start at that
+     section's `##` heading.
+
+   Always print from the draft file as it stands on disk, never from memory: the author
+   may have edited it in an editor between turns.
 
 The draft file is the record of progress, so the process can stop and resume in a
 later session from the first unchecked paragraph.
