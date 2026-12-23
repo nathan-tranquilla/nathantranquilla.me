@@ -54,14 +54,6 @@ The community is told to appoint bishops and deacons, who serve alongside prophe
 
 Source: [*Didache* 15](https://ccel.org/ccel/schaff/anf07.viii.iii.xv.html) (chapter XV; the page names no translator, ccel.org)
 
-### Didache 10:7
-
-Visiting prophets were allowed to give thanks freely, so the rule was not rigid everywhere.
-
-> But permit the prophets to make Thanksgiving as much as they desire.
-
-Source: [*Didache* 10:7](https://ccel.org/ccel/schaff/anf07.viii.iii.x.html) (chapter X; the page names no translator, ccel.org)
-
 ### Clement of Rome (about 96), 1 Clement 44
 
 The apostles knew there would be strife over the office of the episcopate. They appointed the ministers and then instructed that approved men should succeed them. Those appointed by them, or afterwards by other eminent men with the consent of the whole Church, who have served blamelessly, are not to be dismissed. At Corinth, some leaders had been removed.
