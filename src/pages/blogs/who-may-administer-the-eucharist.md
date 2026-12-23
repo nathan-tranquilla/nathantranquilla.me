@@ -64,11 +64,11 @@ Source: Clement of Rome, [*1 Clement* 44](https://ccel.org/ccel/schaff/anf01.ii.
 
 ### Cyril of Jerusalem (about 350), Catechetical Lecture 23 (Mystagogical 5)
 
-By the fourth century the ministers are distinct: deacon, presbyters, and the priest at the altar.
+This lecture is on the Eucharist. Cyril walks the newly baptized through its liturgy in order, naming the office that does each part. The deacon serves the priest and calls the people to the kiss, the presbyters stand round the altar, the priest leads the prayers, and the people answer. The translator, Gifford, adds in a note: “The Priest who celebrates the Eucharist is here distinguished by the title ἱερεύς from the other Presbyters who stood round the altar.”
 
-> the Deacon who gives to the Priest water to wash, and to the Presbyters who stand round God’s altar.
+> Ye have seen then the Deacon who gives to the Priest water to wash, and to the Presbyters who stand round God’s altar. … Then the Deacon cries aloud, “Receive ye one another; and let us kiss one another.” … After this the Priest cries aloud, “Lift up your hearts.” … Then ye answer, “We lift them up unto the Lord” … Then the Priest says, “Let us give thanks unto the Lord.” … After this the Priest says, “Holy things to holy men.”
 
-Source: Cyril of Jerusalem, [*Catechetical Lecture* 23 (Mystagogical 5)](https://ccel.org/ccel/schaff/npnf207.ii.xxvii.html) (Gifford translation, NPNF; a footnote marker is omitted, ccel.org)
+Source: Cyril of Jerusalem, [*Catechetical Lecture* 23 (Mystagogical 5)](https://ccel.org/ccel/schaff/npnf207.ii.xxvii.html) (Gifford translation, NPNF; footnote markers are omitted, ccel.org)
 
 ## Question 2
 
