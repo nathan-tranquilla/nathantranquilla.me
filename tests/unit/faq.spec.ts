@@ -13,7 +13,7 @@ const POST = "/blogs/the-eucharist-six-questions-with-patristic-sources/";
 const QUESTIONS = [
   "What did the early Church Fathers believe about the nature of the Eucharist: truly the body and blood of Christ, or merely a memorial?",
   "When and how does the bread and wine become the body and blood of Christ?",
-  "What did the Fathers believe communion accomplished for them, and why was it central to worship?",
+  "What did the Fathers believe communion accomplished for them?",
   "Which churches today hold that the Eucharist is only a memorial, and not truly the body and blood of Christ?",
   "How often did the early Church gather around the Lord’s table?",
   "Which denominations have moved from the table to the preacher and sermon as the center of the gathering?",
