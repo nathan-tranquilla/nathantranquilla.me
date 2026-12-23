@@ -102,15 +102,7 @@ Source: Clement of Rome, [*1 Clement* 44](https://ccel.org/ccel/schaff/anf01.ii.
 
 ### Irenaeus (about 180), Against Heresies 3.3.2 and 3.3.3
 
-Irenaeus says the apostles’ tradition can be traced in every church through the bishops the apostles appointed and their successors. He points to Rome as one example, where the apostles handed the episcopate to Linus. He lists the Roman bishops in order, from Linus, then Anacletus, then Clement, and so on to Eleutherius, the twelfth, in his own day. His point is that the faith can be traced in an unbroken line from the apostles.
-
-> which comes down to our time by means of the successions of the bishops
-
-Source: Irenaeus, [*Against Heresies* 3.3.2](https://ccel.org/ccel/schaff/anf01.ix.iv.iv.html) (the page names no translator; New Advent names Roberts and Rambaut, ccel.org)
-
-> committed into the hands of Linus the office of the episcopate
-
-Source: Irenaeus, [*Against Heresies* 3.3.3](https://ccel.org/ccel/schaff/anf01.ix.iv.iv.html) (the page names no translator; New Advent names Roberts and Rambaut, ccel.org)
+Irenaeus says the apostles’ tradition can be traced in every church through the bishops the apostles appointed and their successors. He points to Rome as one example, where the apostles handed the episcopate to Linus. He lists the Roman bishops in order, from Linus, then Anacletus, then Clement, and so on to Eleutherius, the twelfth, in his own day. His point is that the faith can be traced in an unbroken line from the apostles. The list is in [*Against Heresies* 3.3](https://ccel.org/ccel/schaff/anf01.ix.iv.iv.html) (the page names no translator; New Advent names Roberts and Rambaut, ccel.org).
 
 ### Hippolytus (attributed) (about 215), Apostolic Tradition 2
 

@@ -19,10 +19,10 @@ test.describe("Who May Administer the Eucharist post", () => {
 
   test("every excerpt is a quote block with its source and a Share button", async ({ page }) => {
     await page.goto(URL);
-    await expect(page.locator(".blog-body figure[data-quote]")).toHaveCount(29);
+    await expect(page.locator(".blog-body figure[data-quote]")).toHaveCount(27);
     await expect(page.locator(".blog-body blockquote:not(figure blockquote)")).toHaveCount(0);
     await expect(page.locator(".blog-body figure[data-quote] figcaption:not(:has(a[href^='http']))")).toHaveCount(0);
-    await expect(page.locator(".blog-body figure[data-quote] button[data-quote-share]")).toHaveCount(29);
+    await expect(page.locator(".blog-body figure[data-quote] button[data-quote-share]")).toHaveCount(27);
     // No "Source:" paragraph was left unpaired.
     const stray = await page.locator(".blog-body p").evaluateAll((ps) => ps.filter((p) => /^\s*Sources?:/.test(p.textContent ?? "")).length);
     expect(stray).toBe(0);
@@ -39,7 +39,7 @@ test.describe("Who May Administer the Eucharist post", () => {
   test("sources open in a new tab", async ({ page }) => {
     await page.goto(URL);
     const external = page.locator(".blog-body a[href^='http']");
-    expect(await external.count()).toBeGreaterThan(30);
+    expect(await external.count()).toBeGreaterThan(25);
     for (const a of await external.all()) {
       await expect(a).toHaveAttribute("target", "_blank");
       await expect(a).toHaveAttribute("rel", "noopener noreferrer");
