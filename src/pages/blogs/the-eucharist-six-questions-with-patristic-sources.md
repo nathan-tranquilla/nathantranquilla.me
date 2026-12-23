@@ -174,15 +174,17 @@ The shared bread is the medicine of immortality and a remedy against death.
 
 Source: Ignatius of Antioch, [*Ephesians* 20](https://ccel.org/ccel/schaff/anf01.v.ii.xx.html) (Roberts-Donaldson translation, ccel.org)
 
-### Irenaeus (about 180), Against Heresies 5.2.3
+### Irenaeus (about 180), Against Heresies 5.2.2 to 5.2.3
 
-He is answering teachers who denied that the body can be saved. His answer comes from the Eucharist: flesh that is fed by Christ's body and blood can receive eternal life, and like a seed sown in the ground, it will rise.
+His answer to those who deny the body can be saved comes from the Eucharist: flesh that is fed by Christ's body and blood can receive eternal life, and like a seed sown in the ground, it will rise.
 
+> But vain in every respect are they who despise the entire dispensation of God, and disallow the salvation of the flesh, and treat with contempt its regeneration, maintaining that it is not capable of incorruption.…
+>
 > When, therefore, the mingled cup and the manufactured bread receives the Word of God, and the Eucharist of the blood and the body of Christ is made, from which things the substance of our flesh is increased and supported, how can they affirm that the flesh is incapable of receiving the gift of God, which is life eternal, which [flesh] is nourished from the body and blood of the Lord, and is a member of Him?
 >
 > And just as a cutting from the vine planted in the ground fructifies in its season, or as a corn of wheat falling into the earth and becoming decomposed, rises with manifold increase… so also our bodies, being nourished by it, and deposited in the earth, and suffering decomposition there, shall rise at their appointed time, the Word of God granting them resurrection
 
-Source: Irenaeus, [*Against Heresies* 5.2.3](https://ccel.org/ccel/schaff/anf01.ix.vii.iii.html) (Roberts-Donaldson translation, ccel.org)
+Source: Irenaeus, [*Against Heresies* 5.2.2 to 5.2.3](https://ccel.org/ccel/schaff/anf01.ix.vii.iii.html) (Roberts-Donaldson translation, ccel.org)
 
 ### Cyprian of Carthage (about 252), On the Lord's Prayer 18
 
