@@ -148,7 +148,7 @@ test.describe("The Eucharist post", () => {
     "Why do you seek the order of nature in the Body of Christ",
     "The Holy Spirit is present and does those things which surpass reason",
     "medicine of immortality",
-    "from which He bedews our blood",
+    "how can they affirm that the flesh is incapable of receiving the gift of God",
     "to share frequently in life, is the same thing as to have manifold life",
     "the immortal Body, by being within that which receives it",
     "O mystery of piety! O sign of unity! O bond of charity!",

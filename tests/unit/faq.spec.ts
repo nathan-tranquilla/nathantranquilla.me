@@ -85,7 +85,7 @@ test.describe("the Eucharist summary as an FAQ", () => {
     expect(norm(dds[0])).toBe(
       "The sources I checked, from Paul to about AD 350, call it the body and blood of Christ. None describes it only as a memorial. They do not explain how."
     );
-    expect(dds[2]).toContain("a tie to remission of sins (Clement, Chrysostom, Ambrose)");
+    expect(dds[2]).toContain("the remission of sins (Chrysostom, Ambrose)");
     expect(norm(dds[4])).toContain("The Didache and Justin make it every Lord’s Day.");
     expect(dds.join(" ")).not.toContain("What the Fathers believed about the Eucharist.");
   });

@@ -18,7 +18,7 @@ A follow-up asks who may administer it: [Who May Administer the Eucharist?](/blo
 <dl data-faq>
 <div><dt>What did the early Church Fathers believe about the nature of the Eucharist: truly the body and blood of Christ, or merely a memorial?</dt> <dd>The sources I checked, from Paul to about AD 350, call it the body and blood of Christ. None describes it only as a memorial. They do not explain how. <a href="#question-1" data-faq-more aria-label="See more: Question 1">See more</a></dd></div>
 <div><dt>When and how does the bread and wine become the body and blood of Christ?</dt> <dd>The Fathers I checked tie it to a prayer or invocation in the liturgy. Before that, it is ordinary bread and wine. They do not explain how. <a href="#question-2" data-faq-more aria-label="See more: Question 2">See more</a></dd></div>
-<div><dt>What did the Fathers believe communion accomplished for them, and why was it central to worship?</dt> <dd>Eternal life and protection from death (Ignatius, Irenaeus), union with Christ (Cyril), and a tie to remission of sins (Clement, Chrysostom, Ambrose). Before 200, Clement is the only explicit source on remission. <a href="#question-3" data-faq-more aria-label="See more: Question 3">See more</a></dd></div>
+<div><dt>What did the Fathers believe communion accomplished for them, and why was it central to worship?</dt> <dd>Eternal life and protection from death (Ignatius, Irenaeus, Cyprian, Basil), union with Christ (Cyprian, Cyril, Augustine), and the remission of sins (Chrysostom, Ambrose). John of Damascus later gathers these together. <a href="#question-3" data-faq-more aria-label="See more: Question 3">See more</a></dd></div>
 <div><dt>Which churches today hold that the Eucharist is only a memorial, and not truly the body and blood of Christ?</dt> <dd>Several do, but not all of Protestantism. Catholics, Lutherans, Anglicans and the Reformed broadly agree that Christ is truly present, and they differ on how. Some evangelical groups affirm a spiritual presence, and one leaves the question open. <a href="#question-4" data-faq-more aria-label="See more: Question 4">See more</a></dd></div>
 <div><dt>How often did the early Church gather around the Lord’s table?</dt> <dd>The sources show a regular gathering to break bread. Acts shows daily gatherings early and a first-day-of-the-week gathering later. The Didache and Justin make it every Lord’s Day. <a href="#question-5" data-faq-more aria-label="See more: Question 5">See more</a></dd></div>
 <div><dt>Which denominations have moved from the table to the preacher and sermon as the center of the gathering?</dt> <dd>The sources show a clear drop in how often the Supper is held in Reformed, Anglican and Southern Baptist churches. None shows the sermon replacing the table, and more megachurches now hold communion at every service. <a href="#question-6" data-faq-more aria-label="See more: Question 6">See more</a></dd></div>
@@ -174,19 +174,13 @@ The shared bread is the medicine of immortality and a remedy against death.
 
 Source: Ignatius of Antioch, [*Ephesians* 20](https://ccel.org/ccel/schaff/anf01.v.ii.xx.html) (Roberts-Donaldson translation, ccel.org)
 
-### Irenaeus (about 180), Against Heresies 5.2.2 to 5.2.3
+### Irenaeus (about 180), Against Heresies 5.2.3
 
-The Eucharist nourishes the body, and the nourished flesh is raised.
+He is answering teachers who denied that the body can be saved. His answer comes from the Eucharist: flesh that is fed by Christ's body and blood can receive eternal life, and like a seed sown in the ground, it will rise.
 
-Section 2:
-
-> He has acknowledged the cup (which is a part of the creation) as His own blood, from which He bedews our blood; and the bread (also a part of the creation) He has established as His own body, from which He gives increase to our bodies.
-
-Source: Irenaeus, [*Against Heresies* 5.2.2](https://ccel.org/ccel/schaff/anf01.ix.vii.iii.html) (Roberts-Donaldson translation, ccel.org)
-
-Section 3:
-
-> that [flesh] which is nourished by the cup which is His blood, and receives increase from the bread which is His body.
+> When, therefore, the mingled cup and the manufactured bread receives the Word of God, and the Eucharist of the blood and the body of Christ is made, from which things the substance of our flesh is increased and supported, how can they affirm that the flesh is incapable of receiving the gift of God, which is life eternal, which [flesh] is nourished from the body and blood of the Lord, and is a member of Him?
+>
+> And just as a cutting from the vine planted in the ground fructifies in its season, or as a corn of wheat falling into the earth and becoming decomposed, rises with manifold increase… so also our bodies, being nourished by it, and deposited in the earth, and suffering decomposition there, shall rise at their appointed time, the Word of God granting them resurrection
 
 Source: Irenaeus, [*Against Heresies* 5.2.3](https://ccel.org/ccel/schaff/anf01.ix.vii.iii.html) (Roberts-Donaldson translation, ccel.org)
 
@@ -234,11 +228,11 @@ Source: Gregory of Nyssa, [*Great Catechism* 37](https://ccel.org/ccel/schaff/np
 
 ### John Chrysostom (about 390), Homily 82 on Matthew
 
-He reads the Last Supper against the Passover. As the Passover was kept in remembrance of the miracles in Egypt, the Eucharist is kept in remembrance of Christ, and it takes the place of the old rite. The remission of sins is his reason the old rite is no longer needed.
+He sets the Eucharist against the Passover. The Passover blood saved the firstborn; this blood is for the remission of sins, and because it works remission, the old rite is no longer needed.
 
-> Seest thou how He removes and draws them off from Jewish customs. For like as ye did that, He saith, in remembrance of the miracles in Egypt, so do this likewise in remembrance of me. That was shed for the preservation of the firstborn, this for the remission of the sins of the whole world. For, "This," saith He, "is my blood, which is shed for the remission of sins." But this He said, indicating thereby, that His passion and His cross are a mystery, by this too again comforting His disciples. And like as Moses saith, "This shall be to you for an everlasting memorial," so He too, "in remembrance of me," until I come. Therefore also He saith, "With desire I have desired to eat this passover," that is, to deliver you the new rites, and to give a passover, by which I am to make you spiritual.
+> For like as ye did that, He saith, in remembrance of the miracles in Egypt, so do this likewise in remembrance of me. That was shed for the preservation of the firstborn, this for the remission of the sins of the whole world. For, "This," saith He, "is my blood, which is shed for the remission of sins."…
 >
-> And He Himself drank of it. For lest on hearing this, they should say, What then? do we drink blood, and eat flesh? and then be perplexed (for when He began to discourse concerning these things, even at the very sayings many were offended), therefore lest they should be troubled then likewise, He first did this Himself, leading them to the calm participation of the mysteries. Therefore He Himself drank His own blood. What then must we observe that other ancient rite also? some one may say. By no means. For on this account He said, "Do this," that He might withdraw them from the other. For if this worketh remission of sins, as it surely doth work it, the other is now superfluous.
+> What then must we observe that other ancient rite also? some one may say. By no means. For on this account He said, "Do this," that He might withdraw them from the other. For if this worketh remission of sins, as it surely doth work it, the other is now superfluous.
 
 Source: John Chrysostom, [*Homily 82 on Matthew*](https://ccel.org/ccel/schaff/npnf110.iii.LXXVIII.html) (NPNF translation, ccel.org)
 
