@@ -40,11 +40,11 @@ Source: Ignatius of Antioch, [*Smyrnaeans* 8](https://ccel.org/ccel/schaff/anf01
 
 ### Justin Martyr (about 155), First Apology 65
 
-The president takes the bread and cup and gives thanks, the people say Amen, and the deacons then give each person a portion of what was blessed. The text names the role “president” and does not name an office or say who appointed the deacons.
+This is the Eucharist that follows a baptism: the newly baptized person is brought to the assembly, and the prayers, the kiss and the thanksgiving follow. The president takes the bread and cup and gives thanks, the people say Amen, and the deacons then give each person a portion of what was blessed. The text names the role “president” and does not name an office or say who appointed the deacons.
 
-> There is then brought to the president of the brethren bread and a cup of wine mixed with water; and he taking them, gives praise and glory to the Father of the universe … all the people present express their assent by saying Amen. … those who are called by us deacons give to each of those present to partake of the bread and wine mixed with water over which the thanksgiving was pronounced
+> But we, after we have thus washed him who has been convinced and has assented to our teaching, bring him to the place where those who are called brethren are assembled, in order that we may offer hearty prayers in common for ourselves and for the baptized [illuminated] person … Having ended the prayers, we salute one another with a kiss. There is then brought to the president of the brethren bread and a cup of wine mixed with water; and he taking them, gives praise and glory to the Father of the universe … all the people present express their assent by saying Amen. … those who are called by us deacons give to each of those present to partake of the bread and wine mixed with water over which the thanksgiving was pronounced
 
-Source: Justin Martyr, [*First Apology* 65](https://ccel.org/ccel/schaff/anf01.viii.ii.lxv.html) (the page names no translator; a footnote marker is omitted, ccel.org)
+Source: Justin Martyr, [*First Apology* 65](https://ccel.org/ccel/schaff/anf01.viii.ii.lxv.html) (the page names no translator; footnote markers are omitted, ccel.org)
 
 ### Didache 15 (late first or early second century)
 
