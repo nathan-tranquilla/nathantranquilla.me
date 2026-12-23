@@ -220,9 +220,9 @@ Source: Basil the Great, [*Letter* 93](https://ccel.org/ccel/schaff/npnf208.ix.x
 
 ### Gregory of Nyssa (about 385), Great Catechism 37
 
-Sin poisoned human nature. Christ's immortal body, taken in by eating, works in ours like an antidote or leaven, and changes it to share in his immortality.
+A person is soul and body, and each needs saving. The soul is joined to Christ by faith. The body is joined to him another way: sin entered it like a poison taken by mouth, so the cure must enter the same way. That cure is Christ's immortal body, which changes ours to share its immortality.
 
-> a little leaven assimilates to itself the whole lump, so in like manner that body to which immortality has been given it by God, when it is in ours, translates and transmutes the whole into itself. For as by the admixture of a poisonous liquid with a wholesome one the whole draught is deprived of its deadly effect, so too the immortal Body, by being within that which receives it, changes the whole to its own nature.
+> But since the human being is a twofold creature, compounded of soul and body, it is necessary that the saved should lay hold of the Author of the new life through both their component parts. Accordingly, the soul being fused into Him through faith derives from that the means and occasion of salvation… But the body comes into fellowship and blending with the Author of our salvation in another way. For as they who owing to some act of treachery have taken poison, allay its deadly influence by means of some other drug… in like manner we, who have tasted the solvent of our nature, necessarily need something that may combine what has been so dissolved… What, then, is this remedy to be? Nothing else than that very Body which has been shown to be superior to death… For as by the admixture of a poisonous liquid with a wholesome one the whole draught is deprived of its deadly effect, so too the immortal Body, by being within that which receives it, changes the whole to its own nature.
 
 Source: Gregory of Nyssa, [*Great Catechism* 37](https://ccel.org/ccel/schaff/npnf205.xi.ii.xxxix.html) (NPNF translation, ccel.org)
 
