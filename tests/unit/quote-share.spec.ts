@@ -253,9 +253,9 @@ test.describe("sending", () => {
   });
 
   // A quote with no marks of its own (Ignatius, Ephesians 20) is wrapped in
-  // curly quotes, and so is one with marks only inside (Clement, The
-  // Instructor 2.2). One that already opens and closes with marks is sent as
-  // it is; no post has one now, so that case is in quote-builder.spec.ts.
+  // curly quotes, and so is one with marks only inside (Basil, Letter 93).
+  // One that already opens and closes with marks is sent as it is; no post
+  // has one now, so that case is in quote-builder.spec.ts.
   for (const [name, check] of [
     [
       "Share quote: Ignatius of Antioch, Ephesians 20",
@@ -265,10 +265,10 @@ test.describe("sending", () => {
       },
     ],
     [
-      "Share quote: Clement of Alexandria, The Instructor 2.2",
+      "Share quote: Basil the Great, Letter 93",
       (line: string) => {
-        expect(line).toMatch(/^“And He blessed/);
-        expect(line).toMatch(/gladness\.”$/);
+        expect(line).toMatch(/^“It is good/);
+        expect(line).toMatch(/manifold life\.”$/);
       },
     ],
   ] as const) {

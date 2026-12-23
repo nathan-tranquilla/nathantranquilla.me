@@ -164,7 +164,7 @@ Source: John of Damascus, [*Exact Exposition of the Orthodox Faith* 4.13](https:
 
 *What did the Fathers believe communion accomplished for them, and why was it central to worship?*
 
-Short answer: In the sources I checked, communion gives eternal life and protection from death (Ignatius, Irenaeus). It unites the believer to Christ (Cyril). It is also tied to remission of sins (Clement, Chrysostom, Ambrose). The sources before 200 say less about remission than the later ones. Clement is the only explicit one.
+Short answer: In the sources I checked, communion gives eternal life and protection from death (Ignatius, Irenaeus, Basil). Gregory of Nyssa explains how: Christ's immortal body, once received, works in ours like an antidote and changes it to share his immortality. Communion also unites the believer to Christ (Cyril, Augustine), and it works the remission of sins (Chrysostom, Ambrose). John of Damascus later gathers these together: remission of sins, eternal life, and the safeguarding of soul and body.
 
 ### Ignatius of Antioch (about 110), Ephesians 20
 
@@ -190,14 +190,6 @@ Section 3:
 
 Source: Irenaeus, [*Against Heresies* 5.2.3](https://ccel.org/ccel/schaff/anf01.ix.vii.iii.html) (Roberts-Donaldson translation, ccel.org)
 
-### Clement of Alexandria (about 190 to 200), The Instructor
-
-He says Jesus called the cup his blood and figuratively calls the Word "shed for many, for the remission of sins."
-
-> And He blessed the wine, saying, "Take, drink: this is my blood"--the blood of the vine. He figuratively calls the Word "shed for many, for the remission of sins"--the holy stream of gladness.
-
-Source: Clement of Alexandria, [*The Instructor* 2.2](https://ccel.org/ccel/schaff/anf02.vi.iii.ii.ii.html) (Roberts-Donaldson translation; the page does not name the book, ccel.org)
-
 ### Cyril of Jerusalem (about 350), Catechetical Lecture 22 (Mystagogical 4), section 3
 
 Receiving the body and blood makes the believer one with Christ and a sharer in the divine nature.
@@ -207,6 +199,22 @@ Receiving the body and blood makes the believer one with Christ and a sharer in 
 Source: Cyril of Jerusalem, [*Catechetical Lecture* 22 (Mystagogical 4), section 3](https://ccel.org/ccel/schaff/npnf207.ii.xxvi.html) (NPNF translation, ccel.org)
 
 The same section says "we become partakers of the divine nature."
+
+### Basil the Great (about 372), Letter 93
+
+Daily communion is good because Christ promised eternal life to whoever eats his flesh. To share in it often is to have life many times over.
+
+> It is good and beneficial to communicate every day, and to partake of the holy body and blood of Christ. For He distinctly says, “He that eateth my flesh and drinketh my blood hath eternal life.” And who doubts that to share frequently in life, is the same thing as to have manifold life.
+
+Source: Basil the Great, [*Letter* 93](https://ccel.org/ccel/schaff/npnf208.ix.xciv.html) (NPNF translation, ccel.org)
+
+### Gregory of Nyssa (about 385), Great Catechism 37
+
+Sin poisoned human nature. Christ's immortal body, taken in by eating, works in ours like an antidote or leaven, and changes it to share in his immortality.
+
+> a little leaven assimilates to itself the whole lump, so in like manner that body to which immortality has been given it by God, when it is in ours, translates and transmutes the whole into itself. For as by the admixture of a poisonous liquid with a wholesome one the whole draught is deprived of its deadly effect, so too the immortal Body, by being within that which receives it, changes the whole to its own nature.
+
+Source: Gregory of Nyssa, [*Great Catechism* 37](https://ccel.org/ccel/schaff/npnf205.xi.ii.xxxix.html) (NPNF translation, ccel.org)
 
 ### John Chrysostom (about 390), Homily 82 on Matthew
 
@@ -225,6 +233,22 @@ Since the blood is shed for the remission of sins, he says he should always rece
 > Therefore, as often as you receive, what does the Apostle say to you? As often as we receive, we proclaim the death of the Lord. If we proclaim his death, we proclaim the remission of sins. If, as often as blood is poured out, it is poured out for the remission of sins, I ought always to receive it, that my sins may always be forgiven me. I who always sin, ought always to have the medicine.
 
 Source: Ambrose of Milan, [*De Sacramentis* IV.28](https://updatedworks.com/ambrose-of-milan/de-sacramentis/) (a modern English translation from Migne's Latin, no translator named; the page says authorship was long debated but is now generally accepted as Ambrose's, updatedworks.com)
+
+### Augustine of Hippo (early 400s), Tractate 26 on John, section 13
+
+The one bread makes the many one body. To receive it is to be joined to Christ's body as a living member, and to live by his Spirit.
+
+> “One bread,” saith he, “we being many are one body.” O mystery of piety! O sign of unity! O bond of charity! He that would live has where to live, has whence to live. Let him draw near, let him believe; let him be embodied, that he may be made to live.
+
+Source: Augustine of Hippo, [*Tractate 26 on the Gospel of John*, section 13](https://ccel.org/ccel/schaff/npnf107.iii.xxvii.html) (NPNF translation, ccel.org)
+
+### John of Damascus (700s), Exact Exposition of the Orthodox Faith 4.13
+
+He gathers the effects into one line, and adds a warning for those who receive without faith.
+
+> Wherefore to those who partake worthily with faith, it is for the remission of sins and for life everlasting and for the safeguarding of soul and body; but to those who partake unworthily without faith, it is for chastisement and punishment
+
+Source: John of Damascus, [*Exact Exposition of the Orthodox Faith* 4.13](https://ccel.org/ccel/schaff/npnf209.iii.iv.iv.xiii.html) (Chapter XIII; the page does not name the book, ccel.org)
 
 ## Question 4
 

@@ -63,7 +63,8 @@ test.describe("The Eucharist post", () => {
   });
 
   // Every source URL the post was published with, unchanged (less Dialogue
-  // with Trypho 41 and Didache 10:3, dropped from Question 3 on 2026-12-22).
+  // with Trypho 41, Didache 10:3 and Clement's Instructor 2.2, dropped from
+  // Question 3 on 2026-12-22), and the four Question 3 sources added that day.
   const SOURCE_URLS = [
     "https://anabaptistworld.org/confession-faith-roundtable-lords-supper/",
     "https://bible.com/bible/1/ACT.2.42,46-47",
@@ -95,7 +96,9 @@ test.describe("The Eucharist post", () => {
     "https://ccel.org/ccel/schaff/npnf207.ii.xxv.html",
     "https://www.christianitytoday.com/?p=20237",
     "https://www.eaglebrookchurch.com/questions-about-communion/",
-    "https://ccel.org/ccel/schaff/anf02.vi.iii.ii.ii.html",
+    "https://ccel.org/ccel/schaff/npnf208.ix.xciv.html",
+    "https://ccel.org/ccel/schaff/npnf205.xi.ii.xxxix.html",
+    "https://ccel.org/ccel/schaff/npnf107.iii.xxvii.html",
     "https://ccel.org/ccel/schaff/anf01.ix.vi.xix.html",
     "https://ccel.org/ccel/schaff/anf01.ix.vii.iii.html",
     "https://ccel.org/ccel/schaff/npnf110.iii.LXXVIII.html",
@@ -135,7 +138,10 @@ test.describe("The Eucharist post", () => {
     "The Holy Spirit is present and does those things which surpass reason",
     "medicine of immortality",
     "from which He bedews our blood",
-    "the holy stream of gladness",
+    "to share frequently in life, is the same thing as to have manifold life",
+    "the immortal Body, by being within that which receives it",
+    "O mystery of piety! O sign of unity! O bond of charity!",
+    "for the safeguarding of soul and body",
     "I who always sin, ought always to have the medicine",
     "a symbolic act of obedience through which believers memorialize",
     "re-presents the presence of the risen Christ",
