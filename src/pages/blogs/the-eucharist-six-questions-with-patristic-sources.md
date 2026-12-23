@@ -194,9 +194,9 @@ He reads "daily bread" as the Eucharist. Receiving it keeps the believer joined 
 
 Source: Cyprian of Carthage, [*On the Lord's Prayer* 18](https://ccel.org/ccel/schaff/anf05.iv.v.iv.html) (Roberts-Donaldson translation, ccel.org)
 
-### Cyprian, Epistle 53
+### Cyprian and the African bishops, Epistle 53
 
-Believers facing persecution are given communion as armour. He says the Eucharist exists to protect those who receive it.
+This letter speaks for a whole synod of African bishops, writing to Cornelius, bishop of Rome. They had restored lapsed Christians to communion only after long penance. With a new persecution coming, they decided to restore all who had repented, so they would be armed for it. The Eucharist, they say, exists to protect those who receive it.
 
 > And, as the Eucharist is appointed for this very purpose that it may be a safeguard to the receivers, it is needful that we may arm those whom we wish to be safe against the adversary with the protection of the Lord’s abundance.
 
