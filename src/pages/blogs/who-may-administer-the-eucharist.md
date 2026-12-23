@@ -94,9 +94,9 @@ Source: Clement of Rome, [*1 Clement* 42](https://ccel.org/ccel/schaff/anf01.ii.
 
 ### Clement of Rome, 1 Clement 44
 
-The apostles appointed the ministers and instructed that approved men should succeed them. Those appointed by them, or afterwards by other eminent men with the consent of the whole Church, who have served blamelessly, are not to be dismissed.
+The apostles appointed ministers and arranged that, when those died, other approved men should succeed them. Those appointed by the apostles, or later by other eminent men with the consent of the whole Church, are not to be removed if they have served blamelessly. CCEL’s note on the last sentence says “fulfilled its duties” is literally “presented the offerings.” Question 1 quotes more of this chapter; part is repeated here for context.
 
-> other approved men should succeed them in their ministry … those appointed by them, or afterwards by other eminent men, with the consent of the whole Church, and who have blamelessly served the flock of Christ in a humble, peaceable, and disinterested spirit, and have for a long time possessed the good opinion of all, cannot be justly dismissed from the ministry.
+> Our apostles also knew, through our Lord Jesus Christ, and there would be strife on account of the office of the episcopate. … they appointed those [ministers] already mentioned, and afterwards gave instructions, that when these should fall asleep, other approved men should succeed them in their ministry. … those appointed by them, or afterwards by other eminent men, with the consent of the whole Church, and who have blamelessly served the flock of Christ in a humble, peaceable, and disinterested spirit, and have for a long time possessed the good opinion of all, cannot be justly dismissed from the ministry. For our sin will not be small, if we eject from the episcopate those who have blamelessly and holily fulfilled its duties.
 
 Source: Clement of Rome, [*1 Clement* 44](https://ccel.org/ccel/schaff/anf01.ii.ii.xliv.html) (chapter XLIV; the page names no translator; footnote markers inside the quote are omitted, ccel.org)
 
