@@ -204,7 +204,7 @@ Source: Cyprian, [*Epistle* 53](https://ccel.org/ccel/schaff/anf05.iv.iv.liii.ht
 
 ### Cyril of Jerusalem (about 350), Catechetical Lecture 22 (Mystagogical 4), section 3
 
-Receiving the body and blood makes the believer one with Christ and a sharer in the divine nature.
+Receiving the body and blood makes the believer one with Christ and a sharer in the divine nature. Question 1 quotes the start of this section; it is repeated here for context.
 
 > Wherefore with full assurance let us partake as of the Body and Blood of Christ: for in the figure of Bread is given to thee His Body, and in the figure of Wine His Blood; that thou by partaking of the Body and Blood of Christ, mayest be made of the same body and the same blood with Him. For thus we come to bear Christ in us, because His Body and Blood are distributed through our members; thus it is that, according to the blessed Peter, we become partakers of the divine nature.
 
