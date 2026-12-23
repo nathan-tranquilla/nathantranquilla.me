@@ -63,7 +63,7 @@ test.describe("The Eucharist post", () => {
   });
 
   // Every source URL the post was published with, unchanged (less Dialogue
-  // with Trypho 41, dropped from Question 3 on 2026-12-22).
+  // with Trypho 41 and Didache 10:3, dropped from Question 3 on 2026-12-22).
   const SOURCE_URLS = [
     "https://anabaptistworld.org/confession-faith-roundtable-lords-supper/",
     "https://bible.com/bible/1/ACT.2.42,46-47",
@@ -72,7 +72,6 @@ test.describe("The Eucharist post", () => {
     "https://ccel.org/ccel/schaff/anf01.viii.ii.lxvi.html",
     "https://ccel.org/ccel/schaff/anf01.v.ii.xx.html",
     "https://ccel.org/ccel/schaff/anf01.v.v.vii.html",
-    "https://ccel.org/ccel/schaff/anf07.viii.iii.x.html",
     "https://ccel.org/ccel/schaff/anf07.viii.iii.xiv.html",
     "https://blogs.efca.org/strands-of-thought/posts/the-ordinances-and-the-efca-what-we-affirm-what-we-deny",
     "https://calvarycch.org/what-we-believe/communion/",

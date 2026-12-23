@@ -21,11 +21,11 @@ const CYRIL = {
 
 // No author: the caption starts with the link.
 const DIDACHE = {
-  name: "Share quote: Didache 10:3",
+  name: "Share quote: Didache 14:1",
   text: [
-    "“but to us Thou didst freely give spiritual food and drink and life eternal through Thy Servant.”",
-    "Didache 10:3",
-    "https://ccel.org/ccel/schaff/anf07.viii.iii.x.html",
+    "“But every Lord’s day do ye gather yourselves together, and break bread, and give thanksgiving after having confessed your transgressions, that your sacrifice may be pure.”",
+    "Didache 14:1",
+    "https://ccel.org/ccel/schaff/anf07.viii.iii.xiv.html",
   ].join("\n"),
 };
 
@@ -338,7 +338,7 @@ test.describe("sending on a touch device", () => {
     expect(shared.map((s) => s.text)).toEqual([DIDACHE.text, CYRIL.text]);
     const events = await shareEvents(page);
     expect(events).toEqual([
-      ["event", "share", { method: "native", content_type: "quote", item_id: "Didache 10:3", quote_version: version(shared[0].text) }],
+      ["event", "share", { method: "native", content_type: "quote", item_id: "Didache 14:1", quote_version: version(shared[0].text) }],
       [
         "event",
         "share",
