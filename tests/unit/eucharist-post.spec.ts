@@ -103,8 +103,22 @@ test.describe("The Eucharist post", () => {
 
   test("keeps every source link it was published with", async ({ page }) => {
     await page.goto(URL);
-    const hrefs = await page.locator(".blog-body a").evaluateAll((els) => els.map((e) => e.getAttribute("href")));
+    // A quote's source link carries a text fragment; the URL before it is the one published.
+    const hrefs = await page
+      .locator(".blog-body a")
+      .evaluateAll((els) => els.map((e) => (e.getAttribute("href") ?? "").split("#:~:")[0]));
     expect(SOURCE_URLS.filter((u) => !hrefs.includes(u))).toEqual([]);
+  });
+
+  // Intent (2026-12-22): tapping a quote's source opens the page at the
+  // quoted passage, highlighted (src/components/ui/TextFragment.res).
+  test("every quote's source link opens the source at the passage", async ({ page }) => {
+    await page.goto(URL);
+    const hrefs = await page
+      .locator(".blog-body figure[data-quote] figcaption a:first-of-type")
+      .evaluateAll((as) => as.map((a) => a.getAttribute("href") ?? ""));
+    expect(hrefs.length).toBeGreaterThan(30);
+    expect(hrefs.filter((h) => !/#:~:text=[^,]+(,[^,]+)?$/.test(h))).toEqual([]);
   });
 
   // One distinctive phrase from each group of excerpts; each must sit inside a block quote.
@@ -311,7 +325,8 @@ test.describe("quote sources", () => {
           // the caption's citation, less the quote's Share control (quote-share.spec.ts)
           const cap = f.querySelector("figcaption")!.cloneNode(true) as Element;
           cap.querySelector("button[data-quote-share]")?.remove();
-          return [cap.textContent!.trim(), f.querySelector("figcaption a")!.getAttribute("href")];
+          // the source URL, less the text fragment that opens it at the passage
+          return [cap.textContent!.trim(), f.querySelector("figcaption a")!.getAttribute("href")!.split("#:~:")[0]];
         })
     );
     expect(caps).toEqual([

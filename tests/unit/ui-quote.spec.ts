@@ -16,7 +16,7 @@ const CMP = '[data-fixture="component"]';
 const CYRIL_TEXT = [
   "“Even of itself the teaching of the Blessed Paul is sufficient to give you a full assurance concerning those Divine Mysteries.”",
   "Cyril of Jerusalem, Catechetical Lecture 22 (Mystagogical 4), section 1",
-  "https://www.catholicculture.org/culture/library/fathers/view.cfm?recnum=2430",
+  "https://www.catholicculture.org/culture/library/fathers/view.cfm?recnum=2430#:~:text=Even%20of%20itself%20the,concerning%20those%20Divine%20Mysteries",
 ].join("\n");
 
 const version = (text: string) => createHash("sha256").update(text, "utf8").digest("hex").slice(0, 8);
@@ -67,6 +67,15 @@ test("the share text and quote_version match, and are the ones a post would buil
     text: CYRIL_TEXT,
     version: version(CYRIL_TEXT),
   });
+});
+
+test("every quote's source link on the fixture page carries a text fragment", async ({ page }) => {
+  await open(page);
+  const hrefs = await page
+    .locator("figure[data-quote] figcaption a:first-of-type")
+    .evaluateAll((as) => as.map((a) => a.getAttribute("href")));
+  expect(hrefs.length).toBeGreaterThan(5);
+  expect(hrefs.filter((h) => !h?.includes("#:~:text="))).toEqual([]);
 });
 
 test("SectionHeading renders the same h2 and h3 as markdown headings, ids included", async ({ page }) => {

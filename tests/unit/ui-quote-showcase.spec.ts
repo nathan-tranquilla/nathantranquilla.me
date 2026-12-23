@@ -12,6 +12,11 @@ test("/ui shows Quote with and without a note, live", async ({ page }) => {
   await expect(figures).toHaveCount(2);
   await expect(figures.nth(0).locator("figcaption")).toContainText(/\(.+\)/);
   await expect(figures.nth(1).locator("figcaption")).not.toContainText("(");
+  // each source link opens the source at the passage, highlighted
+  await expect(figures.nth(1).locator("figcaption a")).toHaveAttribute(
+    "href",
+    "https://bkv.unifr.ch/works/cpg-1753/versions/the-teaching-of-the-twelve-apostles/divisions/11#:~:text=but%20to%20us%20Thou,eternal%20through%20Thy%20Servant"
+  );
   // wired by share.ts: visible, not the hidden no-JS state
   await expect(figures.nth(0).getByRole("button", { name: /^Share quote: / })).toBeVisible();
 });

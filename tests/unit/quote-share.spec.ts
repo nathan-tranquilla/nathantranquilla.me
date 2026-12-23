@@ -15,7 +15,7 @@ const CYRIL = {
   text: [
     "“Even of itself the teaching of the Blessed Paul is sufficient to give you a full assurance concerning those Divine Mysteries, of which having been deemed worthy, ye are become of the same body and blood with Christ. […] Since then He Himself declared and said of the Bread, This is My Body, who shall dare to doubt any longer? And since He has Himself affirmed and said, This is My Blood, who shall ever hesitate, saying, that it is not His blood?”",
     "Cyril of Jerusalem, Catechetical Lecture 22 (Mystagogical 4), section 1",
-    "https://ccel.org/ccel/schaff/npnf207.ii.xxvi.html",
+    "https://ccel.org/ccel/schaff/npnf207.ii.xxvi.html#:~:text=Even%20of%20itself%20the,is%20not%20His%20blood",
   ].join("\n"),
 };
 
@@ -25,7 +25,7 @@ const DIDACHE = {
   text: [
     "“But every Lord’s day do ye gather yourselves together, and break bread, and give thanksgiving after having confessed your transgressions, that your sacrifice may be pure.”",
     "Didache 14:1",
-    "https://ccel.org/ccel/schaff/anf07.viii.iii.xiv.html",
+    "https://ccel.org/ccel/schaff/anf07.viii.iii.xiv.html#:~:text=But%20every%20Lord%E2%80%99s%20day,sacrifice%20may%20be%20pure",
   ].join("\n"),
 };
 
@@ -35,7 +35,7 @@ const AMBROSE = {
   text: [
     "“Moses was holding a rod, he cast it down and it became a serpent. Again, he took hold of the tail of the serpent and it returned to the nature of a rod. […] The streams of Egypt were running with a pure flow of water; of a sudden from the veins of the sources blood began to burst forth, and none could drink of the river. Again, at the prophet’s prayer the blood ceased, and the nature of water returned.”",
     "Ambrose of Milan, On the Mysteries 9.51",
-    "https://ccel.org/ccel/schaff/npnf210.iv.v.x.html",
+    "https://ccel.org/ccel/schaff/npnf210.iv.v.x.html#:~:text=Moses%20was%20holding%20a,nature%20of%20water%20returned",
   ].join("\n"),
 };
 
@@ -363,7 +363,7 @@ test("without JavaScript no Share control shows, and the citation link remains",
   await expect(page.locator(".blog-body figcaption button:visible")).toHaveCount(0);
   await expect(page.locator(".blog-body figcaption").getByRole("button")).toHaveCount(0);
   await expect(
-    page.locator(".blog-body figcaption a[href='https://ccel.org/ccel/schaff/npnf207.ii.xxvi.html']").first()
+    page.locator(".blog-body figcaption a[href^='https://ccel.org/ccel/schaff/npnf207.ii.xxvi.html#:~:text=']").first()
   ).toBeVisible();
   await context.close();
 });

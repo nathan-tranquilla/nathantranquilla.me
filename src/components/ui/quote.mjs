@@ -26,11 +26,20 @@
 //           closes with quotation marks of its own)
 //   line 2  the citation: the caption's text less the balanced
 //           "(translation, host)" parenthetical that closes it
-//   line 3  the first link's href, unchanged
+//   line 3  the first link's href, with the text fragment quoteFigure adds
+//
+// That first link is the quote's source, and quoteFigure adds a text
+// fragment to it (src/components/ui/TextFragment.res): #:~:text= the first
+// and last words of the quote, so the source page opens scrolled to the
+// passage with it highlighted. A browser without text fragments opens the
+// page as before. Where the page's text differs from the quote, the author
+// writes the href with a `#` of their own, which is left as written: their
+// own #:~:text=start,end, or a bare trailing `#` to switch it off.
 // data-quote-version is the first 8 hex chars of SHA-256 of those exact
 // bytes, sent to analytics in place of the words themselves.
 import { createHash } from "node:crypto";
 import { fromHtml } from "hast-util-from-html";
+import { fragment } from "./TextFragment.res.mjs";
 
 // A component's rendered slot as a hast fragment, for Quote.astro and
 // SectionHeading.astro. Under `astro dev` Astro marks slotted elements with
@@ -95,9 +104,17 @@ export const firstHref = (node) => {
 
 const BROUGHT_MARKS = /^["“][^]*["”]$/;
 
+// The blockquote's paragraphs as one line of text, as written.
+const wordsOf = (blockquote) =>
+  blockquote.children
+    .filter((c) => isElement(c, "p"))
+    .map(textOf)
+    .join(" ")
+    .replace(/\s+/g, " ")
+    .trim();
+
 export const quoteOf = (blockquote) => {
-  const paragraphs = blockquote.children.filter((c) => isElement(c, "p"));
-  const words = paragraphs.map(textOf).join(" ").replace(/\s+/g, " ").trim();
+  const words = wordsOf(blockquote);
   // A quote that already opens and closes with quotation marks is sent as is.
   if (BROUGHT_MARKS.test(words)) return words;
   return `“${words}”`;
@@ -151,14 +168,35 @@ export const shareButton = (blockquote, caption) => {
   ];
 };
 
+// The caption with the text fragment added to its first link, the quote's
+// source, so the page opens at the passage. A link whose href already has a
+// `#` is the author's override and stays as written.
+const withFragment = (caption, frag) => {
+  let done = false;
+  const visit = (node) => {
+    if (done) return node;
+    if (isElement(node, "a") && node.properties?.href) {
+      done = true;
+      const href = String(node.properties.href);
+      return href.includes("#") || !frag ? node : { ...node, properties: { ...node.properties, href: href + frag } };
+    }
+    return node.children ? { ...node, children: node.children.map(visit) } : node;
+  };
+  return caption.map(visit);
+};
+
 // The figure: the blockquote as given, then a caption of the citation
-// (already without any "Source:" label) and its Share button.
-export const quoteFigure = (blockquote, caption) => ({
-  type: "element",
-  tagName: "figure",
-  properties: { dataQuote: "" },
-  children: [
-    blockquote,
-    { type: "element", tagName: "figcaption", properties: {}, children: [...caption, ...shareButton(blockquote, caption)] },
-  ],
-});
+// (already without any "Source:" label) and its Share button. The fragment
+// goes on before the button is built, so Share sends the same URL.
+export const quoteFigure = (blockquote, givenCaption) => {
+  const caption = withFragment(givenCaption, fragment(wordsOf(blockquote)));
+  return {
+    type: "element",
+    tagName: "figure",
+    properties: { dataQuote: "" },
+    children: [
+      blockquote,
+      { type: "element", tagName: "figcaption", properties: {}, children: [...caption, ...shareButton(blockquote, caption)] },
+    ],
+  };
+};
