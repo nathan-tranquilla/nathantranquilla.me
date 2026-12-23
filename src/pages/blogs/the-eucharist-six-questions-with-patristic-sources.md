@@ -212,9 +212,9 @@ Source: Cyril of Jerusalem, [*Catechetical Lecture* 22 (Mystagogical 4), section
 
 ### Basil the Great (about 372), Letter 93
 
-Daily communion is good because Christ promised eternal life to whoever eats his flesh. To share in it often is to have life many times over.
+Daily communion is good because Christ promised eternal life to whoever eats his flesh. To share in it often is to have life many times over. "Communicate" here means to receive communion: the rest of the letter is about receiving it, including keeping it at home when no priest is present.
 
-> It is good and beneficial to communicate every day, and to partake of the holy body and blood of Christ. For He distinctly says, “He that eateth my flesh and drinketh my blood hath eternal life.” And who doubts that to share frequently in life, is the same thing as to have manifold life.
+> It is good and beneficial to communicate every day, and to partake of the holy body and blood of Christ. For He distinctly says, “He that eateth my flesh and drinketh my blood hath eternal life.” And who doubts that to share frequently in life, is the same thing as to have manifold life. I, indeed, communicate four times a week, on the Lord’s day, on Wednesday, on Friday, and on the Sabbath, and on the other days if there is a commemoration of any Saint.
 
 Source: Basil the Great, [*Letter* 93](https://ccel.org/ccel/schaff/npnf208.ix.xciv.html) (NPNF translation, ccel.org)
 

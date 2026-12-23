@@ -268,7 +268,7 @@ test.describe("sending", () => {
       "Share quote: Basil the Great, Letter 93",
       (line: string) => {
         expect(line).toMatch(/^“It is good/);
-        expect(line).toMatch(/manifold life\.”$/);
+        expect(line).toMatch(/commemoration of any Saint\.”$/);
       },
     ],
   ] as const) {
