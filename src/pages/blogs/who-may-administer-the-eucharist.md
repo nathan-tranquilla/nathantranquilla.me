@@ -124,7 +124,7 @@ Source: Cyprian of Carthage, [*Epistle* 67](https://ccel.org/ccel/schaff/anf05.i
 
 The province’s bishops appoint, or at least three of them with the others assenting by letter, and the metropolitan ratifies.
 
-> It is by all means proper that a bishop should be appointed by all the bishops in the province
+> It is by all means proper that a bishop should be appointed by all the bishops in the province; but should this be difficult, either on account of urgent necessity or because of distance, three at least should meet together, and the suffrages of the absent [bishops] also being given and communicated in writing, then the ordination should take place. But in every province the ratification of what is done should be left to the Metropolitan.
 
 Source: Council of Nicaea, [*Canon* 4](https://ccel.org/ccel/schaff/npnf214.vii.vi.v.html) (NPNF translation, ccel.org)
 
