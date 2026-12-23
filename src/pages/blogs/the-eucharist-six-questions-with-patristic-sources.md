@@ -182,14 +182,6 @@ The shared bread is the medicine of immortality and a remedy against death.
 
 Source: Ignatius of Antioch, [*Ephesians* 20](https://ccel.org/ccel/schaff/anf01.v.ii.xx.html) (Roberts-Donaldson translation, ccel.org)
 
-### Justin Martyr (about 155), Dialogue with Trypho 41
-
-The Eucharist is kept in remembrance of Christ's suffering for those purified from iniquity. This ties communion to cleansing, but it does not say communion itself forgives.
-
-> "was a type of the bread of the Eucharist, the celebration of which our Lord Jesus Christ prescribed" and "in remembrance of the suffering which He endured on behalf of those who are purified in soul from all iniquity."
-
-Source: Justin Martyr, [*Dialogue with Trypho* 41](https://ccel.org/ccel/schaff/anf01.viii.iv.xli.html) (the page does not name a translator, ccel.org)
-
 ### Irenaeus (about 180), Against Heresies 5.2.2 to 5.2.3
 
 The Eucharist nourishes the body, and the nourished flesh is raised.

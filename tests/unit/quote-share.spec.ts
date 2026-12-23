@@ -252,15 +252,16 @@ test.describe("sending", () => {
     expect(JSON.stringify(events)).not.toMatch(/Blessed Paul|Divine Mysteries|npnf207/);
   });
 
-  // A quote that already opens and closes with quotation marks (Justin,
-  // Dialogue 41) is sent as it is, not wrapped again; one with marks only
-  // inside (Clement, The Instructor 2.2) is still wrapped.
+  // A quote with no marks of its own (Ignatius, Ephesians 20) is wrapped in
+  // curly quotes, and so is one with marks only inside (Clement, The
+  // Instructor 2.2). One that already opens and closes with marks is sent as
+  // it is; no post has one now, so that case is in quote-builder.spec.ts.
   for (const [name, check] of [
     [
-      "Share quote: Justin Martyr, Dialogue with Trypho 41",
+      "Share quote: Ignatius of Antioch, Ephesians 20",
       (line: string) => {
-        expect(line).toMatch(/^[“"]was a type/);
-        expect(line).toMatch(/iniquity\.[”"]$/);
+        expect(line).toMatch(/^“breaking one/);
+        expect(line).toMatch(/Jesus Christ\.”$/);
       },
     ],
     [
@@ -271,7 +272,7 @@ test.describe("sending", () => {
       },
     ],
   ] as const) {
-    test(`wraps the quote in marks only when it brings none of its own: ${name}`, async ({ page }) => {
+    test(`wraps the quote in curly marks when it brings none of its own: ${name}`, async ({ page }) => {
       await stub(page, "none");
       await open(page);
       await quoteButton(page, name).click();
