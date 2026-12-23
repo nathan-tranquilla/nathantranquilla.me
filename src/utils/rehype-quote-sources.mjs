@@ -10,7 +10,10 @@
 //
 // The author is optional; the link is required (Share sends its URL); the
 // closing parenthetical shows on the page and is left out of the shared
-// citation. A hand-built page uses src/components/ui/Quote.astro instead;
+// citation. The link gets a text fragment, so the source opens scrolled to
+// the quote, highlighted; where the page's words differ, write your own
+// `#:~:text=start,end` on it, or end it with a bare `#` to switch it off
+// (`rake sources` checks them all against the live pages). A hand-built page uses src/components/ui/Quote.astro instead;
 // the guide on /ui shows both.
 //
 // The figure itself (caption, Share button, share text, quote_version) is

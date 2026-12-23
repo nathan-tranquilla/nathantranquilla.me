@@ -44,6 +44,7 @@ let toolTask = (tool, args) =>
     | Some("show-trace" | "show-report") => None
     | Some("install") => Some("rake browsers")
     | _ if args->Array.some(a => a->String.includes("playwright.smoke.config")) => Some("rake smoke")
+    | _ if args->Array.some(a => a->String.includes("playwright.sources.config")) => Some("rake sources")
     | _ => Some(testTask)
     }
   | "astro" =>

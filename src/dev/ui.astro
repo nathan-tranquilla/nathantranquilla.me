@@ -238,6 +238,12 @@ const surfaces = [
           <ul class="mb-4 list-disc pl-5">
             <li>The author is optional (an anonymous work starts with the link). The link is required: Share sends its URL.</li>
             <li>The closing parenthetical (translation, host) shows on the page and is left out of the shared citation.</li>
+            <li>
+              The link opens the source scrolled to the quote, highlighted: a text fragment (<code>#:~:text=</code>) of the
+              quote's first and last words is added at build time. Where the page's words differ, write your own
+              <code>#:~:text=start,end</code> on the link, or end it with a bare # to switch it off; <code>rake sources</code>
+              checks every one against the live page.
+            </li>
             <li>Every ## and ### heading in a post becomes a section link by itself.</li>
           </ul>
           <p class="mb-2">On a hand-built page, use the components; the markup, look and Share behaviour are the same.</p>

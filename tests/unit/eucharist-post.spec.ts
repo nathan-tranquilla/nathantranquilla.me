@@ -64,7 +64,8 @@ test.describe("The Eucharist post", () => {
 
   // Every source URL the post was published with, unchanged (less Dialogue
   // with Trypho 41, Didache 10:3 and Clement's Instructor 2.2, dropped from
-  // Question 3 on 2026-12-22), and the four Question 3 sources added that day.
+  // Question 3 on 2026-12-22), and the Question 3 sources added that day (Ambrose's De Sacramentis now
+  // from the 1919 Thompson scan).
   const SOURCE_URLS = [
     "https://anabaptistworld.org/confession-faith-roundtable-lords-supper/",
     "https://bible.com/bible/1/ACT.2.42,46-47",
@@ -88,7 +89,9 @@ test.describe("The Eucharist post", () => {
     "https://plymouthbrethren.org/node/12072",
     "https://reformedworship.org/resource/lords-supper-how-often",
     "https://web.archive.org/web/20190922183139/https://sb-web.s3-us-west-1.amazonaws.com/saddleback.com/connect/smallgroups/downloads/Celebrating+The+Lord_s+Supper+in+your+Small+Group.pdf",
-    "https://updatedworks.com/ambrose-of-milan/de-sacramentis/",
+    "https://archive.org/details/stambroseonmyste00ambr/page/116/mode/1up",
+    "https://ccel.org/ccel/schaff/anf05.iv.v.iv.html",
+    "https://ccel.org/ccel/schaff/anf05.iv.iv.liii.html",
     "https://wordandway.org/2012/09/21/closed-communion-not-in-most-southern-baptist-churches/",
     "https://www.bible.com/bible/1/act.20.7",
     "https://www.biblestudytools.com/concordances/treasury-of-scripture-knowledge/acts-2-46.html",
@@ -109,7 +112,7 @@ test.describe("The Eucharist post", () => {
     // A quote's source link carries a text fragment; the URL before it is the one published.
     const hrefs = await page
       .locator(".blog-body a")
-      .evaluateAll((els) => els.map((e) => (e.getAttribute("href") ?? "").split("#:~:")[0]));
+      .evaluateAll((els) => els.map((e) => (e.getAttribute("href") ?? "").replace(/#(:~:.*)?$/, "")));
     expect(SOURCE_URLS.filter((u) => !hrefs.includes(u))).toEqual([]);
   });
 
@@ -121,7 +124,15 @@ test.describe("The Eucharist post", () => {
       .locator(".blog-body figure[data-quote] figcaption a:first-of-type")
       .evaluateAll((as) => as.map((a) => a.getAttribute("href") ?? ""));
     expect(hrefs.length).toBeGreaterThan(30);
-    expect(hrefs.filter((h) => !/#:~:text=[^,]+(,[^,]+)?$/.test(h))).toEqual([]);
+    // Switched off with a bare `#` where `rake sources` cannot read the page:
+    // PDFs, a page scan, and bible.com, which refuses automated requests.
+    expect(hrefs.filter((h) => !/#:~:text=[^,]+(,[^,]+)?$/.test(h))).toEqual([
+      "https://archive.org/details/stambroseonmyste00ambr/page/116/mode/1up#",
+      "https://men.ag.org/-/media/Men/DiscipleshipResources/16-Fundamental-Truths-revised/6-Ordances-of-the-Church---revised.pdf#",
+      "https://web.archive.org/web/20190922183139/https://sb-web.s3-us-west-1.amazonaws.com/saddleback.com/connect/smallgroups/downloads/Celebrating+The+Lord_s+Supper+in+your+Small+Group.pdf#",
+      "https://bible.com/bible/1/ACT.2.42,46-47#",
+      "https://www.bible.com/bible/1/act.20.7#",
+    ]);
   });
 
   // One distinctive phrase from each group of excerpts; each must sit inside a block quote.
@@ -142,7 +153,9 @@ test.describe("The Eucharist post", () => {
     "the immortal Body, by being within that which receives it",
     "O mystery of piety! O sign of unity! O bond of charity!",
     "for the safeguarding of soul and body",
-    "I who always sin, ought always to have the medicine",
+    "I, who am always sinning, ought always to have a remedy",
+    "be separated from Christ's body",
+    "that it may be a safeguard to the receivers",
     "a symbolic act of obedience through which believers memorialize",
     "re-presents the presence of the risen Christ",
     "Christ is spiritually, but not physically present",
@@ -332,7 +345,7 @@ test.describe("quote sources", () => {
           const cap = f.querySelector("figcaption")!.cloneNode(true) as Element;
           cap.querySelector("button[data-quote-share]")?.remove();
           // the source URL, less the text fragment that opens it at the passage
-          return [cap.textContent!.trim(), f.querySelector("figcaption a")!.getAttribute("href")!.split("#:~:")[0]];
+          return [cap.textContent!.trim(), f.querySelector("figcaption a")!.getAttribute("href")!.replace(/#(:~:.*)?$/, "")];
         })
     );
     expect(caps).toEqual([

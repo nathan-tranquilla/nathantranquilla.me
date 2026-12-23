@@ -15,7 +15,7 @@ const CYRIL = {
   text: [
     "“Even of itself the teaching of the Blessed Paul is sufficient to give you a full assurance concerning those Divine Mysteries, of which having been deemed worthy, ye are become of the same body and blood with Christ. […] Since then He Himself declared and said of the Bread, This is My Body, who shall dare to doubt any longer? And since He has Himself affirmed and said, This is My Blood, who shall ever hesitate, saying, that it is not His blood?”",
     "Cyril of Jerusalem, Catechetical Lecture 22 (Mystagogical 4), section 1",
-    "https://ccel.org/ccel/schaff/npnf207.ii.xxvi.html#:~:text=Even%20of%20itself%20the,is%20not%20His%20blood",
+    "https://ccel.org/ccel/schaff/npnf207.ii.xxvi.html#:~:text=the%20teaching%20of%20the,is%20not%20His%20blood",
   ].join("\n"),
 };
 
@@ -25,7 +25,7 @@ const DIDACHE = {
   text: [
     "“But every Lord’s day do ye gather yourselves together, and break bread, and give thanksgiving after having confessed your transgressions, that your sacrifice may be pure.”",
     "Didache 14:1",
-    "https://ccel.org/ccel/schaff/anf07.viii.iii.xiv.html#:~:text=But%20every%20Lord%E2%80%99s%20day,sacrifice%20may%20be%20pure",
+    "https://ccel.org/ccel/schaff/anf07.viii.iii.xiv.html#:~:text=But%20every%20Lord%E2%80%99s,sacrifice%20may%20be%20pure",
   ].join("\n"),
 };
 

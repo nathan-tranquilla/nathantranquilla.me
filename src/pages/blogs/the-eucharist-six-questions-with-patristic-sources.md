@@ -76,7 +76,7 @@ He tells the newly baptized to trust Christ's words over taste and sight. He beg
 
 > Even of itself the teaching of the Blessed Paul is sufficient to give you a full assurance concerning those Divine Mysteries, of which having been deemed worthy, ye are become of the same body and blood with Christ. […] Since then He Himself declared and said of the Bread, This is My Body, who shall dare to doubt any longer? And since He has Himself affirmed and said, This is My Blood, who shall ever hesitate, saying, that it is not His blood?
 
-Source: Cyril of Jerusalem, [*Catechetical Lecture* 22 (Mystagogical 4), section 1](https://ccel.org/ccel/schaff/npnf207.ii.xxvi.html) (NPNF translation, ccel.org)
+Source: Cyril of Jerusalem, [*Catechetical Lecture* 22 (Mystagogical 4), section 1](https://ccel.org/ccel/schaff/npnf207.ii.xxvi.html#:~:text=the%20teaching%20of%20the,is%20not%20His%20blood) (NPNF translation, ccel.org)
 
 Then he points to Cana. If Christ could turn water into wine, he can turn wine into his blood.
 
@@ -118,7 +118,7 @@ Cyril warns that the holy ointment is not just ointment. He compares it to the E
 
 > But beware of supposing this to be plain ointment. For as the Bread of the Eucharist, after the invocation of the Holy Ghost, is mere bread no longer, but the Body of Christ, so also this holy ointment is no more simple ointment, nor (so to say) common, after invocation, but it is Christ's gift of grace, and, by the advent of the Holy Ghost, is made fit to impart His Divine Nature.
 
-Source: Cyril of Jerusalem, [*Catechetical Lecture* 21 (Mystagogical 3), section 3](https://ccel.org/ccel/schaff/npnf207.ii.xxv.html) (NPNF translation, ccel.org)
+Source: Cyril of Jerusalem, [*Catechetical Lecture* 21 (Mystagogical 3), section 3](https://ccel.org/ccel/schaff/npnf207.ii.xxv.html#:~:text=But%20beware%20of%20supposing,to%20impart%20His%20Divine) (NPNF translation, ccel.org)
 
 ### Ambrose of Milan (about 380s), On the Mysteries 9, sections 51 to 54
 
@@ -304,7 +304,7 @@ An AG discipleship handout calls communion a commemoration.
 
 > commemorates what Jesus Christ did on the cross for us.
 
-Source: Assemblies of God, [*The Ordinances of the Church*](https://men.ag.org/-/media/Men/DiscipleshipResources/16-Fundamental-Truths-revised/6-Ordances-of-the-Church---revised.pdf) (men.ag.org)
+Source: Assemblies of God, [*The Ordinances of the Church*](https://men.ag.org/-/media/Men/DiscipleshipResources/16-Fundamental-Truths-revised/6-Ordances-of-the-Church---revised.pdf#) (men.ag.org)
 
 ### Mennonites (a mixed case)
 
@@ -324,7 +324,7 @@ Its small-group guide treats the elements as simple symbols to remind people of 
 
 > We just observe the elements…the bread and the juice.
 
-Source: Saddleback Church, [*Celebrating the Lord's Supper*](https://web.archive.org/web/20190922183139/https://sb-web.s3-us-west-1.amazonaws.com/saddleback.com/connect/smallgroups/downloads/Celebrating+The+Lord_s+Supper+in+your+Small+Group.pdf) (archived copy, 2019, web.archive.org)
+Source: Saddleback Church, [*Celebrating the Lord's Supper*](https://web.archive.org/web/20190922183139/https://sb-web.s3-us-west-1.amazonaws.com/saddleback.com/connect/smallgroups/downloads/Celebrating+The+Lord_s+Supper+in+your+Small+Group.pdf#) (archived copy, 2019, web.archive.org)
 
 ### Calvary Chapel Chino Hills
 
@@ -362,7 +362,7 @@ The first believers kept the breaking of bread alongside the apostles' teaching,
 
 > And they continued stedfastly in the apostles' doctrine and fellowship, and in breaking of bread, and in prayers.
 
-Source: Luke, [Acts 2:42](https://bible.com/bible/1/ACT.2.42,46-47) (KJV translation, bible.com)
+Source: Luke, [Acts 2:42](https://bible.com/bible/1/ACT.2.42,46-47#) (KJV translation, bible.com)
 
 > And they, continuing daily with one accord in the temple, and breaking bread from house to house, did eat their meat with gladness and singleness of heart.
 
@@ -374,7 +374,7 @@ At Troas the disciples gathered on the first day of the week to break bread, and
 
 > And upon the first day of the week, when the disciples came together to break bread, Paul preached unto them, ready to depart on the morrow; and continued his speech until midnight.
 
-Source: Luke, [Acts 20:7](https://www.bible.com/bible/1/act.20.7) (KJV translation, bible.com)
+Source: Luke, [Acts 20:7](https://www.bible.com/bible/1/act.20.7#) (KJV translation, bible.com)
 
 ### Didache 14:1 (first or early second century; the date is debated)
 
@@ -382,7 +382,7 @@ Every Lord's Day the community is to gather, break bread, and give thanks, after
 
 > But every Lord's day do ye gather yourselves together, and break bread, and give thanksgiving after having confessed your transgressions, that your sacrifice may be pure.
 
-Source: [*Didache* 14:1](https://ccel.org/ccel/schaff/anf07.viii.iii.xiv.html) (the page does not name a translator, ccel.org)
+Source: [*Didache* 14:1](https://ccel.org/ccel/schaff/anf07.viii.iii.xiv.html#:~:text=But%20every%20Lord%E2%80%99s,sacrifice%20may%20be%20pure) (the page does not name a translator, ccel.org)
 
 ### Justin Martyr (about 155), First Apology 67
 

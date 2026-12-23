@@ -64,6 +64,19 @@ task :test => [:browsers, :compile, DIST] do |_t, args|
   sh(*playwright_test_command(args.extras))
 end
 
+# The live check of quote sources: every source link's text fragment, looked
+# for in the source page it points to. It fetches every source, so it runs
+# only when asked, from its own config; rake test (and so rake ship) leaves
+# tests/sources out. It reads the built posts in dist/.
+def sources_command(args)
+  ["pnpm", "exec", "playwright", "test", "--config", "playwright.sources.config.ts", *args]
+end
+
+desc "Check every quote's source link finds its passage on the live source page (rake \"sources[--reporter=line]\")"
+task :sources => [:browsers, :compile, DIST] do |_t, args|
+  sh(*sources_command(args.extras))
+end
+
 task :clean do 
   sh "rm -rf node_modules"
 end

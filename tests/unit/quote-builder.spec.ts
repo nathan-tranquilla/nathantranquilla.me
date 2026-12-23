@@ -53,8 +53,9 @@ test("quoteFigure adds the text fragment to the first source link, and the share
 test("quoteFigure leaves a source link that already has a # as written", () => {
   const own = "https://ccel.org/x.html#:~:text=medicine%20of%20immortality";
   expect(figureFor(own)).toEqual({ hrefs: [own, "https://ccel.org/"], url: own });
+  // The bare `#` is only a switch: the link keeps it, the share text drops it.
   expect(figureFor("https://ccel.org/x.html#")).toEqual({
     hrefs: ["https://ccel.org/x.html#", "https://ccel.org/"],
-    url: "https://ccel.org/x.html#",
+    url: "https://ccel.org/x.html",
   });
 });

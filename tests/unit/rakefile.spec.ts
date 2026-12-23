@@ -178,6 +178,7 @@ test("every task declares what it needs first", () => {
     browsers: ["install"],
     dev: ["compile"],
     smoke: ["browsers"],
+    sources: ["browsers", "compile", "dist/index.html"],
     fetch_analytics: ["compile"],
     build: ["compile", "fetch_analytics"],
     traffic: ["compile"],
@@ -196,7 +197,7 @@ test("rake -T lists the tasks people run", () => {
   const r = spawnSync("rake", ["-T"], { cwd: ROOT, encoding: "utf8" });
   const listed = [...r.stdout.matchAll(/^rake (\w+)/gm)].map((m) => m[1]);
   for (const t of ["setup", "install", "compile", "browsers", "dev", "test", "smoke", "build", "fetch_analytics",
-    "ship", "traffic", "analytics_report", "favicons", "silhouette"]) {
+    "ship", "traffic", "analytics_report", "favicons", "silhouette", "sources"]) {
     expect(listed, t).toContain(t);
   }
 });
@@ -247,4 +248,20 @@ test("package.json has no scripts", () => {
   const pkg = JSON.parse(fs.readFileSync(path.join(ROOT, "package.json"), "utf8"));
   expect(pkg).not.toHaveProperty("scripts");
   expect(Object.keys(pkg.dependencies).length).toBeGreaterThan(0);
+});
+
+// The live check of quote sources fetches every source page, so it runs only
+// when asked (rake sources), from its own config, never in rake test (and so
+// never in rake ship, which runs rake test).
+test.describe("rake sources: the live quote-source check, kept out of the suite", () => {
+  test("runs Playwright on the sources config, passing a spec and flags through", () => {
+    expect(ruby(`sources_command([])`)).toEqual(["pnpm", "exec", "playwright", "test", "--config", "playwright.sources.config.ts"]);
+    expect(ruby(`sources_command(["--reporter=line"])`).slice(-1)).toEqual(["--reporter=line"]);
+  });
+  test("the suite's config ignores tests/sources, and the sources config runs only it", async () => {
+    const suite = (await import("../../playwright.config.ts")).default;
+    expect([suite.testIgnore].flat()).toContain("**/sources/**");
+    const sources = (await import("../../playwright.sources.config.ts")).default;
+    expect(sources.testDir).toBe("./tests/sources");
+  });
 });

@@ -98,7 +98,7 @@ Paul left Titus in Crete to ordain elders in each city.
 
 > and ordain elders in every city, as I had appointed thee
 
-Source: Paul, [Titus 1:5](https://bible.com/sn/bible/1/TIT.1.5) (KJV translation, bible.com)
+Source: Paul, [Titus 1:5](https://bible.com/sn/bible/1/TIT.1.5#) (KJV translation, bible.com)
 
 ### Clement of Rome (about 96), 1 Clement 42
 
@@ -134,7 +134,7 @@ The people choose him. Once he is named, he assembles on a Sunday with the peopl
 
 > Let the bishop be ordained after he has been chosen by all the people. When he has been named and shall please all, let him, with the presbytery and such bishops as may be present, assemble with the people on a Sunday. While all give their consent, the bishops shall lay their hands upon him, and the presbytery shall stand by in silence. All indeed shall keep silent, praying in their heart for the descent of the Spirit. Then one of the bishops who are present shall, at the request of all, lay his hand on him who is ordained bishop, and shall pray as follows, saying:
 
-Source: Hippolytus (attributed), [*Apostolic Tradition* 2](https://gutenberg.org/cache/epub/61614/pg61614-images.html) (Easton translation, 1934, a modern reconstruction; verse numbers omitted; the prayer that follows is not quoted, gutenberg.org)
+Source: Hippolytus (attributed), [*Apostolic Tradition* 2](https://gutenberg.org/cache/epub/61614/pg61614-images.html#:~:text=the%20bishop%20be%20ordained,pray%20as%20follows%2C%20saying) (Easton translation, 1934, a modern reconstruction; verse numbers omitted; the prayer that follows is not quoted, gutenberg.org)
 
 ### Cyprian of Carthage (about 254), Epistle 67
 

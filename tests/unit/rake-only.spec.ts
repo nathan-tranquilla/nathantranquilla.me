@@ -38,6 +38,7 @@ const BLOCKED: [string, string][] = [
   ["node_modules/.bin/playwright test", "rake test"],
   ["pnpm exec playwright test --config playwright.smoke.config.ts", "rake smoke"],
   ["pnpm test:smoke", "rake smoke"],
+  ["pnpm exec playwright test --config playwright.sources.config.ts", "rake sources"],
   ["npx playwright install chromium", "rake browsers"],
   ["pnpm astro dev --port 4321", "rake dev"],
   ["pnpm dev", "rake dev"],

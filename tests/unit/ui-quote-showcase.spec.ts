@@ -37,4 +37,8 @@ test("/ui has a guide to writing a quote and its source in a post", async ({ pag
   await expect(guide).toContainText("quoteSources");
   await expect(guide).toContainText("<Quote author=");
   await expect(guide).toContainText("<SectionHeading level={2}>");
+  // the source link's highlight, and how to override it or switch it off
+  await expect(guide).toContainText("#:~:text=");
+  await expect(guide).toContainText("bare #");
+  await expect(guide).toContainText("rake sources");
 });

@@ -27,6 +27,7 @@
 //   line 2  the citation: the caption's text less the balanced
 //           "(translation, host)" parenthetical that closes it
 //   line 3  the first link's href, with the text fragment quoteFigure adds
+//           (less a bare trailing `#`, which only switches the fragment off)
 //
 // That first link is the quote's source, and quoteFigure adds a text
 // fragment to it (src/components/ui/TextFragment.res): #:~:text= the first
@@ -145,7 +146,8 @@ export const shareIcon = () => ({
 // citation text or no link to send.
 export const shareButton = (blockquote, caption) => {
   const citation = citationOf(caption);
-  const url = firstHref({ children: caption });
+  // A bare trailing `#` only switches the fragment off; it is not sent.
+  const url = firstHref({ children: caption })?.replace(/#$/, "");
   if (!citation || !url) return [];
   const text = `${quoteOf(blockquote)}\n${citation}\n${url}`;
   return [
