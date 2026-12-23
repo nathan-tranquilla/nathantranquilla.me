@@ -6,7 +6,11 @@ test.describe("The Eucharist post", () => {
   test("renders the summary and all six questions", async ({ page }) => {
     await page.goto(URL);
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(
-      "The Eucharist: Six Questions With Patristic Sources"
+      "What the Early Church Fathers Believed About the Eucharist"
+    );
+    await expect(page.locator('meta[name="description"]')).toHaveAttribute(
+      "content",
+      "The early Church Fathers on the Eucharist: the real presence, the consecration, and what communion gives, quoted and linked from Paul to John of Damascus."
     );
     // The heading's own words. Each heading is a section link; its "#" is
     // drawn by CSS, so it is not part of the text.

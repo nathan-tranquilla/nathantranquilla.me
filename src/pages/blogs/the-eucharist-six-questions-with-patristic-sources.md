@@ -1,8 +1,8 @@
 ---
 layout: ../../layouts/Blog.astro
-title: "The Eucharist: Six Questions With Patristic Sources"
+title: "What the Early Church Fathers Believed About the Eucharist"
 hash: "j461h1"
-description: "What the early Church Fathers believed about the Lord's table, from Paul to about AD 350, and how churches today compare, with a linked source for every claim."
+description: "The early Church Fathers on the Eucharist: the real presence, the consecration, and what communion gives, quoted and linked from Paul to John of Damascus."
 author: Nathan Tranquilla
 tags: ["Theology"]
 externalLinksInNewTab: true

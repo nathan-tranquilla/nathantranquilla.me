@@ -76,7 +76,7 @@ I also began to learn about the councils. One example is Mary being called the m
 
 The point of all this is that there was so much in the Church's tradition that you can't necessarily find written in the Bible itself, and yet it made a ton of sense. A question started coming up in my mind: could Scripture alone be leaving something behind?
 
-The Lord's table is an example. In much of Protestantism, it is only symbolic, perhaps spiritual, but it is most definitely not the actual body and blood of Christ. Yet the early Church put tremendous significance on the Lord's table, which is why it was so central. I have written about it in [The Eucharist: Six Questions With Patristic Sources](/blogs/the-eucharist-six-questions-with-patristic-sources/). So why had so much of Protestantism abandoned it? It's a question I will answer in [the diagnosis](#the-diagnosis).
+The Lord's table is an example. In much of Protestantism, it is only symbolic, perhaps spiritual, but it is most definitely not the actual body and blood of Christ. Yet the early Church put tremendous significance on the Lord's table, which is why it was so central. I have written about it in [What the Early Church Fathers Believed About the Eucharist](/blogs/the-eucharist-six-questions-with-patristic-sources/). So why had so much of Protestantism abandoned it? It's a question I will answer in [the diagnosis](#the-diagnosis).
 
 ## My First Orthodox Liturgy
 
@@ -98,7 +98,7 @@ I can see this fracturing ending one of two ways. One is everyone doing what is 
 
 ## Where I Am Today
 
-I have only been going a few months. In that time, those close to me have challenged me on it. That has caused me to dig deep. I started digging into the early Church Fathers to see if there was any clarity. That digging became my first two theology posts: [The Eucharist: Six Questions With Patristic Sources](/blogs/the-eucharist-six-questions-with-patristic-sources/) and [Who May Administer the Eucharist?](/blogs/who-may-administer-the-eucharist/).
+I have only been going a few months. In that time, those close to me have challenged me on it. That has caused me to dig deep. I started digging into the early Church Fathers to see if there was any clarity. That digging became my first two theology posts: [What the Early Church Fathers Believed About the Eucharist](/blogs/the-eucharist-six-questions-with-patristic-sources/) and [Who May Administer the Eucharist?](/blogs/who-may-administer-the-eucharist/).
 
 What I came to realize is that I must connect myself back into the living Church. I found myself settling in Orthodoxy. Right now I am still pursuing membership there. It is a process that involves becoming a catechumen and finally being baptized into the Church. I am not a catechumen yet. I have expressed my intent, and it is up to the Church at this point, so I am in the queue, essentially.
 
