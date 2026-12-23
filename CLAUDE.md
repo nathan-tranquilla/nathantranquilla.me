@@ -37,7 +37,7 @@ invisible button or a font that quietly falls back.
 ### 2. Intent-driven
 
 **Capture Intent first, and gate it, before writing anything.** See
-`.claude/skills/intent-driven/SKILL.md` for the full method. In short:
+the user-level `intent-driven-development` skill (`~/.claude/skills/`) for the full method. In short:
 
 ```
 Intent (gate) → Plan (gate) → [ Tasks → Tests(red) → Code(green) ] → Verify against Intent
@@ -59,6 +59,19 @@ scaffolding. Tests and code are projections of the Intent.
 - **Shipped intent goes in the commit body.** Commit messages travel with the repo;
   chat logs and `/docs` do not.
 - **Skip it for decision-free changes** — renames, dead code, obvious bugs.
+
+### 3. ReScript for new code
+
+**Write new code in ReScript**, not JavaScript or TypeScript, whenever it can be.
+A `.res` file under `src/` compiles in place to `.res.mjs` (gitignored); `rake dev`,
+`rake test`, `rake build` and the report tasks compile first (`rake compile` on its
+own), but a dev server already running only sees a change after `rake compile`.
+Bind Node APIs in `src/scripts/Node.res`.
+
+- **Exceptions:** Playwright specs stay TypeScript, and `.astro` components keep
+  their frontmatter in TypeScript.
+- **Existing JavaScript** (the rehype plugins) is not rewritten as a
+  side effect. Converting it is its own change, and is asked for first.
 
 ---
 
@@ -83,19 +96,21 @@ build the URL from its `.src`. Three URLs in the JSON-LD shipped broken this way
 and the specs passed because they only checked the fields were *defined*. Assert
 that URLs resolve, not that they exist.
 
-**The test port collides.** `pnpm test` defaults to `localhost:4321` with
-`reuseExistingServer`. If another Astro project is already on 4321, it either hangs
-or, worse, runs the suite against the wrong site. Check what is on the port before
-trusting a green run. `rake ship` sidesteps this: it sets `TEST_PORT=4331` and never
-reuses a server.
+**Rake is the only way in.** `package.json` has no scripts. `rake setup` makes a
+fresh clone fully working (dependencies, ReScript, browser, push guard); every task
+builds what it needs first and skips what is up to date. A Claude Code hook
+(`src/scripts/RakeOnly.res`) stops direct `pnpm exec playwright`, `astro`,
+`rescript` or `node src/scripts/...` and names the task. One spec, or Playwright
+flags: `rake "test[tests/unit/x.spec.ts,--update-snapshots]"`.
 
-**Run `pnpm res:build` before testing a fresh clone.** The consultation page uses
-`FormTabs.res`; without the compiled output its tests fail for reasons that look
-unrelated to the change in hand.
+**Test ports.** `rake test` runs on 4332 (`TEST_PORT` overrides; `rake ship` uses
+4331) and never reuses a server, so it cannot run against `rake dev` on 4321 or
+another project there. If something already holds 4332 the run fails to start:
+check the port.
 
 **The dev server goes stale.** Editing `src/layouts/Main.astro` under a running
 server can produce "Unable to render Layout because it is undefined" on unrelated
-pages. Restart before believing it. A clean `pnpm astro build` is the tiebreaker.
+pages. Restart before believing it. A clean `rake build` is the tiebreaker.
 
 **`/docs` is gitignored.** Working notes and post outlines live there, local-only,
 with no backup. New files there are not tracked and will not survive a fresh clone.
@@ -139,7 +154,7 @@ measured from Asterisk, logo treatment after Stripe Press.
 - **The mark** is "Joined": three parallel lines draw the N, and its last stroke
   rises into the T's crossbar. It is one colour and takes the text colour around it.
   The paths live in `src/assets/nt-mark.ts`, and the header logo and every favicon
-  are drawn from them. After changing it, run `node scripts/favicon-nt.mjs` to
+  are drawn from them. After changing it, run `rake favicons` to
   regenerate the PNGs.
 - **Palette.** Paper `#faf8f0`, yellow field `#f0eca8` used as one band rather than
   a ground, ink navy `#12233a` for surfaces, `#1a6fa8` for links, `#15161a` for
@@ -155,7 +170,7 @@ measured from Asterisk, logo treatment after Stripe Press.
   `src/components/ui/` and state which components apply. Reuse one if it fits;
   if nothing fits, add the new control to the library rather than hand-styling it
   in place. Five hand-rolled buttons drifted apart and two went unreadable in dark
-  mode before the library existed. Run `pnpm dev` and open `/ui` to see every
+  mode before the library existed. Run `rake dev` and open `/ui` to see every
   component and variant.
 - **Buttons on dark surfaces use `variant="inverse"`.** The default navy button is
   invisible on the navy footer.
