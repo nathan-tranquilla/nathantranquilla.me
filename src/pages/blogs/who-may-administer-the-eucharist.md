@@ -30,13 +30,13 @@ Short answer: The bishop presided, or someone he entrusted. Bishops and deacons 
 
 ### Ignatius of Antioch (about 110), Smyrnaeans 8
 
-Nothing is done in the Church without the bishop. A valid Eucharist is one the bishop, or someone he entrusts, administers, and he approves what is done.
+Follow the bishop as Jesus Christ follows the Father, and honour the presbyters and deacons. Nothing is done in the Church without the bishop. A valid Eucharist is one the bishop, or someone he entrusts, administers, and he approves what is done.
 
 “Love-feast” translates agape, and it is read in different ways: as the Eucharist itself or a meal joined to it, or as a separate communal meal. This entry takes no side on which.
 
-> Let that be deemed a proper Eucharist, which is [administered] either by the bishop, or by one to whom he has entrusted it. … It is not lawful without the bishop either to baptize or to celebrate a love-feast; but whatsoever he shall approve of, that is also pleasing to God, so that everything that is done may be secure and valid.
+> See that ye all follow the bishop, even as Jesus Christ does the Father, and the presbytery as ye would the apostles; and reverence the deacons, as being the institution of God. Let no man do anything connected with the Church without the bishop. Let that be deemed a proper Eucharist, which is [administered] either by the bishop, or by one to whom he has entrusted it. Wherever the bishop shall appear, there let the multitude [of the people] also be; even as, wherever Jesus Christ is, there is the Catholic Church. It is not lawful without the bishop either to baptize or to celebrate a love-feast; but whatsoever he shall approve of, that is also pleasing to God, so that everything that is done may be secure and valid.
 
-Source: Ignatius of Antioch, [*Smyrnaeans* 8](https://ccel.org/ccel/schaff/anf01.v.vii.viii.html) (the page names no translator and also carries a second, longer wording of the second sentence, which is not used here; a footnote marker is omitted, ccel.org)
+Source: Ignatius of Antioch, [*Smyrnaeans* 8](https://ccel.org/ccel/schaff/anf01.v.vii.viii.html) (the page names no translator and also carries a second, longer wording of the second sentence, which is not used here; footnote markers are omitted, ccel.org)
 
 ### Justin Martyr (about 155), First Apology 65
 
