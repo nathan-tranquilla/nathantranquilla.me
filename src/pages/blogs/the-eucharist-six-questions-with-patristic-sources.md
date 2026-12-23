@@ -164,7 +164,7 @@ Source: John of Damascus, [*Exact Exposition of the Orthodox Faith* 4.13](https:
 
 *What did the Fathers believe communion accomplished for them, and why was it central to worship?*
 
-Short answer: In the sources I checked, communion gives eternal life and protection from death (Ignatius, Irenaeus, Basil). Gregory of Nyssa explains how: Christ's immortal body, once received, works in ours like an antidote and changes it to share his immortality. Communion also unites the believer to Christ (Cyril, Augustine), and it works the remission of sins (Chrysostom, Ambrose). John of Damascus later gathers these together: remission of sins, eternal life, and the safeguarding of soul and body.
+Short answer: In the sources I checked, communion gives eternal life and protection from death (Ignatius, Irenaeus, Cyprian, Basil). Gregory of Nyssa explains how: Christ's immortal body, once received, works in ours like an antidote and changes it to share his immortality. Communion also unites the believer to Christ (Cyprian, Cyril, Augustine), and it works the remission of sins (Chrysostom, Ambrose). John of Damascus later gathers these together: remission of sins, eternal life, and the safeguarding of soul and body.
 
 ### Ignatius of Antioch (about 110), Ephesians 20
 
@@ -189,6 +189,22 @@ Section 3:
 > that [flesh] which is nourished by the cup which is His blood, and receives increase from the bread which is His body.
 
 Source: Irenaeus, [*Against Heresies* 5.2.3](https://ccel.org/ccel/schaff/anf01.ix.vii.iii.html) (Roberts-Donaldson translation, ccel.org)
+
+### Cyprian of Carthage (about 252), On the Lord's Prayer 18
+
+He reads "daily bread" as the Eucharist. Receiving it keeps the believer joined to Christ's body, and being kept from it through grave sin cuts him off.
+
+> And we ask that this bread should be given to us daily, that we who are in Christ, and daily receive the Eucharist for the food of salvation, may not, by the interposition of some heinous sin, by being prevented, as withheld and not communicating, from partaking of the heavenly bread, be separated from Christ’s body
+
+Source: Cyprian of Carthage, [*On the Lord's Prayer* 18](https://ccel.org/ccel/schaff/anf05.iv.v.iv.html) (Roberts-Donaldson translation, ccel.org)
+
+### Cyprian, Epistle 53
+
+Believers facing persecution are given communion as armour. He says the Eucharist exists to protect those who receive it.
+
+> And, as the Eucharist is appointed for this very purpose that it may be a safeguard to the receivers, it is needful that we may arm those whom we wish to be safe against the adversary with the protection of the Lord’s abundance.
+
+Source: Cyprian, [*Epistle* 53](https://ccel.org/ccel/schaff/anf05.iv.iv.liii.html) (Roberts-Donaldson translation; Oxford edition Epistle 57, ccel.org)
 
 ### Cyril of Jerusalem (about 350), Catechetical Lecture 22 (Mystagogical 4), section 3
 
@@ -230,9 +246,9 @@ Source: John Chrysostom, [*Homily 82 on Matthew*](https://ccel.org/ccel/schaff/n
 
 Since the blood is shed for the remission of sins, he says he should always receive it, because he always sins.
 
-> Therefore, as often as you receive, what does the Apostle say to you? As often as we receive, we proclaim the death of the Lord. If we proclaim his death, we proclaim the remission of sins. If, as often as blood is poured out, it is poured out for the remission of sins, I ought always to receive it, that my sins may always be forgiven me. I who always sin, ought always to have the medicine.
+> Therefore as often as thou receivest—what saith the Apostle to thee?—as often as we receive, we show the Lord's death; if we show his death, we show remission of sins. If, as often as blood is poured forth, it is poured for remission of sins, I ought always to receive it, that my sins may always be forgiven me. I, who am always sinning, ought always to have a remedy.
 
-Source: Ambrose of Milan, [*De Sacramentis* IV.28](https://updatedworks.com/ambrose-of-milan/de-sacramentis/) (a modern English translation from Migne's Latin, no translator named; the page says authorship was long debated but is now generally accepted as Ambrose's, updatedworks.com)
+Source: Ambrose of Milan, [*De Sacramentis* IV.28](https://archive.org/details/stambroseonmyste00ambr/page/116/mode/1up#) (T. Thompson translation, 1919, page scan, archive.org; this edition calls the author unknown, but the work is now generally accepted as Ambrose's)
 
 ### Augustine of Hippo (early 400s), Tractate 26 on John, section 13
 
