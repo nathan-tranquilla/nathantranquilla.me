@@ -14,6 +14,7 @@ test.describe("The Eucharist post", () => {
     expect(h2s.map((t) => t.trim())).toEqual([
       "Summary",
       ...[1, 2, 3, 4, 5, 6].map((n) => `Question ${n}`),
+      "Notes",
     ]);
   });
 

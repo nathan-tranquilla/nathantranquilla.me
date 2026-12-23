@@ -188,7 +188,7 @@ Source: Irenaeus, [*Against Heresies* 5.2.2 to 5.2.3](https://ccel.org/ccel/scha
 
 ### Cyprian of Carthage (about 252), On the Lord's Prayer 18
 
-He reads "daily bread" as the Eucharist. Receiving it keeps the believer joined to Christ's body, and being kept from it through grave sin cuts him off.
+He reads "daily bread" as the Eucharist. Receiving it keeps the believer joined to Christ's body, and being kept from it through grave sin cuts him off. The English below is awkward; a plainer translation is in the notes.[†](#notes)
 
 > And we ask that this bread should be given to us daily, that we who are in Christ, and daily receive the Eucharist for the food of salvation, may not, by the interposition of some heinous sin, by being prevented, as withheld and not communicating, from partaking of the heavenly bread, be separated from Christ’s body
 
@@ -435,3 +435,7 @@ Source: Christianity Today, [*Researchers Reveal Recent Shifts Among American Me
 I saw the Lord's table observed at the Anglican and Catholic churches I visited. I did not see it observed at about a dozen Protestant churches.
 
 *Limits.* This is a sample, not a full list, and churches often differ from their denomination's confession. I found no source showing the sermon replaced the table, and none from a church that calls itself non-denominational.
+
+## Notes
+
+† On Cyprian, *On the Lord's Prayer* 18: the sentence is hard to follow in the translation linked above. T. H. Bindley's 1904 translation puts the same sentence more plainly: "Now we request that this Bread be given to us daily lest we, who are in Christ, and who daily receive His Eucharist for food of salvation, should, by the interposition of some heinous crime, be withheld from communion and forbidden the heavenly food, and so be separated from the Body of Christ." I did not use it as the main source because the only copy I found is a page scan on archive.org, which is harder to read than the text pages I link elsewhere. The scan is [here](https://archive.org/details/StCyprianOnTheLordsPrayer), on page 47.
