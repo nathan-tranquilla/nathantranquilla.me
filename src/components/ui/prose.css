@@ -321,7 +321,14 @@
   text-decoration-thickness: 1px;
 }
 
-:is(.blog-body, h2, h3) a[data-section-link]::after {
+/* The "#" follows the heading's last word, and the two never break apart
+   (the plugin wraps that word in [data-section-tail]), so the "#" cannot wrap
+   onto a line of its own. */
+:is(.blog-body, h2, h3) a[data-section-link] [data-section-tail] {
+  white-space: nowrap;
+}
+
+:is(.blog-body, h2, h3) a[data-section-link] [data-section-tail]::after {
   content: "#";
   /* empty alt text: the link's accessible name stays the heading's words */
   content: "#" / "";
@@ -331,6 +338,7 @@
   color: var(--text-muted);
   font-family: var(--font-mono);
   font-weight: 400;
+  font-style: normal;
   opacity: 0.45;
   transition: opacity 0.15s ease;
 }
@@ -341,7 +349,7 @@
 }
 
 @media (hover: hover) and (min-width: 768px) {
-  :is(.blog-body, h2, h3) a[data-section-link]::after {
+  :is(.blog-body, h2, h3) a[data-section-link] [data-section-tail]::after {
     opacity: 0;
   }
 
@@ -350,8 +358,8 @@
     text-decoration-line: underline;
   }
 
-  :is(.blog-body, body) :is(h2, h3):hover > a[data-section-link]::after,
-  :is(.blog-body, h2, h3) a[data-section-link]:focus-visible::after {
+  :is(.blog-body, body) :is(h2, h3):hover > a[data-section-link] [data-section-tail]::after,
+  :is(.blog-body, h2, h3) a[data-section-link]:focus-visible [data-section-tail]::after {
     opacity: 1;
   }
 }

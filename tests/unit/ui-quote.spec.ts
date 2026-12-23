@@ -84,7 +84,7 @@ test("SectionHeading renders the same h2 and h3 as markdown headings, ids includ
   const cmp = await html(page, `${CMP} :is(h2, h3)`);
   expect(md).toHaveLength(3);
   expect(cmp).toEqual(md);
-  expect(md[0]).toBe('<h2 id="the-cup-of-blessing"><a data-section-link="" href="#the-cup-of-blessing">The cup of blessing</a></h2>');
+  expect(md[0]).toBe('<h2 id="the-cup-of-blessing"><a data-section-link="" href="#the-cup-of-blessing">The cup of <span data-section-tail="">blessing</span></a></h2>');
 });
 
 test("SectionHeading takes an explicit id", async ({ page }) => {

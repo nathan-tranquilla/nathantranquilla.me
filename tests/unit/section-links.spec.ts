@@ -15,10 +15,10 @@ const FIRST_SOURCE = "paul-about-55-1-corinthians-1016";
 
 const sectionLink = (page: Page, id: string) => page.locator(`.blog-body #${id} a[data-section-link]`);
 
-// The "#" mark: the link's ::after.
+// The "#" mark: the ::after of the link's last word.
 const mark = (page: Page, id: string) =>
-  sectionLink(page, id).evaluate((a) => {
-    const s = getComputedStyle(a, "::after");
+  sectionLink(page, id).locator("[data-section-tail]").evaluate((t) => {
+    const s = getComputedStyle(t, "::after");
     return { content: s.content, opacity: Number(s.opacity), fontSize: s.fontSize, fontFamily: s.fontFamily };
   });
 
@@ -176,6 +176,41 @@ test.describe("desktop", () => {
 
 test.describe("phone", () => {
   test.use({ viewport: { width: 375, height: 800 }, hasTouch: true, isMobile: true });
+
+  // Intent (2026-12-23): the "#" never wraps onto a line of its own; it stays
+  // on the line with the heading's last word, and they wrap together.
+  for (const post of [POST, "/blogs/who-may-administer-the-eucharist/"]) {
+    test(`the '#' stays on the line with the last word (${post})`, async ({ page }) => {
+      await page.goto(post);
+      await page.evaluate(() => document.fonts.ready);
+      const headings = await page.locator(".blog-body :is(h2, h3) a[data-section-link]").evaluateAll((as) =>
+        as.map((a) => {
+          // the last word's last character
+          const walker = document.createTreeWalker(a, NodeFilter.SHOW_TEXT);
+          let last: Text | null = null;
+          for (let n = walker.nextNode(); n; n = walker.nextNode()) if (n.textContent!.trim()) last = n as Text;
+          const end = last!.textContent!.trimEnd().length;
+          const r = document.createRange();
+          r.setStart(last!, end - 1);
+          r.setEnd(last!, end);
+          const word = r.getBoundingClientRect();
+          // the "#" is the last thing in the link: the link's last line is its line
+          const link = a.getBoundingClientRect();
+          return { id: a.parentElement!.id, gap: Math.round(link.bottom - word.bottom), lineHeight: word.height };
+        })
+      );
+      expect(headings.length).toBeGreaterThan(5);
+      const alone = headings.filter((h) => h.gap > h.lineHeight / 2).map((h) => h.id);
+      expect(alone).toEqual([]);
+    });
+  }
+
+  test("the last word and its '#' do not break apart", async ({ page }) => {
+    await page.goto(POST);
+    const tail = page.locator(`.blog-body #${QUESTION_1} a[data-section-link] [data-section-tail]`);
+    await expect(tail).toHaveText("1");
+    await expect(tail).toHaveCSS("white-space", "nowrap");
+  });
 
   test("a faint '#' at the heading's own size is always visible", async ({ page }) => {
     await page.goto(POST);
