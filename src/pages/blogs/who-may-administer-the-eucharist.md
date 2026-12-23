@@ -62,14 +62,6 @@ The apostles knew there would be strife over the office of the episcopate. They 
 
 Source: Clement of Rome, [*1 Clement* 44](https://ccel.org/ccel/schaff/anf01.ii.ii.xliv.html) (chapter XLIV; the page names no translator; footnote markers inside the quote are omitted, ccel.org)
 
-### Cyprian of Carthage (about 253), Epistle 62
-
-He ties the priest’s authority to imitating what Christ did.
-
-> that priest truly discharges the office of Christ, who imitates that which Christ did
-
-Source: Cyprian of Carthage, [*Epistle* 62, section 14](https://ccel.org/ccel/schaff/anf05.iv.iv.lxii.html) (the page names no translator, ccel.org)
-
 ### Cyril of Jerusalem (about 350), Catechetical Lecture 23 (Mystagogical 5)
 
 By the fourth century the ministers are distinct: deacon, presbyters, and the priest at the altar.
