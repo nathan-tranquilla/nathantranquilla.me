@@ -3,6 +3,7 @@ import Main from "./Main.astro";
 import Container from "../components/Container.astro";
 import { postDescription } from "../utils/posts";
 import { postTransition } from "../utils/transitions";
+import { choose as postKeywords } from "../utils/PostKeywords.res.mjs";
 import ViewCount from "../components/ViewCount.astro";
 import Button from "../components/ui/Button.astro";
 import PostMeta from "../components/ui/PostMeta.astro";
@@ -18,6 +19,8 @@ import "../components/ui/prose.css";
 const { frontmatter, rawContent } = Astro.props;
 
 const blogDescription = postDescription(frontmatter);
+// The post's own keywords, else its tags: the meta tag and the JSON-LD agree.
+const keywords = postKeywords(frontmatter).join(", ");
 
 const wordCount = proseWordCount(rawContent?.() ?? "");
 const minutes = readingMinutes(wordCount);
@@ -51,7 +54,7 @@ try {
     min-height: 100vh;
   }
 </style>
-<Main title={`${frontmatter.title} | nathantranquilla.me`} description={blogDescription} ogImage={ogImage} ogType="article" breadcrumbTitle={frontmatter.title} articleMeta={{ author: frontmatter.author, publishedTime: frontmatter.date.replace(/\//g, "-"), modifiedTime: (frontmatter.updated || frontmatter.date).replace(/\//g, "-"), tags: frontmatter.tags }}>
+<Main title={`${frontmatter.title} | nathantranquilla.me`} description={blogDescription} ogImage={ogImage} ogType="article" breadcrumbTitle={frontmatter.title} keywords={keywords} articleMeta={{ author: frontmatter.author, publishedTime: frontmatter.date.replace(/\//g, "-"), modifiedTime: (frontmatter.updated || frontmatter.date).replace(/\//g, "-"), tags: frontmatter.tags }}>
   <Container classes="blog-post w-full max-w-[1000px] mx-auto font-sans">
     <script type="application/ld+json" set:html={JSON.stringify({
       "@context": "https://schema.org",
@@ -76,7 +79,7 @@ try {
       "datePublished": frontmatter.date.replace(/\//g, "-"),
       "dateModified": (frontmatter.updated || frontmatter.date).replace(/\//g, "-"),
       "url": articleUrl,
-      "keywords": frontmatter.tags.join(", "),
+      "keywords": keywords,
       "articleSection": frontmatter.tags?.[0],
       "inLanguage": "en-US",
       "wordCount": wordCount,

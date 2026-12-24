@@ -24,6 +24,8 @@ export interface Props {
   ogImage?: string;
   ogType?: string;
   breadcrumbTitle?: string;
+  /** The keywords meta tag; posts pass their own (src/utils/PostKeywords.res). */
+  keywords?: string;
   articleMeta?: {
     author: string;
     publishedTime: string;
@@ -33,8 +35,9 @@ export interface Props {
 }
 
 const defaultDescription = "Nathan Tranquilla writes on software, AI, and the Christian faith.";
+const defaultKeywords = "Nathan Tranquilla, software development, web development, type safety, ReScript, TypeScript, type systems, functional programming, AI, AI agents, software engineering, Christian faith, theology, early Church Fathers";
 
-const { title, classes, nonav = false, description = defaultDescription, ogImage, ogType = "website", breadcrumbTitle, articleMeta } = Astro.props;
+const { title, classes, nonav = false, description = defaultDescription, ogImage, ogType = "website", breadcrumbTitle, articleMeta, keywords = defaultKeywords } = Astro.props;
 
 const websiteUrl = "https://nathantranquilla.me";
 const canonicalUrl = new URL(Astro.url.pathname, websiteUrl).href;
@@ -160,7 +163,7 @@ const breadcrumbSchema = {
     <link rel="alternate" type="application/rss+xml" title="nathantranquilla.me" href="/rss.xml" />
     <link rel="author" href="https://nathantranquilla.me/about" />
 
-    <meta name="keywords" content="Nathan Tranquilla, software development, web development, type safety, ReScript, TypeScript, type systems, functional programming, AI, AI agents, software engineering, Christian faith, theology, early Church Fathers" />
+    <meta name="keywords" content={keywords} />
 
     <script type="application/ld+json" is:inline set:html={JSON.stringify(breadcrumbSchema)} />
   </head>

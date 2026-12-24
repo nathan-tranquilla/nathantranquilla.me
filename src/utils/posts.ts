@@ -10,6 +10,8 @@ type Post = {
     /** Set only when the content changed after publishing. */
     updated?: string;
     tags: Array<string>;
+    /** Keywords for the meta tag and JSON-LD; the tags stand in when absent. */
+    keywords?: Array<string>;
     draft?: boolean;
   };
   /** The markdown body, without frontmatter (for the reading time). */

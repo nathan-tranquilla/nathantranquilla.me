@@ -5,6 +5,7 @@ hash: "j461h1"
 description: "The early Church Fathers on the Eucharist: the real presence, the consecration, and what communion gives, quoted and linked from Paul to John of Damascus."
 author: Nathan Tranquilla
 tags: ["Theology"]
+keywords: ["Eucharist", "early Church Fathers", "real presence", "Lord's Supper", "Holy Communion", "patristics", "Ignatius of Antioch", "Justin Martyr", "Irenaeus", "Cyril of Jerusalem"]
 externalLinksInNewTab: true
 quoteSources: true
 ---
