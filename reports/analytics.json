@@ -1,28 +1,23 @@
 {
-  "generatedAt": "2026-12-23T11:01:38.138Z",
+  "generatedAt": "2026-12-24T11:01:38.327Z",
   "ranges": {
     "7": {
-      "startDate": "2026-12-17",
-      "endDate": "2026-12-23",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-24",
       "posts": {
         "the-eucharist-six-questions-with-patristic-sources": {
-          "sessions": 5,
+          "sessions": 3,
           "channels": {
             "direct": 3,
             "social": 0,
             "search": 0,
-            "referral": 2,
+            "referral": 0,
             "other": 0
           },
-          "sources": [
-            {
-              "source": "share",
-              "sessions": 2
-            }
-          ],
-          "shortLinkVisits": 2,
-          "views": 6,
-          "engagedSecondsPerView": 63,
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 4,
+          "engagedSecondsPerView": 94,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -110,6 +105,30 @@
             "total": 0
           }
         },
+        "making-my-money-decisions-mechanical-with-ai-and-plain-text-accounting": {
+          "sessions": 1,
+          "channels": {
+            "direct": 0,
+            "social": 0,
+            "search": 0,
+            "referral": 1,
+            "other": 0
+          },
+          "sources": [
+            {
+              "source": "aocr.org",
+              "sessions": 1
+            }
+          ],
+          "shortLinkVisits": 0,
+          "views": 1,
+          "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
         "typescript-has-a-big-problem": {
           "sessions": 1,
           "channels": {
@@ -132,8 +151,8 @@
       }
     },
     "30": {
-      "startDate": "2026-11-24",
-      "endDate": "2026-12-23",
+      "startDate": "2026-11-25",
+      "endDate": "2026-12-24",
       "posts": {
         "filling-the-test-driven-development-gap-between-figma-and-your-component": {
           "sessions": 11,
@@ -340,6 +359,30 @@
             "total": 0
           }
         },
+        "making-my-money-decisions-mechanical-with-ai-and-plain-text-accounting": {
+          "sessions": 1,
+          "channels": {
+            "direct": 0,
+            "social": 0,
+            "search": 0,
+            "referral": 1,
+            "other": 0
+          },
+          "sources": [
+            {
+              "source": "aocr.org",
+              "sessions": 1
+            }
+          ],
+          "shortLinkVisits": 0,
+          "views": 1,
+          "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
         "strong-type-systems-are-required-for-a-safer-web": {
           "sessions": 1,
           "channels": {
@@ -467,26 +510,26 @@
       }
     },
     "90": {
-      "startDate": "2026-09-25",
-      "endDate": "2026-12-23",
+      "startDate": "2026-09-26",
+      "endDate": "2026-12-24",
       "posts": {
         "taking-responsibility-for-your-ai-generated-code": {
-          "sessions": 28,
+          "sessions": 21,
           "channels": {
-            "direct": 17,
+            "direct": 13,
             "social": 1,
             "search": 1,
-            "referral": 5,
-            "other": 4
+            "referral": 3,
+            "other": 3
           },
           "sources": [
             {
               "source": "teams.public.onecdn.static.microsoft",
-              "sessions": 5
+              "sessions": 3
             },
             {
               "source": "share",
-              "sessions": 3
+              "sessions": 2
             },
             {
               "source": "google",
@@ -501,13 +544,13 @@
               "sessions": 1
             }
           ],
-          "shortLinkVisits": 3,
-          "views": 36,
-          "engagedSecondsPerView": 17,
+          "shortLinkVisits": 2,
+          "views": 26,
+          "engagedSecondsPerView": 18,
           "shares": {
-            "native": 1,
+            "native": 0,
             "clipboard": 1,
-            "total": 2
+            "total": 1
           }
         },
         "filling-the-test-driven-development-gap-between-figma-and-your-component": {
@@ -635,17 +678,22 @@
           }
         },
         "making-my-money-decisions-mechanical-with-ai-and-plain-text-accounting": {
-          "sessions": 5,
+          "sessions": 6,
           "channels": {
             "direct": 5,
             "social": 0,
             "search": 0,
-            "referral": 0,
+            "referral": 1,
             "other": 0
           },
-          "sources": [],
+          "sources": [
+            {
+              "source": "aocr.org",
+              "sessions": 1
+            }
+          ],
           "shortLinkVisits": 0,
-          "views": 5,
+          "views": 6,
           "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
@@ -673,8 +721,8 @@
             }
           ],
           "shortLinkVisits": 0,
-          "views": 11,
-          "engagedSecondsPerView": 7,
+          "views": 10,
+          "engagedSecondsPerView": 8,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -730,7 +778,7 @@
           },
           "sources": [],
           "shortLinkVisits": 0,
-          "views": 4,
+          "views": 3,
           "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
@@ -870,9 +918,33 @@
       }
     },
     "prev7": {
-      "startDate": "2026-12-10",
-      "endDate": "2026-12-16",
+      "startDate": "2026-12-11",
+      "endDate": "2026-12-17",
       "posts": {
+        "the-eucharist-six-questions-with-patristic-sources": {
+          "sessions": 2,
+          "channels": {
+            "direct": 0,
+            "social": 0,
+            "search": 0,
+            "referral": 2,
+            "other": 0
+          },
+          "sources": [
+            {
+              "source": "share",
+              "sessions": 2
+            }
+          ],
+          "shortLinkVisits": 2,
+          "views": 2,
+          "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
         "i-am-a-web-developer-and-here-is-why-i-dont-use-typescript": {
           "sessions": 1,
           "channels": {
@@ -915,7 +987,7 @@
     },
     "all": {
       "startDate": "2015-08-14",
-      "endDate": "2026-12-23",
+      "endDate": "2026-12-24",
       "posts": {
         "i-am-a-web-developer-and-here-is-why-i-dont-use-typescript": {
           "sessions": 41,
@@ -1331,17 +1403,22 @@
           }
         },
         "making-my-money-decisions-mechanical-with-ai-and-plain-text-accounting": {
-          "sessions": 5,
+          "sessions": 6,
           "channels": {
             "direct": 5,
             "social": 0,
             "search": 0,
-            "referral": 0,
+            "referral": 1,
             "other": 0
           },
-          "sources": [],
+          "sources": [
+            {
+              "source": "aocr.org",
+              "sessions": 1
+            }
+          ],
           "shortLinkVisits": 0,
-          "views": 5,
+          "views": 6,
           "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
