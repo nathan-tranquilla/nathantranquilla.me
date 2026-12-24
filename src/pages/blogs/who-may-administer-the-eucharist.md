@@ -4,6 +4,7 @@ title: "Who May Administer the Eucharist? Authority, Succession and Schism in th
 hash: "web7s4"
 description: "Who could administer the Eucharist in the early Church, how bishops were appointed, who claims apostolic succession, and how schisms were judged, with sources."
 author: Nathan Tranquilla
+keywords: ["Who may administer the Eucharist", "apostolic succession", "early Church Fathers", "bishops", "presbyters", "ordination", "schism", "Clement of Rome", "Ignatius of Antioch", "Cyprian of Carthage", "Council of Nicaea"]
 tags: ["Theology"]
 externalLinksInNewTab: true
 quoteSources: true
@@ -150,13 +151,13 @@ The apostolic office continues through the bishops.
 
 Source: Catholic Church, [*Catechism of the Catholic Church* 862](https://catholicculture.org/culture/library/catechism/index.cfm?recnum=2806) (catholicculture.org)
 
-### Eastern Orthodox (OrthodoxWiki, a community wiki, not an official statement)
+### Eastern Orthodox, Orthodox Church in America (official site)
 
-It says the claim is an unbroken line of bishops back to the apostles.
+The head of the OCA says Orthodoxy keeps both the line of bishops and the faith they were meant to hand on.
 
-> the unbroken succession of its bishops back to the apostles
+> Orthodoxy alone has both Apostolic succession in our Bishops and the Apostolic faith of the early Church.
 
-Source: OrthodoxWiki, [*Apostolic succession*](https://orthodoxwiki.org/Apostolic_succession) (orthodoxwiki.org)
+Source: Metropolitan Herman, [*Transforming the Modern World: an interview with Metropolitan Herman*](https://www.oca.org/news/archived/transforming-the-modern-world-an-interview-with-metropolitan-herman) (oca.org, 2007)
 
 ### Coptic Orthodox
 
