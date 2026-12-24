@@ -19,10 +19,10 @@ test.describe("Who May Administer the Eucharist post", () => {
 
   test("every excerpt is a quote block with its source and a Share button", async ({ page }) => {
     await page.goto(URL);
-    await expect(page.locator(".blog-body figure[data-quote]")).toHaveCount(27);
+    await expect(page.locator(".blog-body figure[data-quote]")).toHaveCount(28);
     await expect(page.locator(".blog-body blockquote:not(figure blockquote)")).toHaveCount(0);
     await expect(page.locator(".blog-body figure[data-quote] figcaption:not(:has(a[href^='http']))")).toHaveCount(0);
-    await expect(page.locator(".blog-body figure[data-quote] button[data-quote-share]")).toHaveCount(27);
+    await expect(page.locator(".blog-body figure[data-quote] button[data-quote-share]")).toHaveCount(28);
     // No "Source:" paragraph was left unpaired.
     const stray = await page.locator(".blog-body p").evaluateAll((ps) => ps.filter((p) => /^\s*Sources?:/.test(p.textContent ?? "")).length);
     expect(stray).toBe(0);

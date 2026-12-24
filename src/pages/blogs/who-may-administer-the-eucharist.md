@@ -71,6 +71,14 @@ This lecture is on the Eucharist. Cyril walks the newly baptized through its lit
 
 Source: Cyril of Jerusalem, [*Catechetical Lecture* 23 (Mystagogical 5)](https://ccel.org/ccel/schaff/npnf207.ii.xxvii.html) (Gifford translation, NPNF; footnote markers are omitted, ccel.org)
 
+### Basil the Great (about 372), Letter 93
+
+Basil writes to Caesaria about receiving communion. The priest completes the offering. After that, the faithful may keep the consecrated gifts at home and receive them themselves, with no priest present. Basil says this was the custom of desert monks and of most lay people in Alexandria and Egypt, and it was allowed in times of persecution. Even in church, the recipient takes the portion from the priest and lifts it to his lips with his own hand.
+
+> It is needless to point out that for anyone in times of persecution to be compelled to take the communion in his own hand without the presence of a priest or minister is not a serious offence, as long custom sanctions this practice from the facts themselves. All the solitaries in the desert, where there is no priest, take the communion themselves, keeping communion at home. And at Alexandria and in Egypt, each one of the laity, for the most part, keeps the communion, at his own house, and participates in it when he likes. For when once the priest has completed the offering, and given it, the recipient, participating in it each time as entire, is bound to believe that he properly takes and receives it from the giver. And even in the church, when the priest gives the portion, the recipient takes it with complete power over it, and so lifts it to his lips with his own hand.
+
+Source: Basil the Great, [*Letter* 93](https://ccel.org/ccel/schaff/npnf208.ix.xciv.html) (Jackson translation, NPNF; footnote markers are omitted, ccel.org)
+
 ## Question 2
 
 *How were new bishops appointed in the early Church?*
