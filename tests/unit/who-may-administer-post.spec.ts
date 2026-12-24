@@ -13,7 +13,7 @@ test.describe("Who May Administer the Eucharist post", () => {
       "Who May Administer the Eucharist? Authority, Succession and Schism in the Early Church"
     );
     const h2s = await page.locator(".blog-body h2").evaluateAll((hs) => hs.map((h) => (h.textContent ?? "").trim()));
-    expect(h2s).toEqual(["Summary", ...[1, 2, 3, 4].map((n) => `Question ${n}`)]);
+    expect(h2s).toEqual(["Summary", ...[1, 2, 3, 4].map((n) => `Question ${n}`), "Notes"]);
     await expect(page.locator('meta[property="article:section"]')).toHaveAttribute("content", "Theology");
   });
 

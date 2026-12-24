@@ -12,7 +12,7 @@ quoteSources: true
 
 This follows [What the Early Church Fathers Believed About the Eucharist](/blogs/the-eucharist-six-questions-with-patristic-sources/). That post asked what the Eucharist is. This one asks who may administer it, how those ministers were appointed, and what happened when churches divided.
 
-The goal is to get clarity on what the early Church believed, from its own writings. So the answers come from early patristic texts, from the New Testament to the late fourth century, not from later history or modern scholarship. The one exception is Question 3, which asks about churches today, so it cites those churches' own statements. Here is what I found.
+The goal is to get clarity on what the early Church believed, from its own writings. So the answers come from early patristic texts, from the New Testament to the late fourth century, not from later history or modern scholarship. The one exception is Question 3, which asks about churches today, so it cites those churches' own statements. Here is what I found.[\*](#notes)
 
 ## Summary
 
@@ -282,3 +282,7 @@ Background, outside the scope of this study: the Donatist schism began in Cartha
 Source: Optatus of Milevis, [*Against the Donatists* 1.3](https://tertullian.org/fathers/optatus_01_book1.htm) (1917 translation, tertullian.org)
 
 *Limits.* The scope of this study is what can be answered simply from early Church (patristic) sources. General knowledge, such as dates and later history, and documents from outside the early Church, such as the modern church pages and the articles listed for further reading, are linked to without much opinion and are not what the early sources are cited for.
+
+## Notes
+
+\* This post was researched with the help of AI. Every quote was checked against its linked source.
