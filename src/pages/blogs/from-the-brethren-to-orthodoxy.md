@@ -8,6 +8,25 @@ tags: ["Theology"]
 externalLinksInNewTab: true
 ---
 
+<nav aria-label="Contents">
+
+**Contents**
+
+- [Where I Started](#where-i-started)
+- [The Search](#the-search)
+- [What I Kept Finding](#what-i-kept-finding)
+- [Two Trends](#two-trends)
+- [Wider, but Not Wide Enough](#wider-but-not-wide-enough)
+- [Bringing It Home](#bringing-it-home)
+- [Looking for a Ballast](#looking-for-a-ballast)
+- [Reading the History](#reading-the-history)
+- [My First Orthodox Liturgy](#my-first-orthodox-liturgy)
+- [The Diagnosis](#the-diagnosis)
+- [Where I Am Today](#where-i-am-today)
+- [Notes](#notes)
+
+</nav>
+
 When I stepped outside the boundaries of my own church in search of a new one, I was absolutely appalled at how unrecognizable Christianity had become. I searched for more than ten years and didn't find it. This is the story of that search, and of how I got to where I am today.
 
 ## Where I Started
