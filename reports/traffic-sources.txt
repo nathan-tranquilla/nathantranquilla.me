@@ -1,9 +1,9 @@
 Sessions landing on blog posts, last 90 days
 
-taking-responsibility-for-your-ai-generated-code  (28 sessions)
-   61%  Direct              17   (direct) 17
-   18%  Referral             5   teams.public.onecdn.static.microsoft 5
-   11%  Unassigned           3   share 3
+taking-responsibility-for-your-ai-generated-code  (23 sessions)
+   65%  Direct              15   (direct) 15
+   13%  Referral             3   teams.public.onecdn.static.microsoft 3
+    9%  Unassigned           2   share 2
     4%  Organic Search       1   google 1
     4%  Organic Social       1   t.co 1
     4%  Organic Video        1   youtube.com 1
@@ -67,10 +67,10 @@ the-4-pillars-of-next-gen-web-dev  (2 sessions)
    50%  Direct               1   (direct) 1
    50%  Referral             1   share 1
 
-All posts  (116 sessions)
-   80%  Direct              93
-   10%  Referral            12
+All posts  (111 sessions)
+   82%  Direct              91
+    9%  Referral            10
     5%  Organic Search       6
-    3%  Unassigned           3
+    2%  Unassigned           2
     1%  Organic Social       1
     1%  Organic Video        1

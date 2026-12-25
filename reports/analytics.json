@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-24T11:01:38.327Z",
+  "generatedAt": "2026-12-25T11:01:35.250Z",
   "ranges": {
     "7": {
-      "startDate": "2026-12-18",
-      "endDate": "2026-12-24",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-25",
       "posts": {
         "the-eucharist-six-questions-with-patristic-sources": {
           "sessions": 3,
@@ -16,8 +16,27 @@
           },
           "sources": [],
           "shortLinkVisits": 0,
-          "views": 4,
-          "engagedSecondsPerView": 94,
+          "views": 3,
+          "engagedSecondsPerView": 75,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
+        "taking-responsibility-for-your-ai-generated-code": {
+          "sessions": 2,
+          "channels": {
+            "direct": 2,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 2,
+          "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -44,25 +63,6 @@
           }
         },
         "coding-is-not-for-humans": {
-          "sessions": 1,
-          "channels": {
-            "direct": 1,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 1,
-          "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "filling-the-test-driven-development-gap-between-figma-and-your-component": {
           "sessions": 1,
           "channels": {
             "direct": 1,
@@ -151,8 +151,8 @@
       }
     },
     "30": {
-      "startDate": "2026-11-25",
-      "endDate": "2026-12-24",
+      "startDate": "2026-11-26",
+      "endDate": "2026-12-25",
       "posts": {
         "filling-the-test-driven-development-gap-between-figma-and-your-component": {
           "sessions": 11,
@@ -240,18 +240,23 @@
             "total": 0
           }
         },
-        "5-ways-rescript-fixes-typescript": {
-          "sessions": 2,
+        "taking-responsibility-for-your-ai-generated-code": {
+          "sessions": 3,
           "channels": {
             "direct": 2,
             "social": 0,
-            "search": 0,
+            "search": 1,
             "referral": 0,
             "other": 0
           },
-          "sources": [],
+          "sources": [
+            {
+              "source": "google",
+              "sessions": 1
+            }
+          ],
           "shortLinkVisits": 0,
-          "views": 2,
+          "views": 7,
           "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
@@ -290,6 +295,25 @@
           "sources": [],
           "shortLinkVisits": 0,
           "views": 2,
+          "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
+        "5-ways-rescript-fixes-typescript": {
+          "sessions": 1,
+          "channels": {
+            "direct": 1,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 1,
           "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
@@ -395,30 +419,6 @@
           "sources": [],
           "shortLinkVisits": 0,
           "views": 1,
-          "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "taking-responsibility-for-your-ai-generated-code": {
-          "sessions": 1,
-          "channels": {
-            "direct": 0,
-            "social": 0,
-            "search": 1,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [
-            {
-              "source": "google",
-              "sessions": 1
-            }
-          ],
-          "shortLinkVisits": 0,
-          "views": 5,
           "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
@@ -510,26 +510,22 @@
       }
     },
     "90": {
-      "startDate": "2026-09-26",
-      "endDate": "2026-12-24",
+      "startDate": "2026-09-27",
+      "endDate": "2026-12-25",
       "posts": {
         "taking-responsibility-for-your-ai-generated-code": {
           "sessions": 21,
           "channels": {
-            "direct": 13,
+            "direct": 15,
             "social": 1,
             "search": 1,
             "referral": 3,
-            "other": 3
+            "other": 1
           },
           "sources": [
             {
               "source": "teams.public.onecdn.static.microsoft",
               "sessions": 3
-            },
-            {
-              "source": "share",
-              "sessions": 2
             },
             {
               "source": "google",
@@ -544,7 +540,7 @@
               "sessions": 1
             }
           ],
-          "shortLinkVisits": 2,
+          "shortLinkVisits": 0,
           "views": 26,
           "engagedSecondsPerView": 18,
           "shares": {
@@ -634,30 +630,6 @@
             "total": 0
           }
         },
-        "coding-is-not-for-humans": {
-          "sessions": 6,
-          "channels": {
-            "direct": 5,
-            "social": 0,
-            "search": 0,
-            "referral": 1,
-            "other": 0
-          },
-          "sources": [
-            {
-              "source": "share",
-              "sessions": 1
-            }
-          ],
-          "shortLinkVisits": 1,
-          "views": 6,
-          "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
         "i-am-a-web-developer-and-here-is-why-i-dont-use-typescript": {
           "sessions": 5,
           "channels": {
@@ -701,10 +673,53 @@
             "total": 0
           }
         },
-        "teach-claude-your-project-once-benefit-forever": {
-          "sessions": 7,
+        "ai-powered-video-curation-from-naive-search-to-confident-matches": {
+          "sessions": 4,
           "channels": {
-            "direct": 5,
+            "direct": 4,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 4,
+          "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
+        "coding-is-not-for-humans": {
+          "sessions": 5,
+          "channels": {
+            "direct": 4,
+            "social": 0,
+            "search": 0,
+            "referral": 1,
+            "other": 0
+          },
+          "sources": [
+            {
+              "source": "share",
+              "sessions": 1
+            }
+          ],
+          "shortLinkVisits": 1,
+          "views": 5,
+          "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
+        "teach-claude-your-project-once-benefit-forever": {
+          "sessions": 6,
+          "channels": {
+            "direct": 4,
             "social": 0,
             "search": 1,
             "referral": 1,
@@ -721,27 +736,8 @@
             }
           ],
           "shortLinkVisits": 0,
-          "views": 10,
+          "views": 9,
           "engagedSecondsPerView": 8,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "ai-powered-video-curation-from-naive-search-to-confident-matches": {
-          "sessions": 4,
-          "channels": {
-            "direct": 4,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 4,
-          "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -918,8 +914,8 @@
       }
     },
     "prev7": {
-      "startDate": "2026-12-11",
-      "endDate": "2026-12-17",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-18",
       "posts": {
         "the-eucharist-six-questions-with-patristic-sources": {
           "sessions": 2,
@@ -937,15 +933,15 @@
             }
           ],
           "shortLinkVisits": 2,
-          "views": 2,
-          "engagedSecondsPerView": 0,
+          "views": 3,
+          "engagedSecondsPerView": 51,
           "shares": {
             "native": 0,
             "clipboard": 0,
             "total": 0
           }
         },
-        "i-am-a-web-developer-and-here-is-why-i-dont-use-typescript": {
+        "filling-the-test-driven-development-gap-between-figma-and-your-component": {
           "sessions": 1,
           "channels": {
             "direct": 1,
@@ -987,7 +983,7 @@
     },
     "all": {
       "startDate": "2015-08-14",
-      "endDate": "2026-12-24",
+      "endDate": "2026-12-25",
       "posts": {
         "i-am-a-web-developer-and-here-is-why-i-dont-use-typescript": {
           "sessions": 41,
@@ -1095,38 +1091,10 @@
             "total": 0
           }
         },
-        "the-4-pillars-of-next-gen-web-dev": {
-          "sessions": 37,
-          "channels": {
-            "direct": 20,
-            "social": 16,
-            "search": 0,
-            "referral": 1,
-            "other": 0
-          },
-          "sources": [
-            {
-              "source": "linkedin.com",
-              "sessions": 16
-            },
-            {
-              "source": "share",
-              "sessions": 1
-            }
-          ],
-          "shortLinkVisits": 1,
-          "views": 38,
-          "engagedSecondsPerView": 9,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
         "taking-responsibility-for-your-ai-generated-code": {
-          "sessions": 37,
+          "sessions": 39,
           "channels": {
-            "direct": 19,
+            "direct": 21,
             "social": 8,
             "search": 1,
             "referral": 5,
@@ -1159,12 +1127,40 @@
             }
           ],
           "shortLinkVisits": 3,
-          "views": 50,
-          "engagedSecondsPerView": 13,
+          "views": 52,
+          "engagedSecondsPerView": 12,
           "shares": {
             "native": 1,
             "clipboard": 1,
             "total": 2
+          }
+        },
+        "the-4-pillars-of-next-gen-web-dev": {
+          "sessions": 37,
+          "channels": {
+            "direct": 20,
+            "social": 16,
+            "search": 0,
+            "referral": 1,
+            "other": 0
+          },
+          "sources": [
+            {
+              "source": "linkedin.com",
+              "sessions": 16
+            },
+            {
+              "source": "share",
+              "sessions": 1
+            }
+          ],
+          "shortLinkVisits": 1,
+          "views": 38,
+          "engagedSecondsPerView": 9,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
           }
         },
         "the-reality-of-rescript-optimization-claims": {
