@@ -285,4 +285,4 @@ Source: Optatus of Milevis, [*Against the Donatists* 1.3](https://tertullian.org
 
 ## Notes
 
-\* This post was researched with the help of AI. Every quote was checked against its linked source.
+\* This post was researched with the help of AI.

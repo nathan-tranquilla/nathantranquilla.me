@@ -437,6 +437,6 @@ I saw the Lord's table observed at the Anglican and Catholic churches I visited.
 
 ## Notes
 
-\* This post was researched with the help of AI. Every quote was checked against its linked source.
+\* This post was researched with the help of AI.
 
 † On Cyprian, *On the Lord's Prayer* 18: the sentence is hard to follow in the translation linked above. T. H. Bindley's 1904 translation puts the same sentence more plainly: "Now we request that this Bread be given to us daily lest we, who are in Christ, and who daily receive His Eucharist for food of salvation, should, by the interposition of some heinous crime, be withheld from communion and forbidden the heavenly food, and so be separated from the Body of Christ." I did not use it as the main source because the only copy I found is a page scan on archive.org, which is harder to read than the text pages I link elsewhere. The scan is [here](https://archive.org/details/StCyprianOnTheLordsPrayer), on page 47.

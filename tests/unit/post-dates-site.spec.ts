@@ -38,13 +38,13 @@ test("every post's byline, meta tags and JSON-LD carry its git dates", async ({ 
   }
 });
 
-test("the Eucharist post was published December 17 and updated December 24, 2026", async ({ page }) => {
+test("the Eucharist post was published December 17 and updated December 25, 2026", async ({ page }) => {
   await page.goto("/blogs/the-eucharist-six-questions-with-patristic-sources/");
   const byline = page.locator("article > header [data-byline]");
   await expect(byline.locator("time").first()).toHaveAttribute("datetime", "2026-12-17");
   await expect(byline.locator("time").first()).toHaveText("December 17, 2026");
-  await expect(byline.locator("[data-updated] time")).toHaveAttribute("datetime", "2026-12-24");
-  await expect(byline.locator("[data-updated]")).toHaveText("Updated December 24, 2026");
+  await expect(byline.locator("[data-updated] time")).toHaveAttribute("datetime", "2026-12-25");
+  await expect(byline.locator("[data-updated]")).toHaveText("Updated December 25, 2026");
 });
 
 test("a post whose content hasn't changed since publishing shows no Updated", async ({ page }) => {
