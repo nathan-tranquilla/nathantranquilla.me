@@ -273,7 +273,7 @@ Source: Council of Nicaea, [*Synodal Letter*](https://ccel.org/ccel/schaff/npnf2
 
 ### Optatus of Milevis (about 366 to 385), Against the Donatists, Book 1, chapter 3
 
-Optatus argues that schismatics should still be called brethren. He writes as a Catholic bishop against the Donatists, so this is one side’s account. In chapter 2, just before, he blames “the authors of the schism” for breaking a peace that had been given, and charges them with re-baptizing the faithful. The 1917 translation is not public domain as far as I can tell, so the quotes are kept short.
+Optatus argues that schismatics should still be called brethren. He writes as a catholic bishop against the Donatists, so this is one side’s account. In chapter 2, just before, he blames “the authors of the schism” for breaking a peace that had been given, and charges them with re-baptizing the faithful. The 1917 translation is not public domain as far as I can tell, so the quotes are kept short.
 
 Background, outside the scope of this study: the Donatist schism began in Carthage around 311, in a dispute over the consecration of Bishop Caecilian, whom opponents rejected because one of his consecrators was alleged to have handed over the Scriptures during persecution. As far as I could see, the basic outline is told the same way in the secondary sources I looked at, but I did not survey scholarship on the causes or on whether the charge was true. Further reading: Schaff, [History of the Christian Church, on the Donatist schism](https://ccel.org/ccel/schaff/hcc3.iii.ix.ii.html).
 
