@@ -10,7 +10,7 @@ externalLinksInNewTab: true
 quoteSources: true
 ---
 
-The Lord's table is among the apostolic traditions. I had questions about its nature, and about the Eucharist in particular, so I did a deep dive into the early Church Fathers and the churches of today. Here is what I found.[\*](#notes)
+The Lord's table is among the apostolic traditions. I had questions about its nature, and about the Eucharist in particular, so I did a deep dive into the early Church Fathers and the churches of today. Here is what I found.
 
 A follow-up asks who may administer it: [Who May Administer the Eucharist?](/blogs/who-may-administer-the-eucharist/)
 
@@ -437,6 +437,6 @@ I saw the Lord's table observed at the Anglican and Catholic churches I visited.
 
 ## Notes
 
-\* This post was researched with the help of AI.
+This post was researched with the help of AI.
 
 † On Cyprian, *On the Lord's Prayer* 18: the sentence is hard to follow in the translation linked above. T. H. Bindley's 1904 translation puts the same sentence more plainly: "Now we request that this Bread be given to us daily lest we, who are in Christ, and who daily receive His Eucharist for food of salvation, should, by the interposition of some heinous crime, be withheld from communion and forbidden the heavenly food, and so be separated from the Body of Christ." I did not use it as the main source because the only copy I found is a page scan on archive.org, which is harder to read than the text pages I link elsewhere. The scan is [here](https://archive.org/details/StCyprianOnTheLordsPrayer), on page 47.
