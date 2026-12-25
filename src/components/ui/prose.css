@@ -83,8 +83,9 @@
   font-size: 1.125rem;
 }
 
-/* First paragraph in blog body */
-.blog-body > p:first-child {
+/* First paragraph in blog body, or the first after a contents list */
+.blog-body > p:first-child,
+.blog-body > nav[aria-label="Contents"]:first-child + p {
   font-family: var(--font-serif);
   font-size: 1.375rem;
   font-weight: 400;
@@ -121,6 +122,44 @@
 .blog-post article ul ul {
   margin: 0.75rem 0;
   padding-left: 0;
+}
+
+/* Contents: a nav[aria-label="Contents"] in a post, holding a label
+   paragraph and a list of links to its sections. Dense: two columns, no
+   bullets, tight rows, the label in mono like the rest of the chrome. */
+.blog-post article nav[aria-label="Contents"] {
+  margin: 2rem 0;
+}
+
+.blog-post article nav[aria-label="Contents"] > p {
+  margin: 0 0 0.75rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+.blog-post article nav[aria-label="Contents"] > p strong {
+  font-weight: 600;
+}
+
+.blog-post article nav[aria-label="Contents"] ul {
+  margin: 0;
+  padding-left: 0;
+  column-count: 2;
+  column-gap: 1.5rem;
+}
+
+.blog-post article nav[aria-label="Contents"] ul li {
+  margin-bottom: 0.25rem;
+  padding-left: 0;
+  line-height: 1.4;
+  break-inside: avoid;
+}
+
+.blog-post article nav[aria-label="Contents"] ul li::before {
+  content: none;
 }
 
 /* Ordered lists */
