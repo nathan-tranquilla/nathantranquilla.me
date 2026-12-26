@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-25T11:01:35.250Z",
+  "generatedAt": "2026-12-26T11:01:34.055Z",
   "ranges": {
     "7": {
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-25",
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-26",
       "posts": {
-        "the-eucharist-six-questions-with-patristic-sources": {
-          "sessions": 3,
+        "taking-responsibility-for-your-ai-generated-code": {
+          "sessions": 4,
           "channels": {
-            "direct": 3,
+            "direct": 4,
             "social": 0,
             "search": 0,
             "referral": 0,
@@ -16,18 +16,18 @@
           },
           "sources": [],
           "shortLinkVisits": 0,
-          "views": 3,
-          "engagedSecondsPerView": 75,
+          "views": 4,
+          "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
             "clipboard": 0,
             "total": 0
           }
         },
-        "taking-responsibility-for-your-ai-generated-code": {
-          "sessions": 2,
+        "the-eucharist-six-questions-with-patristic-sources": {
+          "sessions": 4,
           "channels": {
-            "direct": 2,
+            "direct": 4,
             "social": 0,
             "search": 0,
             "referral": 0,
@@ -35,8 +35,8 @@
           },
           "sources": [],
           "shortLinkVisits": 0,
-          "views": 2,
-          "engagedSecondsPerView": 0,
+          "views": 4,
+          "engagedSecondsPerView": 56,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -55,6 +55,25 @@
           "sources": [],
           "shortLinkVisits": 0,
           "views": 2,
+          "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
+        "5-ways-rescript-fixes-typescript": {
+          "sessions": 1,
+          "channels": {
+            "direct": 1,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 1,
           "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
@@ -82,23 +101,27 @@
           }
         },
         "from-the-brethren-to-orthodoxy": {
-          "sessions": 2,
+          "sessions": 3,
           "channels": {
             "direct": 1,
             "social": 0,
-            "search": 0,
+            "search": 1,
             "referral": 1,
             "other": 0
           },
           "sources": [
+            {
+              "source": "google",
+              "sessions": 1
+            },
             {
               "source": "share",
               "sessions": 1
             }
           ],
           "shortLinkVisits": 1,
-          "views": 4,
-          "engagedSecondsPerView": 286,
+          "views": 5,
+          "engagedSecondsPerView": 232,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -151,27 +174,75 @@
       }
     },
     "30": {
-      "startDate": "2026-11-26",
-      "endDate": "2026-12-25",
+      "startDate": "2026-11-27",
+      "endDate": "2026-12-26",
       "posts": {
         "filling-the-test-driven-development-gap-between-figma-and-your-component": {
-          "sessions": 11,
+          "sessions": 7,
           "channels": {
-            "direct": 7,
+            "direct": 6,
             "social": 0,
-            "search": 4,
+            "search": 1,
             "referral": 0,
             "other": 0
           },
           "sources": [
             {
               "source": "google",
-              "sessions": 4
+              "sessions": 1
             }
           ],
           "shortLinkVisits": 0,
-          "views": 13,
+          "views": 8,
           "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
+        "taking-responsibility-for-your-ai-generated-code": {
+          "sessions": 5,
+          "channels": {
+            "direct": 4,
+            "social": 0,
+            "search": 1,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [
+            {
+              "source": "google",
+              "sessions": 1
+            }
+          ],
+          "shortLinkVisits": 0,
+          "views": 7,
+          "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
+        "the-eucharist-six-questions-with-patristic-sources": {
+          "sessions": 6,
+          "channels": {
+            "direct": 4,
+            "social": 0,
+            "search": 0,
+            "referral": 2,
+            "other": 0
+          },
+          "sources": [
+            {
+              "source": "share",
+              "sessions": 2
+            }
+          ],
+          "shortLinkVisits": 2,
+          "views": 7,
+          "engagedSecondsPerView": 54,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -197,30 +268,6 @@
             "total": 0
           }
         },
-        "the-eucharist-six-questions-with-patristic-sources": {
-          "sessions": 5,
-          "channels": {
-            "direct": 3,
-            "social": 0,
-            "search": 0,
-            "referral": 2,
-            "other": 0
-          },
-          "sources": [
-            {
-              "source": "share",
-              "sessions": 2
-            }
-          ],
-          "shortLinkVisits": 2,
-          "views": 6,
-          "engagedSecondsPerView": 63,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
         "why-every-desk-job-is-becoming-an-ai-apprenticeship": {
           "sessions": 3,
           "channels": {
@@ -240,23 +287,18 @@
             "total": 0
           }
         },
-        "taking-responsibility-for-your-ai-generated-code": {
-          "sessions": 3,
+        "5-ways-rescript-fixes-typescript": {
+          "sessions": 2,
           "channels": {
             "direct": 2,
             "social": 0,
-            "search": 1,
+            "search": 0,
             "referral": 0,
             "other": 0
           },
-          "sources": [
-            {
-              "source": "google",
-              "sessions": 1
-            }
-          ],
+          "sources": [],
           "shortLinkVisits": 0,
-          "views": 7,
+          "views": 2,
           "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
@@ -302,25 +344,6 @@
             "total": 0
           }
         },
-        "5-ways-rescript-fixes-typescript": {
-          "sessions": 1,
-          "channels": {
-            "direct": 1,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 1,
-          "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
         "ai-powered-video-curation-from-naive-search-to-confident-matches": {
           "sessions": 1,
           "channels": {
@@ -341,23 +364,27 @@
           }
         },
         "from-the-brethren-to-orthodoxy": {
-          "sessions": 2,
+          "sessions": 3,
           "channels": {
             "direct": 1,
             "social": 0,
-            "search": 0,
+            "search": 1,
             "referral": 1,
             "other": 0
           },
           "sources": [
+            {
+              "source": "google",
+              "sessions": 1
+            },
             {
               "source": "share",
               "sessions": 1
             }
           ],
           "shortLinkVisits": 1,
-          "views": 4,
-          "engagedSecondsPerView": 286,
+          "views": 5,
+          "engagedSecondsPerView": 232,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -427,23 +454,18 @@
           }
         },
         "teach-claude-your-project-once-benefit-forever": {
-          "sessions": 2,
+          "sessions": 1,
           "channels": {
             "direct": 1,
             "social": 0,
-            "search": 1,
+            "search": 0,
             "referral": 0,
             "other": 0
           },
-          "sources": [
-            {
-              "source": "google",
-              "sessions": 1
-            }
-          ],
+          "sources": [],
           "shortLinkVisits": 0,
-          "views": 3,
-          "engagedSecondsPerView": 18,
+          "views": 1,
+          "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -510,22 +532,22 @@
       }
     },
     "90": {
-      "startDate": "2026-09-27",
-      "endDate": "2026-12-25",
+      "startDate": "2026-09-28",
+      "endDate": "2026-12-26",
       "posts": {
         "taking-responsibility-for-your-ai-generated-code": {
-          "sessions": 21,
+          "sessions": 22,
           "channels": {
-            "direct": 15,
+            "direct": 17,
             "social": 1,
             "search": 1,
-            "referral": 3,
+            "referral": 2,
             "other": 1
           },
           "sources": [
             {
               "source": "teams.public.onecdn.static.microsoft",
-              "sessions": 3
+              "sessions": 2
             },
             {
               "source": "google",
@@ -541,7 +563,7 @@
             }
           ],
           "shortLinkVisits": 0,
-          "views": 26,
+          "views": 27,
           "engagedSecondsPerView": 18,
           "shares": {
             "native": 0,
@@ -673,6 +695,25 @@
             "total": 0
           }
         },
+        "5-ways-rescript-fixes-typescript": {
+          "sessions": 4,
+          "channels": {
+            "direct": 4,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 4,
+          "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
         "ai-powered-video-curation-from-naive-search-to-confident-matches": {
           "sessions": 4,
           "channels": {
@@ -736,8 +777,32 @@
             }
           ],
           "shortLinkVisits": 0,
-          "views": 9,
-          "engagedSecondsPerView": 8,
+          "views": 8,
+          "engagedSecondsPerView": 10,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
+        "the-eucharist-six-questions-with-patristic-sources": {
+          "sessions": 6,
+          "channels": {
+            "direct": 4,
+            "social": 0,
+            "search": 0,
+            "referral": 2,
+            "other": 0
+          },
+          "sources": [
+            {
+              "source": "share",
+              "sessions": 2
+            }
+          ],
+          "shortLinkVisits": 2,
+          "views": 7,
+          "engagedSecondsPerView": 54,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -757,49 +822,6 @@
           "shortLinkVisits": 0,
           "views": 4,
           "engagedSecondsPerView": 1,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "5-ways-rescript-fixes-typescript": {
-          "sessions": 3,
-          "channels": {
-            "direct": 3,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 3,
-          "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "the-eucharist-six-questions-with-patristic-sources": {
-          "sessions": 5,
-          "channels": {
-            "direct": 3,
-            "social": 0,
-            "search": 0,
-            "referral": 2,
-            "other": 0
-          },
-          "sources": [
-            {
-              "source": "share",
-              "sessions": 2
-            }
-          ],
-          "shortLinkVisits": 2,
-          "views": 6,
-          "engagedSecondsPerView": 63,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -864,23 +886,27 @@
           }
         },
         "from-the-brethren-to-orthodoxy": {
-          "sessions": 2,
+          "sessions": 3,
           "channels": {
             "direct": 1,
             "social": 0,
-            "search": 0,
+            "search": 1,
             "referral": 1,
             "other": 0
           },
           "sources": [
+            {
+              "source": "google",
+              "sessions": 1
+            },
             {
               "source": "share",
               "sessions": 1
             }
           ],
           "shortLinkVisits": 1,
-          "views": 4,
-          "engagedSecondsPerView": 286,
+          "views": 5,
+          "engagedSecondsPerView": 232,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -914,8 +940,8 @@
       }
     },
     "prev7": {
-      "startDate": "2026-12-12",
-      "endDate": "2026-12-18",
+      "startDate": "2026-12-13",
+      "endDate": "2026-12-19",
       "posts": {
         "the-eucharist-six-questions-with-patristic-sources": {
           "sessions": 2,
@@ -983,7 +1009,7 @@
     },
     "all": {
       "startDate": "2015-08-14",
-      "endDate": "2026-12-25",
+      "endDate": "2026-12-26",
       "posts": {
         "i-am-a-web-developer-and-here-is-why-i-dont-use-typescript": {
           "sessions": 41,
@@ -1044,6 +1070,50 @@
             "total": 0
           }
         },
+        "taking-responsibility-for-your-ai-generated-code": {
+          "sessions": 41,
+          "channels": {
+            "direct": 23,
+            "social": 8,
+            "search": 1,
+            "referral": 5,
+            "other": 4
+          },
+          "sources": [
+            {
+              "source": "linkedin.com",
+              "sessions": 7
+            },
+            {
+              "source": "teams.public.onecdn.static.microsoft",
+              "sessions": 5
+            },
+            {
+              "source": "share",
+              "sessions": 3
+            },
+            {
+              "source": "google",
+              "sessions": 1
+            },
+            {
+              "source": "t.co",
+              "sessions": 1
+            },
+            {
+              "source": "youtube.com",
+              "sessions": 1
+            }
+          ],
+          "shortLinkVisits": 3,
+          "views": 54,
+          "engagedSecondsPerView": 12,
+          "shares": {
+            "native": 1,
+            "clipboard": 1,
+            "total": 2
+          }
+        },
         "typescript-has-a-big-problem": {
           "sessions": 22,
           "channels": {
@@ -1091,50 +1161,6 @@
             "total": 0
           }
         },
-        "taking-responsibility-for-your-ai-generated-code": {
-          "sessions": 39,
-          "channels": {
-            "direct": 21,
-            "social": 8,
-            "search": 1,
-            "referral": 5,
-            "other": 4
-          },
-          "sources": [
-            {
-              "source": "linkedin.com",
-              "sessions": 7
-            },
-            {
-              "source": "teams.public.onecdn.static.microsoft",
-              "sessions": 5
-            },
-            {
-              "source": "share",
-              "sessions": 3
-            },
-            {
-              "source": "google",
-              "sessions": 1
-            },
-            {
-              "source": "t.co",
-              "sessions": 1
-            },
-            {
-              "source": "youtube.com",
-              "sessions": 1
-            }
-          ],
-          "shortLinkVisits": 3,
-          "views": 52,
-          "engagedSecondsPerView": 12,
-          "shares": {
-            "native": 1,
-            "clipboard": 1,
-            "total": 2
-          }
-        },
         "the-4-pillars-of-next-gen-web-dev": {
           "sessions": 37,
           "channels": {
@@ -1176,6 +1202,25 @@
           "shortLinkVisits": 0,
           "views": 17,
           "engagedSecondsPerView": 2,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
+        "5-ways-rescript-fixes-typescript": {
+          "sessions": 16,
+          "channels": {
+            "direct": 16,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 17,
+          "engagedSecondsPerView": 1,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -1240,25 +1285,6 @@
           "shortLinkVisits": 0,
           "views": 31,
           "engagedSecondsPerView": 36,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "5-ways-rescript-fixes-typescript": {
-          "sessions": 15,
-          "channels": {
-            "direct": 15,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 16,
-          "engagedSecondsPerView": 1,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -1423,9 +1449,9 @@
           }
         },
         "the-eucharist-six-questions-with-patristic-sources": {
-          "sessions": 5,
+          "sessions": 6,
           "channels": {
-            "direct": 3,
+            "direct": 4,
             "social": 0,
             "search": 0,
             "referral": 2,
@@ -1438,8 +1464,8 @@
             }
           ],
           "shortLinkVisits": 2,
-          "views": 6,
-          "engagedSecondsPerView": 63,
+          "views": 7,
+          "engagedSecondsPerView": 54,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -1466,23 +1492,27 @@
           }
         },
         "from-the-brethren-to-orthodoxy": {
-          "sessions": 2,
+          "sessions": 3,
           "channels": {
             "direct": 1,
             "social": 0,
-            "search": 0,
+            "search": 1,
             "referral": 1,
             "other": 0
           },
           "sources": [
+            {
+              "source": "google",
+              "sessions": 1
+            },
             {
               "source": "share",
               "sessions": 1
             }
           ],
           "shortLinkVisits": 1,
-          "views": 4,
-          "engagedSecondsPerView": 286,
+          "views": 5,
+          "engagedSecondsPerView": 232,
           "shares": {
             "native": 0,
             "clipboard": 0,

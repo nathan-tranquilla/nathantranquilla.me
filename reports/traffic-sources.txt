@@ -1,9 +1,8 @@
 Sessions landing on blog posts, last 90 days
 
 taking-responsibility-for-your-ai-generated-code  (23 sessions)
-   65%  Direct              15   (direct) 15
+   74%  Direct              17   (direct) 17
    13%  Referral             3   teams.public.onecdn.static.microsoft 3
-    9%  Unassigned           2   share 2
     4%  Organic Search       1   google 1
     4%  Organic Social       1   t.co 1
     4%  Organic Video        1   youtube.com 1
@@ -15,31 +14,34 @@ filling-the-test-driven-development-gap-between-figma-and-your-component  (15 se
 why-every-desk-job-is-becoming-an-ai-apprenticeship  (9 sessions)
   100%  Direct               9   (direct) 9
 
-teach-claude-your-project-once-benefit-forever  (7 sessions)
-   71%  Direct               5   (direct) 5
-   14%  Organic Search       1   google 1
-   14%  Referral             1   teams.public.onecdn.static.microsoft 1
-
 strong-type-systems-are-required-for-a-safer-web  (6 sessions)
   100%  Direct               6   (direct) 6
 
 typescript-has-a-big-problem  (6 sessions)
   100%  Direct               6   (direct) 6
 
-coding-is-not-for-humans  (6 sessions)
-   83%  Direct               5   (direct) 5
-   17%  Referral             1   share 1
-
 making-my-money-decisions-mechanical-with-ai-and-plain-text-accounting  (6 sessions)
    83%  Direct               5   (direct) 5
    17%  Referral             1   aocr.org 1
 
+teach-claude-your-project-once-benefit-forever  (6 sessions)
+   67%  Direct               4   (direct) 4
+   17%  Organic Search       1   google 1
+   17%  Referral             1   teams.public.onecdn.static.microsoft 1
+
+the-eucharist-six-questions-with-patristic-sources  (6 sessions)
+   67%  Direct               4   (direct) 4
+   33%  Referral             2   share 2
+
 i-am-a-web-developer-and-here-is-why-i-dont-use-typescript  (5 sessions)
   100%  Direct               5   (direct) 5
 
-the-eucharist-six-questions-with-patristic-sources  (5 sessions)
-   60%  Direct               3   (direct) 3
-   40%  Referral             2   share 2
+coding-is-not-for-humans  (5 sessions)
+   80%  Direct               4   (direct) 4
+   20%  Referral             1   share 1
+
+5-ways-rescript-fixes-typescript  (4 sessions)
+  100%  Direct               4   (direct) 4
 
 ai-powered-video-curation-from-naive-search-to-confident-matches  (4 sessions)
   100%  Direct               4   (direct) 4
@@ -47,30 +49,27 @@ ai-powered-video-curation-from-naive-search-to-confident-matches  (4 sessions)
 the-reality-of-rescript-optimization-claims  (4 sessions)
   100%  Direct               4   (direct) 4
 
-5-ways-rescript-fixes-typescript  (3 sessions)
-  100%  Direct               3   (direct) 3
-
 using-ai-to-automate-quality-content-delivery  (3 sessions)
   100%  Direct               3   (direct) 3
 
 when-two-ai-pipelines-meet--turning-curated-data-into-a-daily-api  (3 sessions)
   100%  Direct               3   (direct) 3
 
+from-the-brethren-to-orthodoxy  (3 sessions)
+   33%  Direct               1   (direct) 1
+   33%  Organic Search       1   google 1
+   33%  Referral             1   share 1
+
 who-may-administer-the-eucharist  (2 sessions)
   100%  Direct               2   (direct) 2
-
-from-the-brethren-to-orthodoxy  (2 sessions)
-   50%  Direct               1   (direct) 1
-   50%  Referral             1   share 1
 
 the-4-pillars-of-next-gen-web-dev  (2 sessions)
    50%  Direct               1   (direct) 1
    50%  Referral             1   share 1
 
-All posts  (111 sessions)
-   82%  Direct              91
+All posts  (112 sessions)
+   83%  Direct              93
     9%  Referral            10
-    5%  Organic Search       6
-    2%  Unassigned           2
+    6%  Organic Search       7
     1%  Organic Social       1
     1%  Organic Video        1
