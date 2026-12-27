@@ -129,7 +129,7 @@ test.describe("rake test: its own port, a fresh server, arguments passed to Play
 });
 
 test.describe("dist/ is rebuilt for the suite only when the site changed", () => {
-  const SITE = ["astro.config.mjs", "src/pages/index.astro", "public/robots.txt", "src/A.res"];
+  const SITE = ["astro.config.mjs", "src/pages/index.astro", "public/robots.txt", "src/A.res", "drafts/x.md"];
   let dir: string;
   test.beforeEach(() => {
     dir = sandbox([...INPUTS, ...SITE, INSTALLED, COMPILED, "dist/index.html"]);
@@ -142,7 +142,8 @@ test.describe("dist/ is rebuilt for the suite only when the site changed", () =>
   test("unchanged: skipped", () => {
     expect(wouldRun(dir, "dist/index.html")).toEqual([]);
   });
-  for (const f of ["src/pages/index.astro", "public/robots.txt", "astro.config.mjs"]) {
+  // drafts/ is built into /drafts/<slug>/ (src/content.config.ts)
+  for (const f of ["src/pages/index.astro", "public/robots.txt", "astro.config.mjs", "drafts/x.md"]) {
     test(`${f} edited: rebuilt`, () => {
       stamp(dir, [f], new Date("2026-10-01T00:00:00Z"));
       expect(wouldRun(dir, "dist/index.html")).toEqual(["dist/index.html"]);

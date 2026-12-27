@@ -44,8 +44,9 @@ SILHOUETTE = "src/assets/profile-silhouette.svg"
 # The suite asserts on the build (the sitemap exists only in dist/), so it
 # needs one no older than the site. Compiled outputs count through the stamp.
 # The generated assets are left out: as prerequisites rake would redraw them,
-# and a redrawn PNG has new bytes. Their sources, in src/, still count.
-SITE_SOURCES = FileList["src/**/*", "public/**/*", "astro.config.mjs"]
+# and a redrawn PNG has new bytes. Their sources, in src/, still count. The
+# drafts count too: they are built into /drafts/<slug>/.
+SITE_SOURCES = FileList["src/**/*", "public/**/*", "drafts/**/*", "astro.config.mjs"]
   .exclude("src/**/*.res.mjs", *FAVICONS, SILHOUETTE) { |f| File.directory?(f) }
 DIST = "dist/index.html"
 file DIST => [COMPILED, *SITE_SOURCES] do
