@@ -27,7 +27,7 @@ Earlier posts: [What the Early Church Fathers Believed About the Eucharist](/blo
 
 *When the catechisms taught new believers about the Eucharist, did they teach it as only a memorial, or as truly the body and blood of Christ? How early does that teaching appear?*
 
-*Premise: catechisms were written for the unlearned, so they say plainly what new believers were meant to believe.*
+*Premise: catechisms were written for the uninstructed, so they say plainly what new believers were meant to believe.*
 
 Short answer: As truly the body and blood, in every catechism I checked. The teaching is first mentioned about 215, and the earliest lessons that survive are Cyril's, from about 350. They were given after baptism, not before. None teaches the Eucharist as only a memorial. Some call the bread a "figure" or "image" of the body, but in the same breath they call it the body, and the editors of these texts say the words did not mean a mere symbol.
 
@@ -269,4 +269,4 @@ The memorial reading's best case is the Didache: its prayers give thanks over th
 
 This post was researched with the help of AI.
 
-Limits: not checked this time are Augustine's *On the Catechising of the Uninstructed* (an earlier check found no mention of the Eucharist), Chrysostom's baptismal instructions and the Prayer Book of Serapion (no public-domain English found), and Ambrose's *De Sacramentis*, which a fuller version of this post could add.
+Limits: Augustine's [*On the Catechising of the Uninstructed*](https://ccel.org/ccel/schaff/npnf103.iv.iii.html) was read in full and teaches nothing about the Eucharist. The one sacrament it describes giving to new hearers is, in the translator's note, the blessed salt. Not checked are Chrysostom's baptismal instructions and the Prayer Book of Serapion (no public-domain English found), and Ambrose's *De Sacramentis*, which a fuller version of this post could add.
