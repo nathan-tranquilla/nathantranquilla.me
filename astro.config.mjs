@@ -15,6 +15,7 @@ import rehypeQuoteSources from "./src/utils/rehype-quote-sources.mjs";
 // Compiled from ReScript: rake dev, rake build and rake test compile first.
 import remarkPostDates from "./src/utils/RemarkPostDates.res.mjs";
 import * as PostDates from "./src/utils/PostDates.res.mjs";
+import { isDraftPage } from "./src/utils/DraftRoutes.res.mjs";
 
 // Post dates come from git history (src/utils/PostDates.res), the same
 // dates the byline shows, so the sitemap tells crawlers when a post's content
@@ -65,7 +66,8 @@ export default defineConfig({
     devPages,
     react(),
     sitemap({
-      filter: (page) => !shortLinks.has(page),
+      // Drafts (/drafts/) are unlisted: noindex, and out of the sitemap.
+      filter: (page) => !shortLinks.has(page) && !isDraftPage(page),
       serialize(item) {
         const slug = item.url.match(/\/blogs\/([a-z0-9-]+)\/?$/)?.[1];
         const date = slug && postUpdated(slug);

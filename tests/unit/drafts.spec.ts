@@ -119,3 +119,33 @@ test.describe("every built drafts page", () => {
 test("a built post still loads analytics", () => {
   expect(built(POST)).toContain(GTAG);
 });
+
+// Every built file outside dist/drafts/: pages, the RSS feed, llms.txt, the
+// sitemap, short links.
+const builtFiles = (dir = "dist"): string[] =>
+  fs.readdirSync(dir, { withFileTypes: true }).flatMap((e) => {
+    const p = `${dir}/${e.name}`;
+    if (e.isDirectory()) return p === "dist/drafts" || p === "dist/_astro" ? [] : builtFiles(p);
+    return /\.(html|xml|txt)$/.test(e.name) ? [p] : [];
+  });
+
+test("no draft is in the sitemap", () => {
+  const sitemaps = fs.readdirSync("dist").filter((f) => /^sitemap-.*\.xml$/.test(f));
+  expect(sitemaps.length).toBeGreaterThan(1);
+  for (const f of sitemaps) expect(fs.readFileSync(`dist/${f}`, "utf8"), f).not.toContain("/drafts/");
+});
+
+test("no draft is listed, linked or fed anywhere else on the site", () => {
+  const files = builtFiles();
+  // the blog list, the homepage, the feed and llms.txt are among them
+  for (const f of ["dist/index.html", "dist/blogs/index.html", "dist/rss.xml", "dist/llms.txt"]) {
+    expect(files).toContain(f);
+  }
+  // nothing links to a drafts page
+  expect(files.filter((f) => fs.readFileSync(f, "utf8").includes("/drafts/"))).toEqual([]);
+  // and no listing carries a draft. (A published post may already link to
+  // where a draft will be published, /blogs/<slug>; that is not a drafts page.)
+  const listings = [...files.filter((f) => /^dist\/sitemap-.*\.xml$/.test(f)), "dist/index.html", "dist/blogs/index.html", "dist/rss.xml", "dist/llms.txt"];
+  const listed = listings.filter((f) => DRAFTS.some(({ slug }) => fs.readFileSync(f, "utf8").includes(slug)));
+  expect(listed).toEqual([]);
+});
