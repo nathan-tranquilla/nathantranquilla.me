@@ -32,7 +32,8 @@ export interface Props {
     modifiedTime: string;
     tags: string[];
   };
-  /** An unlisted page (the drafts): asks search engines not to index or follow it. */
+  /** An unlisted page (the drafts): asks search engines not to index or
+      follow it, and loads no analytics. */
   noindex?: boolean;
 }
 
@@ -77,9 +78,10 @@ const breadcrumbSchema = {
       isProd is decided when the HTML is generated, not when it is served, so a
       production build opened from localhost (astro preview, a CI smoke run)
       used to report real page views into the live property. The tag is loaded
-      at runtime and only on the production hostname.
+      at runtime and only on the production hostname. Unlisted (noindex) pages
+      load none.
     */}
-    {isProd && (
+    {isProd && !noindex && (
       <script is:inline>
         (function () {
           if (window.location.hostname !== "nathantranquilla.me") return;

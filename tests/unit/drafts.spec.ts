@@ -1,4 +1,5 @@
 import { test, expect } from "@playwright/test";
+import fs from "node:fs";
 
 // Intent (2026-12-27): every draft in the root drafts/ folder can be read on
 // the live site at /drafts/<slug>/, styled exactly like a published post, with
@@ -99,4 +100,22 @@ test("the same quotes on a published page keep their Share buttons", async ({ pa
   await page.goto("/ui/quote-fixtures");
   await page.waitForLoadState("networkidle");
   await expect(page.locator('[data-fixture="markdown"] button[data-quote-share]').first()).toBeVisible();
+});
+
+// Analytics and the sitemap exist only in a build (gtag is left out under
+// `astro dev`), so these read what rake test built into dist/.
+const built = (path: string) => fs.readFileSync(`dist${path}index.html`, "utf8");
+const GTAG = "googletagmanager.com/gtag";
+
+test.describe("every built drafts page", () => {
+  for (const path of PAGES) {
+    test(`${path} loads no analytics`, () => {
+      expect(built(path)).not.toContain(GTAG);
+      expect(built(path)).not.toContain("G-MCZFYVP6CG");
+    });
+  }
+});
+
+test("a built post still loads analytics", () => {
+  expect(built(POST)).toContain(GTAG);
 });
