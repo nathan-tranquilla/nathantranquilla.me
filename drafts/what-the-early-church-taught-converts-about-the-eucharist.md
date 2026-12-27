@@ -31,14 +31,6 @@ Earlier posts: [What the Early Church Fathers Believed About the Eucharist](/blo
 
 Short answer: As truly the body and blood, in every catechism I checked. The teaching is first mentioned about 215, and the earliest lessons that survive are Cyril's, from about 350. They were given after baptism, not before. None teaches the Eucharist as only a memorial. Some call the bread a "figure" or "image" of the body, but in the same breath they call it the body, and the editors of these texts say the words did not mean a mere symbol.
 
-### Justin Martyr (about 155), First Apology 65
-
-Not a catechism: it is written to the emperor. It is the earliest account of what happened after a baptism, and it shows the newly baptized led straight to the Eucharist. What Justin says they receive is under Question 2.
-
-> But we, after we have thus washed him who has been convinced and has assented to our teaching, bring him to the place where those who are called brethren are assembled, in order that we may offer hearty prayers in common for ourselves and for the baptized [illuminated] person
-
-Source: Justin Martyr, [*First Apology* 65](https://ccel.org/ccel/schaff/anf01.viii.ii.lxv.html) (the page does not name a translator, ccel.org)
-
 ### Apostolic Tradition (about 215), chapter 23
 
 The earliest mention of teaching new believers about the Eucharist. At their first communion the bishop "shall explain the reason of all these things", but his explanation is not written down. The bread is made "an image of the body of Christ".
