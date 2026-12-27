@@ -1,0 +1,27 @@
+---
+// A draft from the root drafts/ folder, in the post layout with its draft
+// flag set: noindex, no comments, no Share, no analytics (intent 2026-12-27).
+// Linked from /drafts/ only.
+import { getCollection, render } from "astro:content";
+import Blog from "../../layouts/Blog.astro";
+import { slug as draftSlug } from "../../utils/DraftRoutes.res.mjs";
+
+export async function getStaticPaths() {
+  return (await getCollection("drafts")).flatMap((entry) => {
+    const slug = draftSlug(entry.id);
+    return slug ? [{ params: { slug }, props: { entry } }] : [];
+  });
+}
+
+const { slug } = Astro.params;
+const { entry } = Astro.props;
+const { Content, remarkPluginFrontmatter } = await render(entry);
+const { layout: _layout, ...data } = entry.data;
+// A draft may have no hash yet; the view-transition names need one that is
+// unique on the page and the same on /drafts/.
+const frontmatter = { ...data, ...remarkPluginFrontmatter, hash: data.hash ?? `draft-${slug}` };
+---
+
+<Blog frontmatter={frontmatter} rawContent={() => entry.body ?? ""} draft>
+  <Content />
+</Blog>
