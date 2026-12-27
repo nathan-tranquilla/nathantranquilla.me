@@ -7,6 +7,7 @@ import { choose as postKeywords } from "../utils/PostKeywords.res.mjs";
 import ViewCount from "../components/ViewCount.astro";
 import Button from "../components/ui/Button.astro";
 import PostMeta from "../components/ui/PostMeta.astro";
+import Tag from "../components/ui/Tag.astro";
 import ReadingProgress from "../components/ui/ReadingProgress.astro";
 import { proseWordCount, readingMinutes } from "../utils/reading";
 // Posts write callouts as plain HTML (data-ui="callout") and never import
@@ -33,7 +34,8 @@ const websiteUrl = "https://nathantranquilla.me";
 const logoUrl = new URL(faviconLogo.src, websiteUrl).href;
 const articleUrl = new URL(Astro.url.pathname, websiteUrl).href;
 const slug = Astro.url.pathname.replace(/^\/blogs\//, "").replace(/\/$/, "");
-const ogImage = `${websiteUrl}/og/${slug}.png`;
+// Drafts have no OG image of their own (src/pages/og/ draws the posts only).
+const ogImage = draft ? undefined : `${websiteUrl}/og/${slug}.png`;
 
 // Load build-time analytics data
 let viewCount = 0;
@@ -109,6 +111,7 @@ try {
       <header
         class="mb-12 border-b border-[var(--border-primary)] pb-8 md:pb-12"
       >
+        {draft && <p data-draft-label class="mb-4"><Tag>DRAFT</Tag></p>}
         <h1
           style={postTransition(frontmatter.hash, "title")}
           class="post-title"
@@ -123,8 +126,8 @@ try {
           hash={frontmatter.hash}
           minutes={minutes}
         >
-          <ViewCount slot="byline-end" count={viewCount} />
-          <Button
+          {!draft && <ViewCount slot="byline-end" count={viewCount} />}
+          {!draft && <Button
             slot="actions"
             classes="shrink-0"
             style="view-transition-name: post-share"
@@ -141,14 +144,15 @@ try {
               stroke="currentColor"
               stroke-width="1.4"
             ><path d="M0.7 9.3 9.3 0.7M2.5 0.7h6.8v6.8" /></svg>
-          </Button>
+          </Button>}
         </PostMeta>
       </header>
       <section class="blog-body">
         <slot />
       </section>
 
-      <section class="mt-12">
+      <!-- Not on a draft: a comment would open a public GitHub discussion. -->
+      {!draft && <section class="mt-12">
         <script
           src="https://giscus.app/client.js"
           data-repo="nathan-tranquilla/nathantranquilla.me"
@@ -166,7 +170,7 @@ try {
           async
           is:inline
         ></script>
-      </section>
+      </section>}
     </article>
   </Container>
 </Main>

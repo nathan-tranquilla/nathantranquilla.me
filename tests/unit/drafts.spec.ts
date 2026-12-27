@@ -54,3 +54,33 @@ test("a published post is still indexed", async ({ page }) => {
   await page.goto(POST);
   await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", /^index, follow/);
 });
+
+const GISCUS = 'script[src="https://giscus.app/client.js"]';
+const SHARE = "button[data-share]";
+
+test.describe("each draft's chrome", () => {
+  for (const { slug } of DRAFTS) {
+    test(`${slug} has no comment box and no Share button`, async ({ page }) => {
+      await page.goto(`/drafts/${slug}/`);
+      // a Giscus comment would open a public GitHub discussion
+      await expect(page.locator(GISCUS)).toHaveCount(0);
+      await expect(page.locator(SHARE)).toHaveCount(0);
+      await expect(page.getByRole("button", { name: /share/i })).toHaveCount(0);
+    });
+
+    test(`${slug} is labelled a draft above its title`, async ({ page }) => {
+      await page.goto(`/drafts/${slug}/`);
+      const label = page.locator('article header [data-draft-label] [data-ui="tag"]');
+      await expect(label).toHaveText("DRAFT");
+      const [labelBox, titleBox] = [await label.boundingBox(), await page.locator("article header h1").boundingBox()];
+      expect(labelBox!.y + labelBox!.height).toBeLessThanOrEqual(titleBox!.y);
+    });
+  }
+});
+
+test("a published post keeps its comment box and Share button, and no draft label", async ({ page }) => {
+  await page.goto(POST);
+  await expect(page.locator(GISCUS)).toHaveCount(1);
+  await expect(page.locator(SHARE)).toHaveCount(1);
+  await expect(page.locator("[data-draft-label]")).toHaveCount(0);
+});
