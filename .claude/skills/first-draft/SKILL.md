@@ -184,6 +184,8 @@ was moved and why.
 Link to related posts on this site where the text already gestures at one; the SEO
 specs check that posts link to other posts.
 
+**One block quote per source.** Never put two block quotes next to each other. When several passages come from the same source, join them in one block quote with `…` on its own line between them (`>`, `> …`, `>`), followed by the one `Source:` line.
+
 ## Frontmatter
 
 ```

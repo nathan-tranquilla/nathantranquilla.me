@@ -34,6 +34,7 @@ description: Review, critique and edit blog post drafts, preserving the author's
 - Keep paragraphs short. Three to five sentences max.
 - Numbered lists should use consistent parallel structure.
 - Code references use backticks (e.g. `.claude/skills/`).
+- **One block quote per source.** Never put two block quotes next to each other. When several passages come from the same source, join them in one block quote with `…` on its own line between them (`>`, `> …`, `>`), followed by the one `Source:` line.
 
 ## Pre-publish Checklist
 
