@@ -36,7 +36,9 @@ Short answer: As truly the body and blood, in every catechism I checked. The tea
 The earliest mention of teaching new believers about the Eucharist. At their first communion the bishop "shall explain the reason of all these things", but his explanation is not written down. The bread is made "an image of the body of Christ".
 
 > And then the offering is immediately brought by the deacons to the bishop, and by thanksgiving he shall make the bread into an image of the body of Christ, and the cup of wine mixed with water according to the likeness of the blood, which is shed for all who believe in him.
-
+>
+> …
+>
 > The bishop shall explain the reason of all these things to those who partake. And when he breaks the bread and distributes the fragments he shall say: The heavenly bread in Christ Jesus. And the recipient shall say, Amen.
 
 Source: Hippolytus (attributed), [*Apostolic Tradition* 23](https://gutenberg.org/cache/epub/61614/pg61614-images.html) (Burton Scott Easton translation, 1934, Project Gutenberg). Easton dates it "close to 217".
@@ -70,7 +72,9 @@ Source: Cyril of Jerusalem, [*Catechetical Lecture* 22 (Mystagogical 4), section
 He tells new believers to trust faith over what the bread looks and tastes like.
 
 > Consider therefore the Bread and the Wine not as bare elements, for they are, according to the Lord's declaration, the Body and Blood of Christ; for even though sense suggests this to thee, yet let faith establish thee.
-
+>
+> …
+>
 > the seeming bread is not bread, though sensible to taste, but the Body of Christ; and that the seeming wine is not wine, though the taste will have it so, but the Blood of Christ
 
 Source: Cyril of Jerusalem, [*Catechetical Lecture* 22 (Mystagogical 4), sections 6 and 9](https://ccel.org/ccel/schaff/npnf207.ii.xxvi.html) (NPNF translation, ccel.org)
@@ -100,7 +104,9 @@ Source: Gregory of Nyssa, [*Great Catechism* 37](https://ccel.org/ccel/schaff/np
 Spoken to the newly baptized. Ambrose answers the beginner's own objection: it still looks like bread.
 
 > Perhaps you will say, "I see something else, how is it that you assert that I receive the Body of Christ?" And this is the point which remains for us to prove.
-
+>
+> …
+>
 > Let us prove that this is not what nature made, but what the blessing consecrated, and the power of blessing is greater than that of nature, because by blessing nature itself is changed.
 
 Source: Ambrose of Milan, [*On the Mysteries* 9.50](https://ccel.org/ccel/schaff/npnf210.iv.v.x.html) (NPNF translation, ccel.org)
@@ -156,7 +162,9 @@ Source: [*Didache* 14:1](https://ccel.org/ccel/schaff/anf07.viii.iii.xiv.html) (
 Justin describes the service to outsiders. He gives both "remembrance" and "This is my body" as Christ's words, and says the food is not common bread but the flesh and blood of Jesus.
 
 > For not as common bread and common drink do we receive these; but in like manner as Jesus Christ our Saviour, having been made flesh by the Word of God, had both flesh and blood for our salvation, so likewise have we been taught that the food which is blessed by the prayer of His word, and from which our blood and flesh by transmutation are nourished, is the flesh and blood of that Jesus who was made flesh.
-
+>
+> …
+>
 > that Jesus took bread, and when He had given thanks, said, "This do ye in remembrance of Me, this is My body;" and that, after the same manner, having taken the cup and given thanks, He said, "This is My blood;"
 
 Source: Justin Martyr, [*First Apology* 66](https://ccel.org/ccel/schaff/anf01.viii.ii.lxvi.html) (the page does not name a translator, ccel.org)
@@ -166,9 +174,13 @@ Source: Justin Martyr, [*First Apology* 66](https://ccel.org/ccel/schaff/anf01.v
 The oldest full Eucharistic prayer that survives. In order: Christ's words, the remembrance of his death and resurrection, the offering of the bread and cup, and the prayer for the Spirit to come on them.
 
 > Take, eat: this is my body, which is broken for you. And likewise also the cup, saying: This is my blood, which is shed for you.
-
+>
+> …
+>
 > Having in memory, therefore, his death and resurrection, we offer to thee the bread and the cup, yielding thee thanks, because thou hast counted us worthy to stand before thee and to minister to thee.
-
+>
+> …
+>
 > And we pray thee that thou wouldest send thy Holy Spirit upon the offerings of thy holy church
 
 Source: Hippolytus (attributed), [*Apostolic Tradition* 4.9, 4.11 and 4.12](https://gutenberg.org/cache/epub/61614/pg61614-images.html) (Burton Scott Easton translation, 1934, Project Gutenberg)
@@ -190,11 +202,17 @@ Source: [*Apostolic Tradition* 32.2](https://gutenberg.org/cache/epub/61614/pg61
 The same order as the Apostolic Tradition, at greater length: remembrance, offering, then the Spirit, and communion given with the words "The body of Christ".
 
 > Being mindful, therefore, of His passion, and death, and resurrection from the dead, and return into the heavens, and His future second appearing
-
+>
+> …
+>
 > we offer to Thee, our King and our God, according to His constitution, this bread and this cup
-
+>
+> …
+>
 > send down upon this sacrifice Thine Holy Spirit, the Witness of the Lord Jesus' sufferings, that He may show this bread to be the body of Thy Christ, and the cup to be the blood of Thy Christ
-
+>
+> …
+>
 > And let the bishop give the oblation, saying, The body of Christ; and let him that receiveth say, Amen.
 
 Source: [*Apostolic Constitutions* 8.12 and 8.13](https://ccel.org/ccel/schaff/anf07.ix.ix.ii.html) (the page does not name a translator, ccel.org)
@@ -212,9 +230,13 @@ Source: [*Divine Liturgy of James*](https://ccel.org/ccel/schaff/anf07.xii.ii.ht
 Used in Alexandria. It asks the Spirit to make the bread the body, and gives communion with the words "The holy body".
 
 > Send down upon us also and upon this bread and upon these chalices Thy Holy Spirit, that by His all-powerful and divine influence He may sanctify and consecrate them, and make this bread the body.
-
+>
+> …
+>
 > The holy body.
-
+>
+> …
+>
 > The precious blood of our Lord, and God, and Saviour.
 
 Source: [*Divine Liturgy of Mark*](https://ccel.org/ccel/schaff/anf07.xii.iii.html) (George Ross Merry translation, ANF 7, ccel.org)
@@ -224,7 +246,9 @@ Source: [*Divine Liturgy of Mark*](https://ccel.org/ccel/schaff/anf07.xii.iii.ht
 Used in the Church of the East. It names the command to remember and calls the offering a sacrifice, then asks the Spirit to rest on it.
 
 > May Christ, who was offered for our salvation, and commanded us to commemorate His death and His resurrection, Himself receive this sacrifice from the hands of our weakness
-
+>
+> …
+>
 > may Thy Holy Spirit come, O Lord, and rest upon this oblation of Thy servants which they offer, and bless and sanctify it
 
 Source: [*Liturgy of the Blessed Apostles* (Addai and Mari)](https://ccel.org/ccel/schaff/anf07.xii.iv.html) (Donaldson translation from Renaudot's Latin, ANF 7, ccel.org)
