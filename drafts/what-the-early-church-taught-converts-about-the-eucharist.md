@@ -118,7 +118,7 @@ After their lessons, converts joined the liturgy. Its prayers show in practice w
 
 *Premise: liturgies spell out what was done and prayed, so they show what the Church believed without needing interpretation.*
 
-Short answer: As truly the body and blood, from Justin (about 155) on. The liturgies do remember Christ's death, as he commanded. But the remembering comes in the same prayer that offers the bread and cup and asks the Holy Spirit to make them his body and blood. The same prayer remembers his death and calls the bread his body.
+Short answer: As truly the body and blood, from Justin (about 155) on. The liturgies do remember Christ's death, as he commanded. But the remembering comes in the same prayer that offers the bread and cup and asks the Holy Spirit to make them his body and blood.
 
 ### Justin Martyr (about 155), First Apology 66
 
