@@ -1,5 +1,6 @@
 import { test, expect } from "@playwright/test";
 import fs from "node:fs";
+import path from "node:path";
 
 // Intent (2026-12-27): every draft in the root drafts/ folder can be read on
 // the live site at /drafts/<slug>/, styled exactly like a published post, with
@@ -148,4 +149,21 @@ test("no draft is listed, linked or fed anywhere else on the site", () => {
   const listings = [...files.filter((f) => /^dist\/sitemap-.*\.xml$/.test(f)), "dist/index.html", "dist/blogs/index.html", "dist/rss.xml", "dist/llms.txt"];
   const listed = listings.filter((f) => DRAFTS.some(({ slug }) => fs.readFileSync(f, "utf8").includes(slug)));
   expect(listed).toEqual([]);
+});
+
+// Publishing is unchanged: moving a draft into src/pages/blogs/ makes it a
+// post, and it leaves /drafts/ because /drafts/ is drawn from drafts/ alone.
+test("the drafts index lists exactly the files in drafts/", async ({ page }) => {
+  const files = fs.readdirSync("drafts").filter((f) => /^[^_.].*\.md$/.test(f)).map((f) => f.replace(/\.md$/, ""));
+  await page.goto("/drafts/");
+  const hrefs = await page.locator('main [data-ui="post-entry"] a').evaluateAll((as) => as.map((a) => a.getAttribute("href")));
+  expect(hrefs.sort()).toEqual(files.map((slug) => `/drafts/${slug}/`).sort());
+});
+
+test("each draft's layout resolves once it is moved into src/pages/blogs/", () => {
+  for (const f of fs.readdirSync("drafts").filter((f) => f.endsWith(".md"))) {
+    const layout = fs.readFileSync(`drafts/${f}`, "utf8").match(/^layout:\s*"?([^"\n]+)"?\s*$/m)?.[1];
+    expect(layout, f).toBeDefined();
+    expect(fs.existsSync(path.resolve("src/pages/blogs", layout!)), f).toBe(true);
+  }
 });
