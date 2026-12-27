@@ -191,9 +191,9 @@ The other reading is that the Didache treats the food as holy, keeps it from the
 
 ## Was It a Later Development?
 
-Most of the catechisms are from after 350, so a reader could fairly ask whether this teaching grew up late. The liturgies answer that: the same pattern, remembering Christ's death and receiving his body and blood in one act, is in Justin about 155. So do the letters and treatises. The [earlier post](/blogs/the-eucharist-six-questions-with-patristic-sources/) shows the Fathers who wrote before any catechism saying the same thing. Three of its strongest witnesses, all from before 200:
+Most of the catechisms are from after 350, so a reader could fairly ask whether this teaching grew up late. The liturgies answer that: the same pattern, remembering Christ's death and receiving his body and blood in one act, is in Justin about 155. So do the letters and treatises. The [earlier post](/blogs/the-eucharist-six-questions-with-patristic-sources/) shows the Fathers who wrote before any catechism saying the same thing. Three of its strongest witnesses, all from before 200, come from two men who stand close to the apostles.
 
-Ignatius of Antioch (about 110), warning against teachers who stay away from the Eucharist:
+Ignatius of Antioch (about 110) was, in Eusebius's words, "chosen bishop of Antioch, second in succession to Peter" ([*Church History* 3.36](https://ccel.org/ccel/schaff/npnf201.iii.viii.xxxvi.html)). He also wrote a [letter to Polycarp](https://ccel.org/ccel/schaff/anf01.v.viii.html), bishop of Smyrna, the teacher of Irenaeus below. Here he warns against teachers who stay away from the Eucharist:
 
 > They abstain from eucharist (thanksgiving) and prayer, because they allow not that the eucharist is the flesh of our Savior Jesus Christ, which flesh suffered for our sins, and which the Father of His goodness raised up.
 
@@ -205,7 +205,7 @@ Ignatius again, on his way to martyrdom:
 
 Source: Ignatius, [*Romans* 7](https://ccel.org/ccel/schaff/anf01.v.v.vii.html) (Roberts-Donaldson translation, ccel.org)
 
-Irenaeus (about 180), on what the bread becomes after the prayer:
+Irenaeus (about 180) learned from that same Polycarp. He says Polycarp "was not only instructed by apostles" but was "by apostles in Asia, appointed bishop of the Church in Smyrna, whom I also saw in my early youth" ([*Against Heresies* 3.3.4](https://ccel.org/ccel/schaff/anf01.ix.iv.iv.html)). In a letter Eusebius kept, he remembers Polycarp telling "of his intercourse with John and with the others who had seen the Lord" ([*Church History* 5.20](https://ccel.org/ccel/schaff/npnf201.iii.x.xxi.html)). So Irenaeus is a student of a student of John. Here he says what the bread becomes after the prayer:
 
 > For as the bread, which is produced from the earth, when it receives the invocation of God, is no longer common bread, but the Eucharist, consisting of two realities, earthly and heavenly; so also our bodies, when they receive the Eucharist, are no longer corruptible, having the hope of the resurrection to eternity.
 
