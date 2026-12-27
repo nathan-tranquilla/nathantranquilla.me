@@ -1,10 +1,29 @@
 {
-  "generatedAt": "2026-12-26T11:01:34.055Z",
+  "generatedAt": "2026-12-27T11:01:41.796Z",
   "ranges": {
     "7": {
-      "startDate": "2026-12-20",
-      "endDate": "2026-12-26",
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-27",
       "posts": {
+        "the-eucharist-six-questions-with-patristic-sources": {
+          "sessions": 5,
+          "channels": {
+            "direct": 5,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 5,
+          "engagedSecondsPerView": 45,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
         "taking-responsibility-for-your-ai-generated-code": {
           "sessions": 4,
           "channels": {
@@ -24,10 +43,10 @@
             "total": 0
           }
         },
-        "the-eucharist-six-questions-with-patristic-sources": {
-          "sessions": 4,
+        "who-may-administer-the-eucharist": {
+          "sessions": 3,
           "channels": {
-            "direct": 4,
+            "direct": 3,
             "social": 0,
             "search": 0,
             "referral": 0,
@@ -35,27 +54,36 @@
           },
           "sources": [],
           "shortLinkVisits": 0,
-          "views": 4,
-          "engagedSecondsPerView": 56,
+          "views": 3,
+          "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
             "clipboard": 0,
             "total": 0
           }
         },
-        "who-may-administer-the-eucharist": {
-          "sessions": 2,
+        "from-the-brethren-to-orthodoxy": {
+          "sessions": 4,
           "channels": {
             "direct": 2,
             "social": 0,
-            "search": 0,
-            "referral": 0,
+            "search": 1,
+            "referral": 1,
             "other": 0
           },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 2,
-          "engagedSecondsPerView": 0,
+          "sources": [
+            {
+              "source": "google",
+              "sessions": 1
+            },
+            {
+              "source": "share",
+              "sessions": 1
+            }
+          ],
+          "shortLinkVisits": 1,
+          "views": 6,
+          "engagedSecondsPerView": 193,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -75,53 +103,6 @@
           "shortLinkVisits": 0,
           "views": 1,
           "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "coding-is-not-for-humans": {
-          "sessions": 1,
-          "channels": {
-            "direct": 1,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 1,
-          "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "from-the-brethren-to-orthodoxy": {
-          "sessions": 3,
-          "channels": {
-            "direct": 1,
-            "social": 0,
-            "search": 1,
-            "referral": 1,
-            "other": 0
-          },
-          "sources": [
-            {
-              "source": "google",
-              "sessions": 1
-            },
-            {
-              "source": "share",
-              "sessions": 1
-            }
-          ],
-          "shortLinkVisits": 1,
-          "views": 5,
-          "engagedSecondsPerView": 232,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -170,12 +151,31 @@
             "clipboard": 0,
             "total": 0
           }
+        },
+        "why-every-desk-job-is-becoming-an-ai-apprenticeship": {
+          "sessions": 1,
+          "channels": {
+            "direct": 1,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 1,
+          "engagedSecondsPerView": 5,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
         }
       }
     },
     "30": {
-      "startDate": "2026-11-27",
-      "endDate": "2026-12-26",
+      "startDate": "2026-11-28",
+      "endDate": "2026-12-27",
       "posts": {
         "filling-the-test-driven-development-gap-between-figma-and-your-component": {
           "sessions": 7,
@@ -195,6 +195,30 @@
           "shortLinkVisits": 0,
           "views": 8,
           "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
+        "the-eucharist-six-questions-with-patristic-sources": {
+          "sessions": 7,
+          "channels": {
+            "direct": 5,
+            "social": 0,
+            "search": 0,
+            "referral": 2,
+            "other": 0
+          },
+          "sources": [
+            {
+              "source": "share",
+              "sessions": 2
+            }
+          ],
+          "shortLinkVisits": 2,
+          "views": 8,
+          "engagedSecondsPerView": 47,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -225,24 +249,19 @@
             "total": 0
           }
         },
-        "the-eucharist-six-questions-with-patristic-sources": {
-          "sessions": 6,
+        "why-every-desk-job-is-becoming-an-ai-apprenticeship": {
+          "sessions": 4,
           "channels": {
             "direct": 4,
             "social": 0,
             "search": 0,
-            "referral": 2,
+            "referral": 0,
             "other": 0
           },
-          "sources": [
-            {
-              "source": "share",
-              "sessions": 2
-            }
-          ],
-          "shortLinkVisits": 2,
-          "views": 7,
-          "engagedSecondsPerView": 54,
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 4,
+          "engagedSecondsPerView": 4,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -268,7 +287,7 @@
             "total": 0
           }
         },
-        "why-every-desk-job-is-becoming-an-ai-apprenticeship": {
+        "who-may-administer-the-eucharist": {
           "sessions": 3,
           "channels": {
             "direct": 3,
@@ -280,7 +299,7 @@
           "sources": [],
           "shortLinkVisits": 0,
           "views": 3,
-          "engagedSecondsPerView": 3,
+          "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -306,6 +325,34 @@
             "total": 0
           }
         },
+        "from-the-brethren-to-orthodoxy": {
+          "sessions": 4,
+          "channels": {
+            "direct": 2,
+            "social": 0,
+            "search": 1,
+            "referral": 1,
+            "other": 0
+          },
+          "sources": [
+            {
+              "source": "google",
+              "sessions": 1
+            },
+            {
+              "source": "share",
+              "sessions": 1
+            }
+          ],
+          "shortLinkVisits": 1,
+          "views": 6,
+          "engagedSecondsPerView": 193,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
         "the-reality-of-rescript-optimization-claims": {
           "sessions": 2,
           "channels": {
@@ -325,25 +372,6 @@
             "total": 0
           }
         },
-        "who-may-administer-the-eucharist": {
-          "sessions": 2,
-          "channels": {
-            "direct": 2,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 2,
-          "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
         "ai-powered-video-curation-from-naive-search-to-confident-matches": {
           "sessions": 1,
           "channels": {
@@ -357,34 +385,6 @@
           "shortLinkVisits": 0,
           "views": 1,
           "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "from-the-brethren-to-orthodoxy": {
-          "sessions": 3,
-          "channels": {
-            "direct": 1,
-            "social": 0,
-            "search": 1,
-            "referral": 1,
-            "other": 0
-          },
-          "sources": [
-            {
-              "source": "google",
-              "sessions": 1
-            },
-            {
-              "source": "share",
-              "sessions": 1
-            }
-          ],
-          "shortLinkVisits": 1,
-          "views": 5,
-          "engagedSecondsPerView": 232,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -532,8 +532,8 @@
       }
     },
     "90": {
-      "startDate": "2026-09-28",
-      "endDate": "2026-12-26",
+      "startDate": "2026-09-29",
+      "endDate": "2026-12-27",
       "posts": {
         "taking-responsibility-for-your-ai-generated-code": {
           "sessions": 22,
@@ -596,9 +596,9 @@
           }
         },
         "why-every-desk-job-is-becoming-an-ai-apprenticeship": {
-          "sessions": 9,
+          "sessions": 10,
           "channels": {
-            "direct": 9,
+            "direct": 10,
             "social": 0,
             "search": 0,
             "referral": 0,
@@ -606,7 +606,7 @@
           },
           "sources": [],
           "shortLinkVisits": 0,
-          "views": 9,
+          "views": 10,
           "engagedSecondsPerView": 3,
           "shares": {
             "native": 0,
@@ -695,6 +695,30 @@
             "total": 0
           }
         },
+        "the-eucharist-six-questions-with-patristic-sources": {
+          "sessions": 7,
+          "channels": {
+            "direct": 5,
+            "social": 0,
+            "search": 0,
+            "referral": 2,
+            "other": 0
+          },
+          "sources": [
+            {
+              "source": "share",
+              "sessions": 2
+            }
+          ],
+          "shortLinkVisits": 2,
+          "views": 8,
+          "engagedSecondsPerView": 47,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
         "5-ways-rescript-fixes-typescript": {
           "sessions": 4,
           "channels": {
@@ -758,51 +782,23 @@
           }
         },
         "teach-claude-your-project-once-benefit-forever": {
-          "sessions": 6,
+          "sessions": 5,
           "channels": {
             "direct": 4,
             "social": 0,
             "search": 1,
-            "referral": 1,
+            "referral": 0,
             "other": 0
           },
           "sources": [
             {
               "source": "google",
               "sessions": 1
-            },
-            {
-              "source": "teams.public.onecdn.static.microsoft",
-              "sessions": 1
             }
           ],
           "shortLinkVisits": 0,
-          "views": 8,
-          "engagedSecondsPerView": 10,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "the-eucharist-six-questions-with-patristic-sources": {
-          "sessions": 6,
-          "channels": {
-            "direct": 4,
-            "social": 0,
-            "search": 0,
-            "referral": 2,
-            "other": 0
-          },
-          "sources": [
-            {
-              "source": "share",
-              "sessions": 2
-            }
-          ],
-          "shortLinkVisits": 2,
           "views": 7,
-          "engagedSecondsPerView": 54,
+          "engagedSecondsPerView": 11,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -867,9 +863,9 @@
           }
         },
         "who-may-administer-the-eucharist": {
-          "sessions": 2,
+          "sessions": 3,
           "channels": {
-            "direct": 2,
+            "direct": 3,
             "social": 0,
             "search": 0,
             "referral": 0,
@@ -877,7 +873,7 @@
           },
           "sources": [],
           "shortLinkVisits": 0,
-          "views": 2,
+          "views": 3,
           "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
@@ -886,9 +882,9 @@
           }
         },
         "from-the-brethren-to-orthodoxy": {
-          "sessions": 3,
+          "sessions": 4,
           "channels": {
-            "direct": 1,
+            "direct": 2,
             "social": 0,
             "search": 1,
             "referral": 1,
@@ -905,8 +901,8 @@
             }
           ],
           "shortLinkVisits": 1,
-          "views": 5,
-          "engagedSecondsPerView": 232,
+          "views": 6,
+          "engagedSecondsPerView": 193,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -940,8 +936,8 @@
       }
     },
     "prev7": {
-      "startDate": "2026-12-13",
-      "endDate": "2026-12-19",
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-20",
       "posts": {
         "the-eucharist-six-questions-with-patristic-sources": {
           "sessions": 2,
@@ -967,7 +963,7 @@
             "total": 0
           }
         },
-        "filling-the-test-driven-development-gap-between-figma-and-your-component": {
+        "coding-is-not-for-humans": {
           "sessions": 1,
           "channels": {
             "direct": 1,
@@ -986,7 +982,7 @@
             "total": 0
           }
         },
-        "why-every-desk-job-is-becoming-an-ai-apprenticeship": {
+        "filling-the-test-driven-development-gap-between-figma-and-your-component": {
           "sessions": 1,
           "channels": {
             "direct": 1,
@@ -998,7 +994,7 @@
           "sources": [],
           "shortLinkVisits": 0,
           "views": 1,
-          "engagedSecondsPerView": 4,
+          "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -1009,7 +1005,7 @@
     },
     "all": {
       "startDate": "2015-08-14",
-      "endDate": "2026-12-26",
+      "endDate": "2026-12-27",
       "posts": {
         "i-am-a-web-developer-and-here-is-why-i-dont-use-typescript": {
           "sessions": 41,
@@ -1114,29 +1110,10 @@
             "total": 2
           }
         },
-        "typescript-has-a-big-problem": {
-          "sessions": 22,
-          "channels": {
-            "direct": 22,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 24,
-          "engagedSecondsPerView": 3,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
         "why-every-desk-job-is-becoming-an-ai-apprenticeship": {
-          "sessions": 27,
+          "sessions": 28,
           "channels": {
-            "direct": 22,
+            "direct": 23,
             "social": 4,
             "search": 0,
             "referral": 0,
@@ -1153,8 +1130,27 @@
             }
           ],
           "shortLinkVisits": 0,
-          "views": 32,
-          "engagedSecondsPerView": 17,
+          "views": 33,
+          "engagedSecondsPerView": 16,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
+        "typescript-has-a-big-problem": {
+          "sessions": 22,
+          "channels": {
+            "direct": 22,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 24,
+          "engagedSecondsPerView": 3,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -1449,9 +1445,9 @@
           }
         },
         "the-eucharist-six-questions-with-patristic-sources": {
-          "sessions": 6,
+          "sessions": 7,
           "channels": {
-            "direct": 4,
+            "direct": 5,
             "social": 0,
             "search": 0,
             "referral": 2,
@@ -1464,8 +1460,8 @@
             }
           ],
           "shortLinkVisits": 2,
-          "views": 7,
-          "engagedSecondsPerView": 54,
+          "views": 8,
+          "engagedSecondsPerView": 47,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -1473,9 +1469,9 @@
           }
         },
         "who-may-administer-the-eucharist": {
-          "sessions": 2,
+          "sessions": 3,
           "channels": {
-            "direct": 2,
+            "direct": 3,
             "social": 0,
             "search": 0,
             "referral": 0,
@@ -1483,7 +1479,7 @@
           },
           "sources": [],
           "shortLinkVisits": 0,
-          "views": 2,
+          "views": 3,
           "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
@@ -1492,9 +1488,9 @@
           }
         },
         "from-the-brethren-to-orthodoxy": {
-          "sessions": 3,
+          "sessions": 4,
           "channels": {
-            "direct": 1,
+            "direct": 2,
             "social": 0,
             "search": 1,
             "referral": 1,
@@ -1511,8 +1507,8 @@
             }
           ],
           "shortLinkVisits": 1,
-          "views": 5,
-          "engagedSecondsPerView": 232,
+          "views": 6,
+          "engagedSecondsPerView": 193,
           "shares": {
             "native": 0,
             "clipboard": 0,
