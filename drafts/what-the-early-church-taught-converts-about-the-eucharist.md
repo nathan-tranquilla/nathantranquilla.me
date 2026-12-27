@@ -1,11 +1,12 @@
 ---
 layout: ../../layouts/Blog.astro
-title: The Eucharist in the Catechisms and Early Liturgies
-description: "Was the Eucharist only a memorial, or truly Christ's body and blood? Two plain early sources answer: lessons for new believers and the prayers of the service."
+title: "What the Early Church Taught Converts About the Eucharist, and What Its Early Liturgies Show"
+description: "What early catechisms taught converts about the Eucharist, and what the early liturgies prayed: only a memorial, or truly the body and blood of Christ?"
 hash: "up8urg"
 author: Nathan Tranquilla
 date: "2026/12/27"
 tags: ["Theology"]
+keywords: ["Eucharist", "real presence", "early Church Fathers", "catechism", "converts", "early Christian liturgy", "Cyril of Jerusalem", "Ambrose of Milan", "Apostolic Tradition", "Didache"]
 externalLinksInNewTab: true
 quoteSources: true
 draft: true
@@ -133,6 +134,8 @@ The strongest early text for a symbolic reading is not a catechism. Tertullian (
 Source: Tertullian, [*Against Marcion* 4.40](https://ccel.org/ccel/schaff/anf03.v.iv.v.xl.html) (the page does not name a translator, ccel.org)
 
 ## Question 2
+
+After their lessons, converts joined the liturgy. Its prayers show in practice what they had been taught to believe.
 
 *Do the early writings that set out the order of the liturgy treat the bread and wine as only a memorial, or as truly the body and blood of Christ?*
 
