@@ -191,7 +191,33 @@ The other reading is that the Didache treats the food as holy, keeps it from the
 
 ## Was It a Later Development?
 
-Most of the catechisms are from after 350, so a reader could fairly ask whether this teaching grew up late. The liturgies answer that. The same pattern, remembering Christ's death and receiving his body and blood in one act, is in Justin about 155. Earlier still, about 110, Ignatius calls the Eucharist "the flesh of our Savior Jesus Christ" (see the [earlier post](/blogs/the-eucharist-six-questions-with-patristic-sources/)). The later catechisms explain to beginners what the Church had already been praying for about two centuries.
+Most of the catechisms are from after 350, so a reader could fairly ask whether this teaching grew up late. The liturgies answer that: the same pattern, remembering Christ's death and receiving his body and blood in one act, is in Justin about 155. So do the letters and treatises. The [earlier post](/blogs/the-eucharist-six-questions-with-patristic-sources/) shows the Fathers who wrote before any catechism saying the same thing. Three of its strongest witnesses, all from before 200:
+
+Ignatius of Antioch (about 110), warning against teachers who stay away from the Eucharist:
+
+> They abstain from eucharist (thanksgiving) and prayer, because they allow not that the eucharist is the flesh of our Savior Jesus Christ, which flesh suffered for our sins, and which the Father of His goodness raised up.
+
+Source: Ignatius of Antioch, [*Smyrnaeans* 6](https://ccel.org/ccel/lightfoot/fathers.ii.viii.html) (Lightfoot translation, ccel.org)
+
+Ignatius again, on his way to martyrdom:
+
+> I have no delight in corruptible food, nor in the pleasures of this life. I desire the bread of God, the heavenly bread, the bread of life, which is the flesh of Jesus Christ, the Son of God, who became afterwards of the seed of David and Abraham; and I desire the drink of God, namely His blood, which is incorruptible love and eternal life.
+
+Source: Ignatius, [*Romans* 7](https://ccel.org/ccel/schaff/anf01.v.v.vii.html) (Roberts-Donaldson translation, ccel.org)
+
+Irenaeus (about 180), on what the bread becomes after the prayer:
+
+> For as the bread, which is produced from the earth, when it receives the invocation of God, is no longer common bread, but the Eucharist, consisting of two realities, earthly and heavenly; so also our bodies, when they receive the Eucharist, are no longer corruptible, having the hope of the resurrection to eternity.
+
+Source: Irenaeus, [*Against Heresies* 4.18.5](https://ccel.org/ccel/schaff/anf01.ix.vi.xix.html) (Roberts-Donaldson translation, ccel.org)
+
+Why, then, do the catechisms come so late? The Apostolic Tradition gives one reason. It tells the bishop to teach the rest in private, after baptism, and to keep it from unbelievers.
+
+> Yet if there is any other thing that ought to be told [to converts], let the bishop impart it to them privately after their baptism; let not unbelievers know it, until they are baptized
+
+Source: Hippolytus (attributed), [*Apostolic Tradition* 23.14](https://gutenberg.org/cache/epub/61614/pg61614-images.html) (Burton Scott Easton translation, 1934, Project Gutenberg). The bracketed words are Easton's.
+
+So the earliest lessons were spoken, and not written down. My guess is that written catechisms are also a sign of a more formal, structured Church. Already by about 215, the Apostolic Tradition has converts "spend three years as hearers of the word". Once teaching new believers was an ordered course like that, writing the lessons down was the natural next step. If so, the catechisms add no new belief. They set down for beginners what the Church had been praying for about two centuries.
 
 ## Notes
 
