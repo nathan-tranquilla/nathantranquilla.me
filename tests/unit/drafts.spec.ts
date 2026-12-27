@@ -84,3 +84,19 @@ test("a published post keeps its comment box and Share button, and no draft labe
   await expect(page.locator(SHARE)).toHaveCount(1);
   await expect(page.locator("[data-draft-label]")).toHaveCount(0);
 });
+
+// Neither draft quotes a source yet; the dev-only fixture renders quotes
+// through the post layout with the draft flag (src/dev/draft-fixture.astro).
+test("a draft's quotes have no Share button", async ({ page }) => {
+  await page.goto("/ui/draft-fixture");
+  await page.waitForLoadState("networkidle");
+  await expect(page.locator("article figure[data-quote]").first()).toBeVisible();
+  await expect(page.locator("button[data-quote-share]")).toHaveCount(0);
+  await expect(page.getByRole("button", { name: /share/i })).toHaveCount(0);
+});
+
+test("the same quotes on a published page keep their Share buttons", async ({ page }) => {
+  await page.goto("/ui/quote-fixtures");
+  await page.waitForLoadState("networkidle");
+  await expect(page.locator('[data-fixture="markdown"] button[data-quote-share]').first()).toBeVisible();
+});

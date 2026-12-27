@@ -9,6 +9,8 @@
 //     never this site's. No `url` field: some share targets drop the text
 //     when one is given. The analytics carry the citation and the message's
 //     build-time hash (quote_version), never the quote's words.
+//     On a draft (inside [data-draft], src/layouts/Blog.astro) they are
+//     removed instead: a draft is not for sharing (intent 2026-12-27).
 //   - Section links (a[data-section-link]): without JS a plain anchor; with
 //     it, a click copies the section's full URL and updates the address bar
 //     without the jump to the anchor.
@@ -61,6 +63,7 @@ export function trackShare(
 }
 
 function wireQuote(share: HTMLButtonElement) {
+  if (share.closest("[data-draft]")) return share.remove();
   share.hidden = false;
   share.addEventListener("click", async () => {
     const { citation = "", text = "", quoteVersion = "" } = share.dataset;

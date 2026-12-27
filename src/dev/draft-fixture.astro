@@ -1,0 +1,17 @@
+---
+// Test fixture for a draft with quotes (tests/unit/drafts.spec.ts). Neither
+// draft in drafts/ quotes a source, so this renders the quote fixture through
+// the post layout with its draft flag set, as src/pages/drafts/[slug].astro
+// does. Dev only: astro.config.mjs injects it under `astro dev` and nowhere
+// else.
+import Blog from "../layouts/Blog.astro";
+import { Content, frontmatter, rawContent } from "./fixtures/drift.md";
+---
+
+<Blog
+  frontmatter={{ ...frontmatter, author: "Nathan Tranquilla", date: "2026/12/27", hash: "draft-fixture" }}
+  rawContent={rawContent}
+  draft
+>
+  <Content />
+</Blog>
