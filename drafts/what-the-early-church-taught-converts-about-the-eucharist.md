@@ -118,7 +118,7 @@ After their lessons, converts joined the liturgy. Its prayers show in practice w
 
 *Premise: liturgies spell out what was done and prayed, so they show what the Church believed without needing interpretation.*
 
-Short answer: As truly the body and blood, from Justin (about 155) on. The liturgies do remember Christ's death, as he commanded. But the remembering comes in the same prayer that offers the bread and cup and asks the Holy Spirit to make them his body and blood. The memorial is how they pray; the body and blood is what they receive.
+Short answer: As truly the body and blood, from Justin (about 155) on. The liturgies do remember Christ's death, as he commanded. But the remembering comes in the same prayer that offers the bread and cup and asks the Holy Spirit to make them his body and blood. The same prayer remembers his death and calls the bread his body.
 
 ### Justin Martyr (about 155), First Apology 66
 
@@ -217,7 +217,7 @@ Why, then, do the catechisms come so late? The Apostolic Tradition gives one rea
 
 Source: Hippolytus (attributed), [*Apostolic Tradition* 23.14](https://gutenberg.org/cache/epub/61614/pg61614-images.html) (Burton Scott Easton translation, 1934, Project Gutenberg). The bracketed words are Easton's.
 
-So the earliest lessons were spoken, and not written down. My guess is that written catechisms are also a sign of a more formal, structured Church. Already by about 215, the Apostolic Tradition has converts "spend three years as hearers of the word". Once teaching new believers was an ordered course like that, writing the lessons down was the natural next step. If so, the catechisms add no new belief. They set down for beginners what the Church had been praying for about two centuries.
+So the earliest lessons were spoken, and not written down. The same book has converts "spend three years as hearers of the word" ([*Apostolic Tradition* 17](https://gutenberg.org/cache/epub/61614/pg61614-images.html)). The later catechisms set down for beginners what the Church had been praying since Justin's time.
 
 ## Notes
 
