@@ -25,5 +25,20 @@ Claude's permissions. Pushing to main deploys, so confirm with the user first, a
 
 ## Running it
 
-It takes a few minutes: run it with `run_in_background`, then report the outcome. Never `--no-verify`.
-After it succeeds, verify against the live site: fetch the page and check the thing that changed.
+It takes a few minutes. Never `--no-verify`.
+
+**Run it under Monitor, so the user sees each checkpoint.** The user follows from a phone, where
+tool output is not shown; only chat messages are. So run `rake ship` as the Monitor command itself,
+with the full log kept to a file and only the checkpoint lines as events:
+
+```
+cd <repo> && flox activate -- rake ship 2>&1 | tee <scratchpad>/ship.log \
+  | grep --line-buffered -E '^(✔|✖)|^Waiting for deploy|^  [0-9]+ (passed|failed|flaky)|rake aborted'
+```
+
+Use `timeout_ms` 1800000. Every event becomes one short chat line in plain words, sent as it lands:
+"Tests passed (624, 1.6 min)", "Pushed", "Deploying (run link)", "Live". On "✖" or "failed", say what
+stopped it and read `ship.log` for the failing test. Do not wait for the end to report, do not
+poll the log, and do not add a separate waiter (a `pgrep -f 'rake ship'` loop matches itself and
+never ends). When it is live, verify against the live site: fetch the page and check the thing
+that changed, then give the link.
