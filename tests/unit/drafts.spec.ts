@@ -34,3 +34,23 @@ test("the drafts index lists every draft, linked to its page", async ({ page }) 
     await expect(page.locator(`main a[href="/drafts/${slug}/"] h2`)).toHaveText(title);
   }
 });
+
+const PAGES = ["/drafts/", ...DRAFTS.map(({ slug }) => `/drafts/${slug}/`)];
+// a published post, to show each check tells the two apart
+const POST = "/blogs/coding-is-not-for-humans/";
+
+test.describe("every drafts page", () => {
+  for (const path of PAGES) {
+    test(`${path} asks not to be indexed or followed`, async ({ page }) => {
+      await page.goto(path);
+      const robots = page.locator('meta[name="robots"]');
+      await expect(robots).toHaveCount(1);
+      await expect(robots).toHaveAttribute("content", "noindex, nofollow");
+    });
+  }
+});
+
+test("a published post is still indexed", async ({ page }) => {
+  await page.goto(POST);
+  await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", /^index, follow/);
+});

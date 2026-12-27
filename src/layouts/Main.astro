@@ -32,12 +32,14 @@ export interface Props {
     modifiedTime: string;
     tags: string[];
   };
+  /** An unlisted page (the drafts): asks search engines not to index or follow it. */
+  noindex?: boolean;
 }
 
 const defaultDescription = "Nathan Tranquilla writes on software, AI, and the Christian faith.";
 const defaultKeywords = "Nathan Tranquilla, software development, web development, type safety, ReScript, TypeScript, type systems, functional programming, AI, AI agents, software engineering, Christian faith, theology, early Church Fathers";
 
-const { title, classes, nonav = false, description = defaultDescription, ogImage, ogType = "website", breadcrumbTitle, articleMeta, keywords = defaultKeywords } = Astro.props;
+const { title, classes, nonav = false, description = defaultDescription, ogImage, ogType = "website", breadcrumbTitle, articleMeta, keywords = defaultKeywords, noindex = false } = Astro.props;
 
 const websiteUrl = "https://nathantranquilla.me";
 const canonicalUrl = new URL(Astro.url.pathname, websiteUrl).href;
@@ -105,7 +107,7 @@ const breadcrumbSchema = {
     <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="author" content="Nathan Tranquilla" />
-    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="robots" content={noindex ? "noindex, nofollow" : "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"} />
 
     <!-- Open Graph -->
     <meta property="og:title" content={title} />

@@ -16,7 +16,9 @@ import "../components/ui/callout.css";
 // renders the same rules, so the scale can be checked there.
 import "../components/ui/prose.css";
 
-const { frontmatter, rawContent } = Astro.props;
+// `draft`: a draft from the root drafts/ folder (src/pages/drafts/), shown in
+// the post layout but unlisted (intent 2026-12-27).
+const { frontmatter, rawContent, draft = false } = Astro.props;
 
 const blogDescription = postDescription(frontmatter);
 // The post's own keywords, else its tags: the meta tag and the JSON-LD agree.
@@ -54,7 +56,7 @@ try {
     min-height: 100vh;
   }
 </style>
-<Main title={`${frontmatter.title} | nathantranquilla.me`} description={blogDescription} ogImage={ogImage} ogType="article" breadcrumbTitle={frontmatter.title} keywords={keywords} articleMeta={{ author: frontmatter.author, publishedTime: frontmatter.date.replace(/\//g, "-"), modifiedTime: (frontmatter.updated || frontmatter.date).replace(/\//g, "-"), tags: frontmatter.tags }}>
+<Main noindex={draft} title={`${frontmatter.title} | nathantranquilla.me`} description={blogDescription} ogImage={ogImage} ogType="article" breadcrumbTitle={frontmatter.title} keywords={keywords} articleMeta={{ author: frontmatter.author, publishedTime: frontmatter.date.replace(/\//g, "-"), modifiedTime: (frontmatter.updated || frontmatter.date).replace(/\//g, "-"), tags: frontmatter.tags }}>
   <Container classes="blog-post w-full max-w-[1000px] mx-auto font-sans">
     <script type="application/ld+json" set:html={JSON.stringify({
       "@context": "https://schema.org",

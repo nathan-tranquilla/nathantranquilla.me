@@ -22,7 +22,7 @@ const drafts = (await getCollection("drafts"))
   .sort((a, b) => new Date(b.frontmatter.date).getTime() - new Date(a.frontmatter.date).getTime());
 ---
 
-<Main title="Drafts | nathantranquilla.me" description="Unfinished posts.">
+<Main noindex title="Drafts | nathantranquilla.me" description="Unfinished posts.">
   <Container classes="w-full max-w-4xl mx-auto py-8 px-4">
     <div class="mb-12 text-center">
       <H1 classes="mb-4">Drafts</H1>
