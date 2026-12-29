@@ -12,9 +12,11 @@ quoteSources: true
 draft: true
 ---
 
-Many Christians today are taught that once a person trusts Christ, God declares them righteous once for all, so they can be certain now of their final salvation. Did the early Church teach that? This post puts the question to the early sources and lets them answer in their own words.
+At the Reformation, we broke away from the Church's tradition. In doing so we left behind a body of interpretation and lived memory that we cannot recover on our own. To find our way back, we have to rejoin the Church in some way. One way to navigate that path backwards is to look at the early Church Fathers, and see which tradition has continuity with what they believed.
 
-The first four questions ask the same thing from four directions: what the catechisms taught new believers, what the final judgment is based on, what the Church prayed for the living, and what it prayed for the dead. The next two test the answer. The last three try to prove it wrong, by looking for the strongest evidence on the other side.
+This post asks what they believed about final assurance. Many Christians today are taught that once a person trusts Christ, God declares them righteous once for all, so they can be certain now of their final salvation. Did the early Church teach that?
+
+The method is to let the early sources answer in their own words. Every excerpt is quoted from a public-domain translation and linked, so you can read it in place. Four questions ask the same thing from four directions: what the catechisms taught new believers, what the final judgment is based on, what the Church prayed for the living, and what it prayed for the dead. Two more test the answer: could a believer fall away, and what followed serious sin after baptism. The last three try to prove the answer wrong, by looking for the strongest evidence on the other side.
 
 Earlier posts: [What the Early Church Fathers Believed About the Eucharist](/blogs/the-eucharist-six-questions-with-patristic-sources/) and [Who May Administer the Eucharist?](/blogs/who-may-administer-the-eucharist/)
 
