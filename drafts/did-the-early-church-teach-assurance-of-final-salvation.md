@@ -58,7 +58,7 @@ Cyril's opening address to those about to be baptized. He praises baptism as an 
 
 Source: Cyril of Jerusalem, [*Procatechesis* 2 and 16](https://ccel.org/ccel/schaff/npnf207.ii.iv.html) (NPNF translation, ccel.org)
 
-### Cyril, Catechetical Lecture 1
+### Cyril (about 350), Catechetical Lecture 1
 
 Grace is God's free gift, and the believer must receive it and guard it.
 
@@ -66,7 +66,7 @@ Grace is God's free gift, and the believer must receive it and guard it.
 
 Source: Cyril of Jerusalem, [*Catechetical Lecture* 1, section 4](https://ccel.org/ccel/schaff/npnf207.ii.v.html) (NPNF translation, ccel.org)
 
-### Cyril, Catechetical Lecture 15
+### Cyril (about 350), Catechetical Lecture 15
 
 In the lecture on the Judgment, Cyril says a person can be "cast out from grace". Having the lamp is not enough; it must be kept burning.
 
@@ -78,7 +78,7 @@ In the lecture on the Judgment, Cyril says a person can be "cast out from grace"
 
 Source: Cyril of Jerusalem, [*Catechetical Lecture* 15, sections 25 and 26](https://ccel.org/ccel/schaff/npnf207.ii.xix.html) (NPNF translation, ccel.org)
 
-### Cyril, Catechetical Lecture 18
+### Cyril (about 350), Catechetical Lecture 18
 
 Baptism heals past wounds. Against future sins the baptized must guard themselves, so as not to "lose the salvation of heaven".
 
@@ -225,7 +225,7 @@ The morning prayer of the faithful asks the same.
 
 Source: [*Apostolic Constitutions* 8.38](https://ccel.org/ccel/schaff/anf07.ix.ix.iv.html) (the page does not name a translator, ccel.org)
 
-### Liturgy of St. James
+### Liturgy of St. James (date uncertain; survives in late copies)
 
 The deacon's litany asks for a Christian end and a good plea at the judgment. The ANF editor warns that the named liturgies survive only in late copies.
 
@@ -401,7 +401,7 @@ Source: Augustine, [*Tractates on John* 48, section 6](https://ccel.org/ccel/sch
 
 Source: John Chrysostom, [*Homilies on John* 61](https://ccel.org/ccel/schaff/npnf114.iv.lxiii.html) (NPNF translation, ccel.org)
 
-### Augustine, Tractates on John 22, on John 5:24
+### Augustine (about 410s), Tractates on John 22, on John 5:24
 
 Augustine speaks as a believer resting on Christ's promise. He goes on to explain that "judgment" here means punishment (see Question 2).
 
@@ -409,7 +409,7 @@ Augustine speaks as a believer resting on Christ's promise. He goes on to explai
 
 Source: Augustine, [*Tractates on John* 22, section 4](https://ccel.org/ccel/schaff/npnf107.iii.xxiii.html) (NPNF translation, ccel.org)
 
-### Chrysostom, Homilies on John 39, on John 5:24
+### Chrysostom (about 391), Homilies on John 39, on John 5:24
 
 > And the "cometh not into judgment" meaneth, "is not punished," for He speaketh not of death "here," but of death eternal
 
@@ -421,7 +421,7 @@ Source: John Chrysostom, [*Homilies on John* 39](https://ccel.org/ccel/schaff/np
 
 Source: John Chrysostom, [*Homilies on Romans* 13](https://ccel.org/ccel/schaff/npnf111.vii.xv.html) (NPNF translation, ccel.org)
 
-### Chrysostom, Homilies on Romans 15, on Romans 8:38 to 39
+### Chrysostom (about 390s), Homilies on Romans 15, on Romans 8:38 to 39
 
 He reads "nothing shall separate us" as Paul's own love: no threat or promise would make him leave Christ.
 
