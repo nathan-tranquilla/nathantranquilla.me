@@ -14,7 +14,7 @@ draft: true
 
 The Reformation, and the many opinions within Protestantism today, show one weakness: there is no agreed interpretation of Scripture. Each tradition reads the same Bible and reaches different answers. So it is not enough to check Scripture alone. We also need to see what the early Church taught it meant, to find Scripture as the Church first read it. Then we can ask whether any tradition today has a recognizable connection to that past.
 
-This post asks what they believed about final assurance. Many Christians today are taught that once a person trusts Christ, God declares them righteous once for all, so they can be certain now of their final salvation. Did the early Church teach that?
+The focus of this post is final assurance. Many Christians today are taught that once a person trusts Christ, God declares them righteous once for all, so they can be certain now of their final salvation. Did the early Church teach that?
 
 The method is to let the early sources answer in their own words. Every excerpt is quoted from a public-domain translation and linked, so you can read it in place. Four questions ask the same thing from four directions: what the catechisms taught new believers, what the final judgment is based on, what the Church prayed for the living, and what it prayed for the dead. Two more test the answer: could a believer fall away, and what followed serious sin after baptism. The last three try to prove the answer wrong, by looking for the strongest evidence on the other side.
 
