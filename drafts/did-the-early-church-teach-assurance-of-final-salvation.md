@@ -32,6 +32,22 @@ The Lutherans condemn those who say a justified person cannot lose the Spirit.
 
 Source: [*Augsburg Confession*, Article 12](https://ccel.org/ccel/schaff/creeds3.iii.ii.html) (English text in Philip Schaff, *The Creeds of Christendom*, vol. 3, ccel.org)
 
+### Lutheran: Smalcald Articles (1537), Part 3, Article 3
+
+Luther names David's fall, and says faith and the Holy Spirit left him. He cites 1 John 3:9.
+
+> when holy men, still having and feeling original sin, also daily repenting of and striving with it, happen to fall into manifest sins, as David into adultery, murder, and blasphemy, that then faith and the Holy Ghost has departed from them [they cast out faith and the Holy Ghost]. For the Holy Ghost does not permit sin to have dominion, to gain the upper hand so as to be accomplished, but represses and restrains it so that it must not do what it wishes. But if it does what it wishes, the Holy Ghost and faith are [certainly] not present. For St. John says, 1 John 3:9: Whosoever is born of God doth not commit sin
+
+Source: [*Smalcald Articles*, Part 3, Article 3](https://bookofconcord.org/smalcald-articles/iii/of-repentance/) (bookofconcord.org; the page does not name the translator)
+
+### Lutheran: Formula of Concord (1577), Solid Declaration, Article 4
+
+The Formula rejects the belief that faith and salvation cannot be lost through wilful sin. It cites Matthew 24:13, Hebrews 3:6 to 14, 1 Corinthians 6:9, Galatians 5:21, Ephesians 5:5, Romans 8:13 and Colossians 3:6, and, through the Apology, 2 Peter 1:10.
+
+> Above all, therefore, the false Epicurean delusion is to be earnestly censured and rejected, namely, that some imagine that faith and the righteousness and salvation which they have received can be lost through no sins or wicked deeds, not even through wilful and intentional ones
+
+Source: [*Formula of Concord*, Solid Declaration, Article 4, section 31](https://bookofconcord.org/solid-declaration/good-works/) (bookofconcord.org; the page does not name the translator)
+
 ### Anglican: Thirty-Nine Articles (1571), Article 16
 
 After receiving the Holy Spirit, a believer may fall from grace and rise again.
@@ -48,17 +64,25 @@ The Remonstrants affirm that Christ keeps believers who strive, but leave open w
 
 Source: [*The Five Arminian Articles*, Article 5](https://ccel.org/ccel/schaff/creeds3.iv.xv.html) (Schaff, *The Creeds of Christendom*, vol. 3, ccel.org)
 
-### Reformed: Canons of Dort (1619), Fifth Head, Article 9
+### Reformed: Canons of Dort (1619), Fifth Head, Articles 4, 6 and 9
 
-True believers may be certain that they will persevere and inherit eternal life.
+Dort names the same fall of David, but says God does not wholly withdraw the Spirit. True believers may be certain that they will persevere and inherit eternal life.
 
+> This the lamentable fall of David, Peter, and other saints described in Holy Scriptures, demonstrates.
+>
+> …
+>
+> But God, who is rich in mercy, according to his unchangeable purpose of election, does not wholly withdraw the Holy Spirit from his own people, even in their melancholy falls
+>
+> …
+>
 > Of this preservation of the elect to salvation, and of their perseverance in the faith, true believers for themselves may and do obtain assurance according to the measure of their faith, whereby they arrive at the certain persuasion that they ever will continue true and living members of the Church; and that they experience forgiveness of sins, and will at last inherit eternal life.
 
-Source: [*Canons of Dort*, Fifth Head, Article 9](https://ccel.org/ccel/schaff/creeds3.iv.xvi.html) (Schaff, *The Creeds of Christendom*, vol. 3, ccel.org)
+Source: [*Canons of Dort*, Fifth Head, Articles 4, 6 and 9](https://ccel.org/ccel/schaff/creeds3.iv.xvi.html) (Schaff, *The Creeds of Christendom*, vol. 3, ccel.org)
 
 ### Reformed: Westminster Confession (1647), Chapters 17 and 18
 
-Those God has called can never finally fall away, and true believers may be "certainly assured" of it with "an infallible assurance of faith".
+Those God has called can never finally fall away, and true believers may be "certainly assured" of it with "an infallible assurance of faith". For the first, Westminster cites Philippians 1:6, 2 Peter 1:10, John 10:28 to 29, 1 John 3:9 and 1 Peter 1:5 and 9. For believers who fall into grievous sin and are not finally lost, it cites David (2 Samuel 11 to 12 and Psalm 51) and Peter's denial.
 
 > They whom God hath accepted in his Beloved, effectually called and sanctified by his Spirit, can neither totally nor finally fall away from the state of grace; but shall certainly persevere therein to the end, and be eternally saved.
 >
@@ -72,7 +96,17 @@ Those God has called can never finally fall away, and true believers may be "cer
 
 Source: [*Westminster Confession*, 17.1, 18.1 and 18.2](https://ccel.org/ccel/schaff/creeds3.iv.xvii.ii.html) (Schaff, *The Creeds of Christendom*, vol. 3, ccel.org)
 
-So the Lutheran and Anglican confessions say a believer can fall from grace, the Arminians left it open, and the Reformed confessions say true believers cannot fall away and may be certain of it. Each appeals to the same Scripture. The questions below go back further, to what the early Church taught.
+### The Same Verses, Different Answers
+
+So the Lutheran and Anglican confessions say a believer can fall from grace, the Arminians left it open, and the Reformed confessions say true believers cannot fall away and may be certain of it. Several of them reach these answers from the same passages:
+
+- **David's fall.** The Smalcald Articles say faith and the Holy Spirit departed from him. Dort and Westminster cite him for a believer who falls but is not finally lost.
+- **1 John 3:9**, "Whosoever is born of God doth not commit sin". Westminster cites it to prove believers cannot fall away. The Smalcald Articles cite it to prove that where sin rules, faith and the Spirit are gone.
+- **2 Peter 1:10**, "make your calling and election sure". Westminster cites it for perseverance, the Remonstrance for its open question, and the Formula of Concord, through the Apology, for the danger to "fall away again, and lose the Spirit".
+- **Hebrews 3:6 and 14**, "if we hold the beginning of our confidence steadfast unto the end". The Remonstrance cites it for its open question; the Formula of Concord for how salvation can be "lost again".
+- **John 10:28**, "Neither shall any man pluck them out of my hand". Westminster cites it for perseverance; the Remonstrance quotes it and still leaves the question open.
+
+Question 7 asks how the early Church read these same passages.
 
 ## Summary
 
@@ -83,7 +117,7 @@ So the Lutheran and Anglican confessions say a believer can fall from grace, the
 <div><dt>Did the early Church pray for its baptized dead?</dt> <dd>Yes, from about 200. It made offerings for them on their anniversaries and asked "refreshment" and "repose" for them, and later that God "forgive him every sin". <a href="#question-4" data-faq-more aria-label="See more: Question 4">See more</a></dd></div>
 <div><dt>Could a baptized believer fall away and be lost?</dt> <dd>Yes, in every source checked. Even Augustine says some whom God "regenerated in Christ" are not given perseverance. <a href="#question-5" data-faq-more aria-label="See more: Question 5">See more</a></dd></div>
 <div><dt>What followed serious sin after baptism?</dt> <dd>Repentance and restoration through the Church: at first only once, later by confession and public penance with set terms. <a href="#question-6" data-faq-more aria-label="See more: Question 6">See more</a></dd></div>
-<div><dt>How did the Fathers explain the verses most often cited for eternal security?</dt> <dd>Augustine reads John 10:28 as a guarantee for the elect, whom no one can identify in this life. Chrysostom reads the same verses as promises to those who follow and keep walking in the Spirit. <a href="#question-7" data-faq-more aria-label="See more: Question 7">See more</a></dd></div>
+<div><dt>How did the Fathers explain the verses most often cited for eternal security?</dt> <dd>Augustine reads John 10:28 as a guarantee for the elect, whom no one can identify in this life. Chrysostom reads the same verses, and Philippians 1:6 and Hebrews 3:6, as promises to those who keep going. David's fall is read as a pattern of repentance. <a href="#question-7" data-faq-more aria-label="See more: Question 7">See more</a></dd></div>
 <div><dt>Whom did the Fathers speak of as certainly saved?</dt> <dd>The martyrs, and believers who had already died. No source checked says it of ordinary believers who are still living. <a href="#question-8" data-faq-more aria-label="See more: Question 8">See more</a></dd></div>
 <div><dt>Did any Father teach that faith alone, without works, is enough at the final judgment?</dt> <dd>Some say we are justified by faith, but the same writers insist on works. Augustine reports that some held the baptized would be saved regardless, and he rejects it. <a href="#question-9" data-faq-more aria-label="See more: Question 9">See more</a></dd></div>
 </dl>
@@ -435,9 +469,9 @@ The Novatians held that those who lapsed in persecution could not be restored at
 
 ## Question 7
 
-*How did the Fathers explain the verses most often cited for eternal security: John 10:28, John 5:24, Romans 8:1 and Romans 8:38 to 39?*
+*How did the Fathers explain the verses most often cited for eternal security, including those the confessions above cite: John 10:28, John 5:24, Romans 8:1 and 8:38 to 39, 1 John 3:9, 1 John 2:19, Philippians 1:6, Hebrews 3:6 and 14, and David's fall?*
 
-Short answer: This is where the strongest evidence on the other side appears. Augustine reads John 10:28 as a guarantee for the elect: none of them can be lost, and God "is sure of their number". On John 5:24 he says, "I come not into judgment; not by my presumption, but by His promise." Chrysostom reads the same verses as promises to those who follow and keep walking in the Spirit.
+Short answer: This is where the strongest evidence on the other side appears. Augustine reads John 10:28 as a guarantee for the elect: none of them can be lost, and God "is sure of their number". On John 5:24 he says, "I come not into judgment; not by my presumption, but by His promise." Chrysostom reads the same verses as promises to those who follow and keep walking in the Spirit, and reads Philippians 1:6 and Hebrews 3:6 as calls to keep going. On 1 John 2:19, Augustine and Cyprian say that those who left the Church "were not of us" before they left. Cyril and Augustine read David's fall as a pattern of repentance. Augustine reads 1 John 3:9 as the one sin a child of God cannot commit: breaking the command to love. No early commentary on 2 Peter 1:10 was found.
 
 ### Augustine (about 410s), Tractates on John 48, on John 10:28
 
@@ -482,6 +516,76 @@ He reads "nothing shall separate us" as Paul's own love: no threat or promise wo
 > For even if a person were to threaten me with that future death to which there is no death, to separate me from Christ, nor if he promised the life without end, would I agree to it.
 
 Source: John Chrysostom, [*Homilies on Romans* 15](https://ccel.org/ccel/schaff/npnf111.vii.xvii.html) (NPNF translation, ccel.org)
+
+### Augustine (about 407), Homilies on 1 John 5, on 1 John 3:9
+
+He reads "cannot sin" as one particular sin, since 1 John 1:8 says we all have sin.
+
+> There is a certain sin, which he that is born of God cannot commit; a sin, which not being committed, other sins are loosed, and being committed, other sins are confirmed. What is this sin? To do contrary to the commandment of Christ, contrary to the New Testament.
+
+Source: Augustine, [*Homilies on the First Epistle of John* 5, section 3](https://ccel.org/ccel/schaff/npnf107.iv.viii.html) (NPNF translation, ccel.org)
+
+### Augustine (about 407), Homilies on 1 John 3, on 1 John 2:19
+
+Those who left the Church were never truly "of us". He then turns it on those still inside.
+
+> All heretics, all schismatics went out from us, that is, they go out from the Church; but they would not go out, if they were of us. Therefore, before they went out they were not of us. If before they went out they were not of us, many are within, are not gone out, but yet are antichrists.
+>
+> …
+>
+> And each person ought to question his own conscience, whether he be an antichrist.
+
+Source: Augustine, [*Homilies on the First Epistle of John* 3, section 4](https://ccel.org/ccel/schaff/npnf107.iv.vi.html) (NPNF translation, ccel.org)
+
+### Cyprian (251), On the Unity of the Church 9, on 1 John 2:19
+
+Cyprian cites the same verse of those who leave the Church in schism.
+
+> Let none think that the good can depart from the Church. The wind does not carry away the wheat, nor does the hurricane uproot the tree that is based on a solid root.
+
+Source: Cyprian, [*On the Unity of the Church* 9](https://ccel.org/ccel/schaff/anf05.iv.v.i.html) (ANF translation, ccel.org)
+
+### Chrysostom (about 400), Homilies on Philippians 1, on Philippians 1:6
+
+God will finish the work, but not as one moves "logs and stones": the Philippians drew that grace to themselves.
+
+> Since if His in working were indiscriminate, there would have been nothing to hinder but that even Heathens and all men might have Him working in them, that is, if He moved us like logs and stones, and required not our part. So that in saying "God will perfect it," this also again is made their praise, who have drawn to them the grace of God
+
+Source: John Chrysostom, [*Homilies on Philippians* 1](https://ccel.org/ccel/schaff/npnf113.iv.iii.ii.html) (NPNF translation, ccel.org)
+
+### Chrysostom (early 400s), Homilies on Hebrews 5, on Hebrews 3:6
+
+> Here again he encourages them to press forward nobly, and not to fall
+>
+> …
+>
+> implying that they had even made a beginning; but that there is need of the end, and not simply to stand, but to have their hope firm "in full assurance of faith," without being shaken by their trials.
+
+Source: John Chrysostom, [*Homilies on Hebrews* 5](https://ccel.org/ccel/schaff/npnf114.v.ix.html) (NPNF translation, ccel.org)
+
+### Cyril of Jerusalem (about 350), Catechetical Lecture 2, on David's fall
+
+Cyril sets David before those preparing for baptism as an example of repentance. He does not say whether the Spirit left him.
+
+> come on to the blessed David, and take him for an example of repentance. Great as he was, he fell
+>
+> …
+>
+> And because he candidly confessed, he received a most speedy cure.
+
+Source: Cyril of Jerusalem, [*Catechetical Lecture* 2, sections 11 and 12](https://ccel.org/ccel/schaff/npnf207.ii.vi.html) (NPNF translation, ccel.org)
+
+### Augustine (between about 392 and 422), Exposition on Psalm 51, on David's fall
+
+On David's prayer "take not thy Holy Spirit from me", Augustine says the Spirit is present in one who confesses, but that David had lost something by sinning.
+
+> "And Thy Holy Spirit take not away from me." For in one confessing there is the Holy Spirit.
+>
+> …
+>
+> "Give back" what I had; what by sinning I had lost
+
+Source: Augustine, [*Exposition on Psalm* 51, sections 16 and 17](https://ccel.org/ccel/schaff/npnf108.ii.LI.html) (NPNF translation, ccel.org)
 
 ### Other readings
 
