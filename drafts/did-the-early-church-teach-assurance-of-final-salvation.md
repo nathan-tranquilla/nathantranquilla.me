@@ -12,7 +12,7 @@ quoteSources: true
 draft: true
 ---
 
-At the Reformation, we broke away from the Church's tradition. In doing so we left behind a body of interpretation and lived memory that we cannot recover on our own. To find our way back, we have to rejoin the Church in some way. One way to navigate that path backwards is to look at the early Church Fathers, and see which tradition has continuity with what they believed.
+The Reformation, and the many opinions within Protestantism today, show one weakness: there is no agreed interpretation of Scripture. Each tradition reads the same Bible and reaches different answers. So it is not enough to check Scripture alone. We also need to see what the early Church taught it meant, to find Scripture as the Church first read it. Then we can ask whether any tradition today has a recognizable connection to that past.
 
 This post asks what they believed about final assurance. Many Christians today are taught that once a person trusts Christ, God declares them righteous once for all, so they can be certain now of their final salvation. Did the early Church teach that?
 
