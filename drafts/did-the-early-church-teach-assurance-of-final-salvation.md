@@ -20,6 +20,60 @@ The method is to let the early sources answer in their own words. Every excerpt 
 
 Earlier posts: [What the Early Church Fathers Believed About the Eucharist](/blogs/the-eucharist-six-questions-with-patristic-sources/) and [Who May Administer the Eucharist?](/blogs/who-may-administer-the-eucharist/)
 
+## No Agreed Answer Today
+
+The churches that came out of the Reformation do not agree on final assurance. Each wrote its answer into a confession of faith, and the answers differ.
+
+### Lutheran: Augsburg Confession (1530), Article 12
+
+The Lutherans condemn those who say a justified person cannot lose the Spirit.
+
+> They condemn the Anabaptists, who deny that men once justified can lose the Spirit of God, and do contend that some men may attain to such a perfection in this life that they can not sin.
+
+Source: [*Augsburg Confession*, Article 12](https://ccel.org/ccel/schaff/creeds3.iii.ii.html) (English text in Philip Schaff, *The Creeds of Christendom*, vol. 3, ccel.org)
+
+### Anglican: Thirty-Nine Articles (1571), Article 16
+
+After receiving the Holy Spirit, a believer may fall from grace and rise again.
+
+> After we have received the Holy Ghost, we may depart from grace given…and by the grace of God we may arise again, and amend our lives.
+
+Source: [*Thirty-Nine Articles*, Article 16](https://ccel.org/ccel/schaff/creeds3.iv.xi.html) (Schaff, *The Creeds of Christendom*, vol. 3, ccel.org)
+
+### Arminian: The Remonstrance (1610), Article 5
+
+The Remonstrants affirm that Christ keeps believers who strive, but leave open whether believers can fall away.
+
+> But whether they are capable, through negligence, of forsaking again the first beginnings of their life in Christ, of again returning to this present evil world, of turning away from the holy doctrine which was delivered them, of losing a good conscience, of becoming devoid of grace, that must be more particularly determined out of the Holy Scripture, before we ourselves can teach it with the full persuasion of our minds.
+
+Source: [*The Five Arminian Articles*, Article 5](https://ccel.org/ccel/schaff/creeds3.iv.xv.html) (Schaff, *The Creeds of Christendom*, vol. 3, ccel.org)
+
+### Reformed: Canons of Dort (1619), Fifth Head, Article 9
+
+True believers may be certain that they will persevere and inherit eternal life.
+
+> Of this preservation of the elect to salvation, and of their perseverance in the faith, true believers for themselves may and do obtain assurance according to the measure of their faith, whereby they arrive at the certain persuasion that they ever will continue true and living members of the Church; and that they experience forgiveness of sins, and will at last inherit eternal life.
+
+Source: [*Canons of Dort*, Fifth Head, Article 9](https://ccel.org/ccel/schaff/creeds3.iv.xvi.html) (Schaff, *The Creeds of Christendom*, vol. 3, ccel.org)
+
+### Reformed: Westminster Confession (1647), Chapters 17 and 18
+
+Those God has called can never finally fall away, and true believers may be "certainly assured" of it with "an infallible assurance of faith".
+
+> They whom God hath accepted in his Beloved, effectually called and sanctified by his Spirit, can neither totally nor finally fall away from the state of grace; but shall certainly persevere therein to the end, and be eternally saved.
+>
+> …
+>
+> yet such as truly believe in the Lord Jesus, and love him in sincerity, endeavoring to walk in all good conscience before him, may in this life be certainly assured that they are in a state of grace, and may rejoice in the hope of the glory of God, which hope shall never make them ashamed.
+>
+> …
+>
+> This certainty is not a bare conjectural and probable persuasion, grounded upon a fallible hope; but an infallible assurance of faith
+
+Source: [*Westminster Confession*, 17.1, 18.1 and 18.2](https://ccel.org/ccel/schaff/creeds3.iv.xvii.ii.html) (Schaff, *The Creeds of Christendom*, vol. 3, ccel.org)
+
+So the Lutheran and Anglican confessions say a believer can fall from grace, the Arminians left it open, and the Reformed confessions say true believers cannot fall away and may be certain of it. Each appeals to the same Scripture. The questions below go back further, to what the early Church taught.
+
 ## Summary
 
 <dl data-faq>
