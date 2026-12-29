@@ -29,16 +29,16 @@ the-eucharist-six-questions-with-patristic-sources  (7 sessions)
 typescript-has-a-big-problem  (6 sessions)
   100%  Direct               6   (direct) 6
 
+coding-is-not-for-humans  (6 sessions)
+   83%  Direct               5   (direct) 5
+   17%  Referral             1   share 1
+
 making-my-money-decisions-mechanical-with-ai-and-plain-text-accounting  (6 sessions)
    83%  Direct               5   (direct) 5
    17%  Referral             1   aocr.org 1
 
 i-am-a-web-developer-and-here-is-why-i-dont-use-typescript  (5 sessions)
   100%  Direct               5   (direct) 5
-
-coding-is-not-for-humans  (5 sessions)
-   80%  Direct               4   (direct) 4
-   20%  Referral             1   share 1
 
 teach-claude-your-project-once-benefit-forever  (5 sessions)
    80%  Direct               4   (direct) 4
@@ -67,8 +67,8 @@ the-4-pillars-of-next-gen-web-dev  (2 sessions)
    50%  Direct               1   (direct) 1
    50%  Referral             1   share 1
 
-All posts  (119 sessions)
-   85%  Direct             101
+All posts  (120 sessions)
+   85%  Direct             102
     8%  Organic Search       9
     6%  Referral             7
     1%  Organic Social       1
