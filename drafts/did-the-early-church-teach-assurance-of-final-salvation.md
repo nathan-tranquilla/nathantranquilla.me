@@ -541,7 +541,7 @@ This test found one thing: the view Augustine argues against in *Enchiridion* 67
 
 ## What the Tests Found
 
-Three things in the sources point the other way. Augustine teaches that the elect cannot be lost, and speaks of resting on "His promise". Cyprian is confident about ordinary believers once they have died. And Augustine reports that some in his day believed the baptized would be saved regardless, though he rejects it. What none of the sources here does is tell a living believer that they can be certain of their final salvation.
+The two tests agree with the answer: every source treats a baptized believer as able to fall away, and serious sin after baptism as needing repentance. The three disproving questions found one passage that leans the other way. On John 5:24 Augustine says, as a believer, "I come not into judgment; not by my presumption, but by His promise." He also teaches that the elect cannot be lost, but he denies that anyone can know in this life that they are among them. Cyprian speaks with confidence of believers who have already died, which fits the pattern rather than breaking it: in these sources, certainty belongs to a finished life. None of the sources here tells a living believer that they can be certain of final salvation.
 
 ## Notes
 
