@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-29T11:01:38.418Z",
+  "generatedAt": "2026-12-30T11:01:32.560Z",
   "ranges": {
     "7": {
-      "startDate": "2026-12-23",
-      "endDate": "2026-12-29",
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-30",
       "posts": {
         "taking-responsibility-for-your-ai-generated-code": {
           "sessions": 6,
@@ -129,30 +129,6 @@
             "total": 0
           }
         },
-        "making-my-money-decisions-mechanical-with-ai-and-plain-text-accounting": {
-          "sessions": 1,
-          "channels": {
-            "direct": 0,
-            "social": 0,
-            "search": 0,
-            "referral": 1,
-            "other": 0
-          },
-          "sources": [
-            {
-              "source": "aocr.org",
-              "sessions": 1
-            }
-          ],
-          "shortLinkVisits": 0,
-          "views": 1,
-          "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
         "strong-type-systems-are-required-for-a-safer-web": {
           "sessions": 1,
           "channels": {
@@ -194,28 +170,9 @@
       }
     },
     "30": {
-      "startDate": "2026-11-30",
-      "endDate": "2026-12-29",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-30",
       "posts": {
-        "filling-the-test-driven-development-gap-between-figma-and-your-component": {
-          "sessions": 6,
-          "channels": {
-            "direct": 6,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 6,
-          "engagedSecondsPerView": 1,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
         "taking-responsibility-for-your-ai-generated-code": {
           "sessions": 6,
           "channels": {
@@ -288,6 +245,25 @@
           }
         },
         "coding-is-not-for-humans": {
+          "sessions": 4,
+          "channels": {
+            "direct": 4,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 4,
+          "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
+        "filling-the-test-driven-development-gap-between-figma-and-your-component": {
           "sessions": 4,
           "channels": {
             "direct": 4,
@@ -547,8 +523,8 @@
       }
     },
     "90": {
-      "startDate": "2026-10-01",
-      "endDate": "2026-12-29",
+      "startDate": "2026-10-02",
+      "endDate": "2026-12-30",
       "posts": {
         "taking-responsibility-for-your-ai-generated-code": {
           "sessions": 21,
@@ -952,8 +928,8 @@
       }
     },
     "prev7": {
-      "startDate": "2026-12-16",
-      "endDate": "2026-12-22",
+      "startDate": "2026-12-17",
+      "endDate": "2026-12-23",
       "posts": {
         "the-eucharist-six-questions-with-patristic-sources": {
           "sessions": 5,
@@ -1060,6 +1036,30 @@
             "total": 0
           }
         },
+        "making-my-money-decisions-mechanical-with-ai-and-plain-text-accounting": {
+          "sessions": 1,
+          "channels": {
+            "direct": 0,
+            "social": 0,
+            "search": 0,
+            "referral": 1,
+            "other": 0
+          },
+          "sources": [
+            {
+              "source": "aocr.org",
+              "sessions": 1
+            }
+          ],
+          "shortLinkVisits": 0,
+          "views": 1,
+          "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
         "typescript-has-a-big-problem": {
           "sessions": 1,
           "channels": {
@@ -1083,7 +1083,7 @@
     },
     "all": {
       "startDate": "2015-08-14",
-      "endDate": "2026-12-29",
+      "endDate": "2026-12-30",
       "posts": {
         "taking-responsibility-for-your-ai-generated-code": {
           "sessions": 43,
