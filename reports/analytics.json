@@ -1,29 +1,10 @@
 {
-  "generatedAt": "2026-12-30T11:01:32.560Z",
+  "generatedAt": "2026-12-31T11:01:23.168Z",
   "ranges": {
     "7": {
-      "startDate": "2026-12-24",
-      "endDate": "2026-12-30",
+      "startDate": "2026-12-25",
+      "endDate": "2026-12-31",
       "posts": {
-        "taking-responsibility-for-your-ai-generated-code": {
-          "sessions": 6,
-          "channels": {
-            "direct": 6,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 7,
-          "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
         "from-the-brethren-to-orthodoxy": {
           "sessions": 5,
           "channels": {
@@ -42,6 +23,25 @@
           "shortLinkVisits": 0,
           "views": 5,
           "engagedSecondsPerView": 3,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
+        "taking-responsibility-for-your-ai-generated-code": {
+          "sessions": 4,
+          "channels": {
+            "direct": 4,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 5,
+          "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -170,8 +170,8 @@
       }
     },
     "30": {
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-30",
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-31",
       "posts": {
         "taking-responsibility-for-your-ai-generated-code": {
           "sessions": 6,
@@ -264,9 +264,9 @@
           }
         },
         "filling-the-test-driven-development-gap-between-figma-and-your-component": {
-          "sessions": 4,
+          "sessions": 3,
           "channels": {
-            "direct": 4,
+            "direct": 3,
             "social": 0,
             "search": 0,
             "referral": 0,
@@ -274,7 +274,7 @@
           },
           "sources": [],
           "shortLinkVisits": 0,
-          "views": 4,
+          "views": 3,
           "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
@@ -376,25 +376,6 @@
           "shortLinkVisits": 0,
           "views": 2,
           "engagedSecondsPerView": 1,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "ai-powered-video-curation-from-naive-search-to-confident-matches": {
-          "sessions": 1,
-          "channels": {
-            "direct": 1,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 1,
-          "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -523,13 +504,13 @@
       }
     },
     "90": {
-      "startDate": "2026-10-02",
-      "endDate": "2026-12-30",
+      "startDate": "2026-10-03",
+      "endDate": "2026-12-31",
       "posts": {
         "taking-responsibility-for-your-ai-generated-code": {
-          "sessions": 21,
+          "sessions": 19,
           "channels": {
-            "direct": 18,
+            "direct": 16,
             "social": 0,
             "search": 1,
             "referral": 1,
@@ -550,8 +531,8 @@
             }
           ],
           "shortLinkVisits": 0,
-          "views": 27,
-          "engagedSecondsPerView": 16,
+          "views": 25,
+          "engagedSecondsPerView": 14,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -928,27 +909,41 @@
       }
     },
     "prev7": {
-      "startDate": "2026-12-17",
-      "endDate": "2026-12-23",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-24",
       "posts": {
         "the-eucharist-six-questions-with-patristic-sources": {
-          "sessions": 5,
+          "sessions": 3,
           "channels": {
             "direct": 3,
             "social": 0,
             "search": 0,
-            "referral": 2,
+            "referral": 0,
             "other": 0
           },
-          "sources": [
-            {
-              "source": "share",
-              "sessions": 2
-            }
-          ],
-          "shortLinkVisits": 2,
-          "views": 6,
-          "engagedSecondsPerView": 63,
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 4,
+          "engagedSecondsPerView": 94,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
+        "taking-responsibility-for-your-ai-generated-code": {
+          "sessions": 2,
+          "channels": {
+            "direct": 2,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 2,
+          "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -1083,7 +1078,7 @@
     },
     "all": {
       "startDate": "2015-08-14",
-      "endDate": "2026-12-30",
+      "endDate": "2026-12-31",
       "posts": {
         "taking-responsibility-for-your-ai-generated-code": {
           "sessions": 43,
