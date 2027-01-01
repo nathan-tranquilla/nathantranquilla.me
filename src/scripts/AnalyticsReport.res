@@ -1,7 +1,10 @@
 // Writes reports/analytics.json for the dev-only /analytics page: per post,
 // where visits came from, time spent, Share clicks and share-link visits,
 // for the last 7, 30 and 90 days and all time, plus the 7 days before this
-// week ("prev7") for the morning email's week-over-week change.
+// week ("prev7") for the morning email's week-over-week change. Each range
+// also has a consultation section: /consultation visits and referring
+// pages, Work With Me clicks by page and button, and forms started,
+// completed and abandoned (the lead-tracking events).
 //
 //   rake analytics_report
 //
@@ -100,7 +103,96 @@ let shares = async dateRanges => {
   }
 }
 
-type rangeReport = {startDate: string, endDate: string, posts: dict<post>}
+// ── Consultation funnel ──────────────────────────────────────────────────
+let exact = (fieldName, value): Ga4.filter => {
+  filter: {fieldName, stringFilter: {matchType: "EXACT", value}},
+}
+let consultationPage: Ga4.filter = {
+  filter: {fieldName: "pagePath", stringFilter: {matchType: "FULL_REGEXP", value: "/consultation/?"}},
+}
+
+// /consultation views and sessions that saw it. No dimension: one row.
+let visits = async dateRanges => {
+  let report = await ga.run({
+    "dateRanges": dateRanges,
+    "metrics": [{"name": "screenPageViews"}, {"name": "sessions"}],
+    "dimensionFilter": consultationPage,
+  })
+  report->rowsOf->Array.map((v): visit => {views: v->at(0), sessions: v->at(1)})
+}
+
+// The page a visitor was on before /consultation.
+let referrers = async dateRanges => {
+  let report = await ga.run({
+    "dateRanges": dateRanges,
+    "dimensions": [{"name": "pageReferrer"}],
+    "metrics": [{"name": "screenPageViews"}],
+    "dimensionFilter": consultationPage,
+  })
+  report->rowsOf->Array.map((v): referrer => {referrer: v->at(0), views: v->at(1)})
+}
+
+// work_with_me clicks by page and by button. link_location is a custom
+// dimension (customEvent:link_location), registered in GA4 Admin; if the
+// property rejects it, fall back to pages only, like shares.
+let clicks = async dateRanges => {
+  let request = dimensions =>
+    ga.run({
+      "dateRanges": dateRanges,
+      "dimensions": dimensions,
+      "metrics": [{"name": "eventCount"}],
+      "dimensionFilter": exact("eventName", "work_with_me"),
+    })
+  try {
+    let report = await request([
+      {"name": "eventName"},
+      {"name": "pagePath"},
+      {"name": "customEvent:link_location"},
+    ])
+    report
+    ->rowsOf
+    ->Array.map((v): click => {path: v->at(1), location: v->at(2), count: v->at(3)})
+  } catch {
+  | JsExn(err) =>
+    Console.warn(`  link_location unavailable (${Node.errorMessage(err)}); reporting pages only`)
+    let report = await request([{"name": "eventName"}, {"name": "pagePath"}])
+    report
+    ->rowsOf
+    ->Array.map((v): click => {path: v->at(1), location: "(not set)", count: v->at(2)})
+  }
+}
+
+let forms = async dateRanges => {
+  let report = await ga.run({
+    "dateRanges": dateRanges,
+    "dimensions": [{"name": "eventName"}],
+    "metrics": [{"name": "eventCount"}],
+    "dimensionFilter": {
+      "filter": {
+        "fieldName": "eventName",
+        "inListFilter": {"values": ["form_start", "form_complete", "form_abandon"]},
+      },
+    },
+  })
+  report->rowsOf->Array.map((v): formEvent => {event: v->at(0), count: v->at(1)})
+}
+
+let consultation = async dateRanges => {
+  let (visits, referrers, clicks, forms) = await Promise.all4((
+    visits(dateRanges),
+    referrers(dateRanges),
+    clicks(dateRanges),
+    forms(dateRanges),
+  ))
+  buildConsultation({visits, referrers, clicks, forms})
+}
+
+type rangeReport = {
+  startDate: string,
+  endDate: string,
+  posts: dict<post>,
+  consultation: AnalyticsModel.consultation,
+}
 
 let ranges: dict<rangeReport> = Dict.make()
 let entries = reportRanges(None)->Dict.toArray
@@ -109,7 +201,8 @@ for i in 0 to entries->Array.length - 1 {
   let dateRanges = [{"startDate": startDate, "endDate": endDate}]
   let (l, e, s) = await Promise.all3((landing(dateRanges), engagement(dateRanges), shares(dateRanges)))
   let posts = buildRange({landing: l, engagement: e, shares: s})
-  ranges->Dict.set(key, {startDate, endDate, posts})
+  let consultation = await consultation(dateRanges)
+  ranges->Dict.set(key, {startDate, endDate, posts, consultation})
   Console.log(`  ${key}: ${posts->Dict.keysToArray->Array.length->Int.toString} posts with data`)
 }
 

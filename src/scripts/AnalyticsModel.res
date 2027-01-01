@@ -162,3 +162,88 @@ let reportRanges = (now: option<Date.t>): dict<range> => {
     "all": {startDate: allTime, endDate: today},
   }
 }
+
+// ── The consultation funnel (lead tracking) ─────────────────────────────────
+// /consultation visits and where they came from, Work With Me clicks (the
+// work_with_me event, by page and by button: link_location) and the form's
+// form_start, form_complete and form_abandon events.
+
+type visit = {views: float, sessions: float}
+type referrer = {referrer: string, views: float}
+type click = {path: string, location: string, count: float}
+type formEvent = {event: string, count: float}
+type leadRows = {
+  visits: array<visit>,
+  referrers: array<referrer>,
+  clicks: array<click>,
+  forms: array<formEvent>,
+}
+type pageCount = {path: string, count: float}
+type clicks = {total: float, byPage: array<pageCount>, byLocation: dict<float>}
+type forms = {mutable started: float, mutable completed: float, mutable abandoned: float}
+type consultation = {
+  views: float,
+  sessions: float,
+  referrers: array<referrer>,
+  clicks: clicks,
+  forms: forms,
+}
+
+let site = "https://nathantranquilla.me"
+
+/** "/about" and "/about/" are one page; "/rss.xml" keeps its name. */
+let pagePath = path =>
+  path->String.endsWith("/") || path->String.includes(".") ? path : path ++ "/"
+
+/** An own-site referrer as its path; an empty one (typed, bookmarked) as "(none)". */
+let referrerName = r =>
+  if r == "" || r == "(not set)" {
+    "(none)"
+  } else if r == site || r->String.startsWith(site ++ "/") {
+    pagePath(r->String.sliceToEnd(~start=String.length(site))->(p => p == "" ? "/" : p))
+  } else {
+    r
+  }
+
+let add = (d: dict<float>, key, n) => d->Dict.set(key, d->Dict.get(key)->orZero +. n)
+
+// Largest first, then by name.
+let ranked = (d: dict<float>) => {
+  let list = d->Dict.toArray
+  list->Array.sort(((a, x), (b, y)) => {
+    let diff = y -. x
+    diff !== 0. ? diff : a->String.localeCompare(b)
+  })
+  list
+}
+
+let buildConsultation = ({visits, referrers, clicks, forms}: leadRows): consultation => {
+  let byReferrer = Dict.make()
+  referrers->Array.forEach(r => byReferrer->add(referrerName(r.referrer), r.views))
+  let byPage = Dict.make()
+  let byLocation = Dict.make()
+  clicks->Array.forEach(c => {
+    byPage->add(pagePath(c.path), c.count)
+    byLocation->add(c.location, c.count)
+  })
+  let counts = {started: 0., completed: 0., abandoned: 0.}
+  forms->Array.forEach(f =>
+    switch f.event {
+    | "form_start" => counts.started = counts.started +. f.count
+    | "form_complete" => counts.completed = counts.completed +. f.count
+    | "form_abandon" => counts.abandoned = counts.abandoned +. f.count
+    | _ => ()
+    }
+  )
+  {
+    views: visits->Array.reduce(0., (n, v) => n +. v.views),
+    sessions: visits->Array.reduce(0., (n, v) => n +. v.sessions),
+    referrers: byReferrer->ranked->Array.map(((referrer, views)) => {referrer, views}),
+    clicks: {
+      total: clicks->Array.reduce(0., (n, c) => n +. c.count),
+      byPage: byPage->ranked->Array.map(((path, count)) => {path, count}),
+      byLocation: byLocation->ranked->Dict.fromArray,
+    },
+    forms: counts,
+  }
+}

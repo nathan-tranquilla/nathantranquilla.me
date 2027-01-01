@@ -1,5 +1,5 @@
 import { test, expect } from "@playwright/test";
-import { buildRange, reportRanges } from "../../src/scripts/AnalyticsModel.res.mjs";
+import { buildConsultation, buildRange, reportRanges } from "../../src/scripts/AnalyticsModel.res.mjs";
 
 // buildRange turns flattened GA4 rows into one record per post. The CI
 // workflow runs the queries; this is the part that can be tested offline.
@@ -119,4 +119,76 @@ test("longer ranges end today and all time starts at GA4's earliest date", () =>
   expect(r["30"]).toEqual({ startDate: "2026-08-28", endDate: "2026-09-26" });
   expect(r["90"]).toEqual({ startDate: "2026-06-29", endDate: "2026-09-26" });
   expect(r.all).toEqual({ startDate: "2015-08-14", endDate: "2026-09-26" });
+});
+
+// Lead tracking (intent approved 2027-01-01), Accept (4): the report shows
+// /consultation visits and referring pages, Work With Me clicks by button,
+// and forms started, completed and abandoned.
+const noLeads = { visits: [], referrers: [], clicks: [], forms: [] };
+
+test("consultation: an empty range is all zeros", () => {
+  expect(buildConsultation(noLeads)).toEqual({
+    views: 0,
+    sessions: 0,
+    referrers: [],
+    clicks: { total: 0, byPage: [], byLocation: {} },
+    forms: { started: 0, completed: 0, abandoned: 0 },
+  });
+});
+
+test("consultation: views and sessions add up", () => {
+  const c = buildConsultation({ ...noLeads, visits: [{ views: 7, sessions: 5 }, { views: 1, sessions: 1 }] });
+  expect([c.views, c.sessions]).toEqual([8, 6]);
+});
+
+test("consultation: referring pages, own-site URLs as paths, largest first", () => {
+  const c = buildConsultation({
+    ...noLeads,
+    referrers: [
+      { referrer: "https://nathantranquilla.me/about/", views: 2 },
+      { referrer: "https://nathantranquilla.me/about", views: 1 },
+      { referrer: "https://www.google.com/", views: 4 },
+      { referrer: "", views: 2 },
+      { referrer: "https://nathantranquilla.me/blogs/a/", views: 1 },
+    ],
+  });
+  expect(c.referrers).toEqual([
+    { referrer: "https://www.google.com/", views: 4 },
+    { referrer: "/about/", views: 3 },
+    { referrer: "(none)", views: 2 },
+    { referrer: "/blogs/a/", views: 1 },
+  ]);
+});
+
+test("consultation: clicks by page and by button, with a total", () => {
+  const c = buildConsultation({
+    ...noLeads,
+    clicks: [
+      { path: "/about/", location: "page", count: 2 },
+      { path: "/about", location: "header", count: 1 },
+      { path: "/blogs/a/", location: "footer", count: 4 },
+      { path: "/blogs/a/", location: "header", count: 1 },
+    ],
+  });
+  expect(c.clicks).toEqual({
+    total: 8,
+    byPage: [
+      { path: "/blogs/a/", count: 5 },
+      { path: "/about/", count: 3 },
+    ],
+    byLocation: { footer: 4, header: 2, page: 2 },
+  });
+});
+
+test("consultation: forms started, completed and abandoned; other events ignored", () => {
+  const c = buildConsultation({
+    ...noLeads,
+    forms: [
+      { event: "form_start", count: 9 },
+      { event: "form_complete", count: 3 },
+      { event: "form_abandon", count: 4 },
+      { event: "page_view", count: 100 },
+    ],
+  });
+  expect(c.forms).toEqual({ started: 9, completed: 3, abandoned: 4 });
 });

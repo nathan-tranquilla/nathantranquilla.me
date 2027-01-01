@@ -54,6 +54,26 @@ const rowsFor = (key: string) =>
     .map(({ slug, title }) => ({ slug, title, d: data?.ranges?.[key]?.posts?.[slug] }))
     .sort((a, b) => (b.d?.sessions ?? 0) - (a.d?.sessions ?? 0) || a.title.localeCompare(b.title));
 
+// The consultation funnel (lead tracking): counts, and "name count" lists.
+type Pair = [string, number];
+const list = (pairs: Pair[] | undefined) =>
+  pairs?.length ? pairs.map(([k, v]) => `${k} ${v}`).join(", ") : "—";
+const funnel = (c: any) => ({
+  stats: [
+    { key: "views", label: "Views", value: c?.views },
+    { key: "sessions", label: "Sessions", value: c?.sessions },
+    { key: "clicks", label: "Work With Me clicks", value: c?.clicks?.total },
+    { key: "started", label: "Forms started", value: c?.forms?.started },
+    { key: "completed", label: "Completed", value: c?.forms?.completed },
+    { key: "abandoned", label: "Abandoned", value: c?.forms?.abandoned },
+  ],
+  lists: [
+    { key: "referrers", label: "Came from", value: list(c?.referrers?.map((r: any) => [r.referrer, r.views])) },
+    { key: "by-button", label: "Clicks by button", value: list(Object.entries(c?.clicks?.byLocation ?? {}) as Pair[]) },
+    { key: "by-page", label: "Clicks by page", value: list(c?.clicks?.byPage?.map((p: any) => [p.path, p.count])) },
+  ],
+});
+
 const th = "px-3 py-2 text-left font-mono text-xs font-normal uppercase tracking-[0.07em] text-[var(--text-muted)] whitespace-nowrap";
 const td = "px-3 py-2 align-top font-mono text-sm text-[var(--text-secondary)] whitespace-nowrap";
 ---
@@ -105,6 +125,25 @@ git pull</pre>
                 <p data-range-label class="mb-3 font-mono text-sm text-[var(--text-primary)]">
                   {r.label} · {range?.startDate} to {range?.endDate}
                 </p>
+                <div data-consultation class="mb-8 border border-[var(--border-primary)] p-4">
+                  <h2 class="mb-3 font-mono text-xs uppercase tracking-[0.07em] text-[var(--text-muted)]">Consultation</h2>
+                  <dl class="mb-3 flex flex-wrap gap-x-8 gap-y-2">
+                    {funnel(range?.consultation).stats.map((s) => (
+                      <div>
+                        <dt class="font-mono text-xs text-[var(--text-muted)]">{s.label}</dt>
+                        <dd data-stat={s.key} class="font-mono text-lg text-[var(--text-primary)]">{n(s.value)}</dd>
+                      </div>
+                    ))}
+                  </dl>
+                  <dl class="space-y-1">
+                    {funnel(range?.consultation).lists.map((l) => (
+                      <div class="flex gap-3">
+                        <dt class="w-36 shrink-0 font-mono text-xs text-[var(--text-muted)]">{l.label}</dt>
+                        <dd data-list={l.key} class="font-mono text-sm text-[var(--text-secondary)]">{l.value}</dd>
+                      </div>
+                    ))}
+                  </dl>
+                </div>
                 <div class="overflow-x-auto border border-[var(--border-primary)]">
                   <table class="w-full border-collapse">
                     <thead class="border-b border-[var(--border-primary)]">

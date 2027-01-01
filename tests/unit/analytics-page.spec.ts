@@ -91,3 +91,40 @@ test("never reaches the production build", () => {
   expect(fs.existsSync("dist/analytics")).toBe(false);
   expect(fs.readFileSync("dist/sitemap-0.xml", "utf8")).not.toContain("nathantranquilla.me/analytics");
 });
+
+// Lead tracking (intent approved 2027-01-01), Accept (4): each range shows
+// /consultation visits and referring pages, Work With Me clicks by button
+// and by page, and forms started, completed and abandoned.
+const leads = (page: Page) => page.locator("[data-range]:visible [data-consultation]");
+const stat = (page: Page, key: string) => leads(page).locator(`[data-stat="${key}"]`);
+
+test("shows the consultation funnel for the range", async ({ page }) => {
+  await expect(leads(page).getByRole("heading", { name: "Consultation" })).toBeVisible();
+  const expected: Record<string, string> = {
+    views: "40",
+    sessions: "31",
+    clicks: "9",
+    started: "11",
+    completed: "4",
+    abandoned: "5",
+  };
+  for (const [key, text] of Object.entries(expected)) await expect(stat(page, key), key).toHaveText(text);
+  await expect(leads(page).locator("[data-list=referrers]")).toHaveText("/about/ 12, https://www.google.com/ 7, (none) 5");
+  await expect(leads(page).locator("[data-list=by-button]")).toHaveText("header 4, page 3, footer 2");
+  await expect(leads(page).locator("[data-list=by-page]")).toHaveText(
+    "/about/ 5, /blogs/taking-responsibility-for-your-ai-generated-code/ 4"
+  );
+});
+
+test("the consultation funnel follows the range buttons", async ({ page }) => {
+  await page.getByRole("button", { name: "7 days" }).click();
+  await expect(stat(page, "views")).toHaveText("3");
+  await expect(stat(page, "completed")).toHaveText("—");
+  await expect(leads(page).locator("[data-list=by-button]")).toHaveText("header 1");
+});
+
+test("a range without a consultation section shows dashes", async ({ page }) => {
+  await page.getByRole("button", { name: "30 days" }).click();
+  await expect(stat(page, "views")).toHaveText("—");
+  await expect(leads(page).locator("[data-list=referrers]")).toHaveText("—");
+});

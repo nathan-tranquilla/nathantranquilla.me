@@ -20,7 +20,10 @@ import sharp from "sharp";
 // failure go away. The one deliberate change since: ship's worktree runs
 // rake test (which compiles and builds dist/ itself) in place of
 // pnpm res:build, pnpm astro build and pnpm test, and only the ship
-// recordings were re-recorded for it.
+// recordings were re-recorded for it. The second (2027-01-01): the analytics
+// report gained a consultation section per range (lead tracking); its
+// scenarios gained canned rows for those queries and only the
+// analytics-report recordings were re-recorded, the posts part unchanged.
 
 const IMPL = {
   ship: "src/scripts/Ship.res.mjs",
@@ -290,6 +293,28 @@ const analyticsRows = {
     ["/blogs/a/", "clipboard", "2"],
     ["/blogs/b/", "(not set)", "1"],
   ],
+  // the consultation funnel (lead tracking), added 2027-01-01
+  "": [["12", "9"]],
+  pageReferrer: [
+    ["https://nathantranquilla.me/about/", "4"],
+    ["https://nathantranquilla.me/about", "1"],
+    ["https://www.google.com/", "3"],
+    ["", "2"],
+  ],
+  "eventName,pagePath,customEvent:link_location": [
+    ["work_with_me", "/about/", "page", "3"],
+    ["work_with_me", "/blogs/a/", "header", "2"],
+    ["work_with_me", "/blogs/a/", "footer", "1"],
+  ],
+  "eventName,pagePath": [
+    ["work_with_me", "/about/", "3"],
+    ["work_with_me", "/blogs/a/", "3"],
+  ],
+  eventName: [
+    ["form_start", "5"],
+    ["form_complete", "2"],
+    ["form_abandon", "2"],
+  ],
 };
 const reportClock = { now: "2026-09-26T14:00:00.000Z", tick: 1_000 };
 const reportEnv = { GA4_SERVICE_ACCOUNT_JSON: CREDS, GA4_PROPERTY_ID: "123456" };
@@ -300,7 +325,11 @@ const ANALYTICS_REPORT: Record<string, Run> = {
     clock: reportClock,
     ga4: {
       responses: { ...analyticsRows, pagePath: [["/blogs/a/", "4", "1"], ["/blogs/e/", "2", "5"]] },
-      reject: { "pagePath,method": "3 INVALID_ARGUMENT: Field method is not a valid dimension." },
+      reject: {
+        "pagePath,method": "3 INVALID_ARGUMENT: Field method is not a valid dimension.",
+        "eventName,pagePath,customEvent:link_location":
+          "3 INVALID_ARGUMENT: Field customEvent:link_location is not a valid dimension.",
+      },
     },
     collect: ["reports/analytics.json"],
   },
