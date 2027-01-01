@@ -13,19 +13,21 @@ the code that sends it. Events themselves need no registration.
 
 1. Add the parameter to `sent` in `src/scripts/Ga4Dimensions.res`. The spec fails until the list
    matches what the code sends. If a new file sends events, extend the spec's scan to cover it.
-2. Ship it (`ship` skill). The workflow registers the list as it stands on `main`.
-3. Run the workflow and read its log:
+2. Run it locally, before shipping the code, so no event is lost:
 
    ```bash
-   gh workflow run ga4-dimensions.yml --ref main
-   gh run list --workflow ga4-dimensions.yml --limit 1   # check its time: it must be the new run
-   gh run watch <id> --exit-status
-   gh run view <id> --log | grep -E ' [=+!] |Event dimensions|Admin API'
+   flox activate -- rake ga4_dimensions
    ```
 
+   The key and property ID come from `.env.local` (gitignored). Never print that file or put the
+   key in chat.
+3. Ship the code (`ship` skill).
 4. Tell the user which were created (`+`), which failed (`!`), and the slot count (`N of 50`).
 
 Running it again is safe: registered names are skipped (`=`).
+
+Only on a machine without the key, use the workflow after shipping:
+`gh workflow run ga4-dimensions.yml --ref main`. It registers the list as it stands on `main`.
 
 ## Rules
 
@@ -40,6 +42,7 @@ Running it again is safe: registered names are skipped (`=`).
 
 ## When it fails
 
+- "Set GA4_SERVICE_ACCOUNT_JSON and GA4_PROPERTY_ID": `.env.local` is missing or incomplete.
 - `PERMISSION_DENIED` or "does not have permission": the service account needs the **Editor** role
   on the GA4 property (Admin, Property access management).
 - "has not been used in project" or "is disabled": enable the Google Analytics Admin API in the

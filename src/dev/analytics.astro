@@ -2,8 +2,8 @@
 // Post analytics. Dev only, like /ui: astro.config.mjs injects /analytics
 // under `astro dev` and nowhere else.
 //
-// The GA4 key lives only in CI, so this page never queries GA. It reads
-// reports/analytics.json, which the Traffic report workflow commits.
+// This page never queries GA. It reads reports/analytics.json, written by
+// `rake analytics_report` (and committed by the Traffic report workflow).
 // /analytics/fixture reads the test fixture instead and /analytics/missing
 // shows the empty state. (Paths, not ?query: Astro drops the query string
 // on prerendered pages.)
@@ -96,16 +96,15 @@ const td = "px-3 py-2 align-top font-mono text-sm text-[var(--text-secondary)] w
       {!data ? (
         <div class="mt-6 max-w-[640px] border border-[var(--border-primary)] p-6">
           <p class="mb-4 text-[var(--text-secondary)]">
-            No report yet. The GA4 key lives only in CI, so the data comes from the Traffic report workflow:
+            No report yet. Write one from GA4 (needs the key in .env.local):
           </p>
-          <pre class="overflow-x-auto bg-[var(--bg-secondary)] p-4 font-mono text-sm text-[var(--text-primary)]">gh workflow run traffic-report.yml
-git pull</pre>
+          <pre class="overflow-x-auto bg-[var(--bg-secondary)] p-4 font-mono text-sm text-[var(--text-primary)]">rake analytics_report</pre>
         </div>
       ) : (
         <>
           <p class="mb-8 font-mono text-sm text-[var(--text-muted)]">
             Generated {data.generatedAt.slice(0, 10)} {data.generatedAt.slice(11, 16)} UTC · refresh with
-            <code>gh workflow run traffic-report.yml</code> then <code>git pull</code> · sessions count visits that started on the post
+            <code>rake analytics_report</code> · sessions count visits that started on the post
           </p>
 
           <div class="mb-3 flex flex-wrap items-center gap-3">

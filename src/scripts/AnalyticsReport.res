@@ -8,8 +8,8 @@
 //
 //   rake analytics_report
 //
-// Needs GA4 credentials (see Ga4.res), so it runs in the Traffic report
-// workflow, which commits the file.
+// Needs GA4 credentials (see Ga4.res). Runs locally, or in the Traffic
+// report workflow, which commits the file.
 open AnalyticsModel
 
 let ga = Ga4.ga4()

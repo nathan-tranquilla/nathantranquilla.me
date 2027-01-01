@@ -1,6 +1,6 @@
 // Turns flattened GA4 rows into one record per blog post, for the dev-only
 // /analytics page. Pure, so it is tested offline; AnalyticsReport.res runs
-// the queries in CI and feeds this.
+// the queries and feeds this.
 
 let column = dict{
   "Direct": "direct",

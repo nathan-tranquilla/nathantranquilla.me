@@ -1,5 +1,5 @@
 // GA4 Data API client for the analytics scripts. Credentials come from the
-// environment or .env.local (gitignored); in practice only CI has them.
+// environment or .env.local (gitignored) locally, and from the repo's secrets in CI.
 
 // A request is any GA4 runReport request; property and limit are filled in.
 // The client and the response's types are Ga4Client's.

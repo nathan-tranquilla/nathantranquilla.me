@@ -1,8 +1,8 @@
 name: Traffic report
 
 # Run by hand (Actions tab or `gh workflow run traffic-report.yml`). Queries
-# GA4 with the repo's secrets, so no credentials are needed locally, and
-# commits reports/ to main; `git pull` to read it. reports/analytics.json
+# GA4 with the repo's secrets and commits reports/ to main; `git pull` to read
+# it. For a look without a commit, run `rake traffic` locally. reports/analytics.json
 # feeds the dev-only /analytics page.
 #
 # The repo is public: the committed report is readable by anyone on GitHub.

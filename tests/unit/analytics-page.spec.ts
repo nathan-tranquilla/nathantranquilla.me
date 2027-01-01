@@ -82,7 +82,7 @@ test("sorts by sessions by default and by shares on request", async ({ page }) =
 
 test("explains how to get data when the report is missing", async ({ page }) => {
   await page.goto("/analytics/missing");
-  await expect(page.getByText("gh workflow run traffic-report.yml")).toBeVisible();
+  await expect(page.getByText("rake analytics_report")).toBeVisible();
   await expect(page.locator("table")).toHaveCount(0);
 });
 

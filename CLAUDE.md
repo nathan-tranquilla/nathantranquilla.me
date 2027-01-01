@@ -103,6 +103,12 @@ builds what it needs first and skips what is up to date. A Claude Code hook
 `rescript` or `node src/scripts/...` and names the task. One spec, or Playwright
 flags: `rake "test[tests/unit/x.spec.ts,--update-snapshots]"`.
 
+**GA4 runs locally.** `rake traffic`, `rake analytics_report` and
+`rake ga4_dimensions` read the key from `.env.local` (gitignored), so run them here
+rather than through a workflow. `analytics_report` rewrites the tracked
+`reports/analytics.json`; the daily Traffic report workflow commits its own copy, so
+restore yours unless you mean to commit it. Never print `.env.local`.
+
 **Test ports.** `rake test` runs on 4332 (`TEST_PORT` overrides; `rake ship` uses
 4331) and never reuses a server, so it cannot run against `rake dev` on 4321 or
 another project there. If something already holds 4332 the run fails to start:

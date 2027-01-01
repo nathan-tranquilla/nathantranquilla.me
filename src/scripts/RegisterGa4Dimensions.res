@@ -1,7 +1,7 @@
 // Registers the event parameters in Ga4Dimensions.sent as GA4 custom
-// dimensions, creating only the missing ones (rake ga4_dimensions). In
-// practice it runs in CI, which has the credentials: the ga4-dimensions
-// workflow. Skill: register-ga4-dimensions.
+// dimensions, creating only the missing ones (rake ga4_dimensions). Run
+// it locally; the ga4-dimensions workflow is the fallback.
+// Skill: register-ga4-dimensions.
 
 open Ga4Client.Admin
 

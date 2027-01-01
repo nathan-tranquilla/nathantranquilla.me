@@ -9,8 +9,8 @@
 //   rake "traffic[30]"           last 30 days
 //   rake "traffic[365,csv]"      CSV of every post x channel x source row
 //
-// Needs GA4 credentials; see Ga4.res. In practice they exist only in CI, so
-// run it through the Traffic report workflow.
+// Needs GA4 credentials; see Ga4.res. Runs locally, or in the Traffic
+// report workflow, which commits the result.
 
 let days = switch Node.argv->Array.find(a => /^\d+$/->RegExp.test(a)) {
 | Some(a) => Node.toNumber(a)
