@@ -1,7 +1,7 @@
 Sessions landing on blog posts, last 90 days
 
-taking-responsibility-for-your-ai-generated-code  (21 sessions)
-   86%  Direct              18   (direct) 18
+taking-responsibility-for-your-ai-generated-code  (19 sessions)
+   84%  Direct              16   (direct) 16
     5%  Organic Search       1   google 1
     5%  Organic Video        1   youtube.com 1
     5%  Referral             1   teams.public.onecdn.static.microsoft 1
@@ -53,10 +53,10 @@ ai-powered-video-curation-from-naive-search-to-confident-matches  (4 sessions)
 the-reality-of-rescript-optimization-claims  (4 sessions)
   100%  Direct               4   (direct) 4
 
-5-ways-rescript-fixes-typescript  (3 sessions)
-  100%  Direct               3   (direct) 3
+using-ai-to-automate-quality-content-delivery  (4 sessions)
+  100%  Direct               4   (direct) 4
 
-using-ai-to-automate-quality-content-delivery  (3 sessions)
+5-ways-rescript-fixes-typescript  (3 sessions)
   100%  Direct               3   (direct) 3
 
 when-two-ai-pipelines-meet--turning-curated-data-into-a-daily-api  (3 sessions)
@@ -66,8 +66,8 @@ the-4-pillars-of-next-gen-web-dev  (2 sessions)
    50%  Direct               1   (direct) 1
    50%  Referral             1   share 1
 
-All posts  (119 sessions)
-   86%  Direct             102
+All posts  (118 sessions)
+   86%  Direct             101
     8%  Organic Search       9
     6%  Referral             7
     1%  Organic Video        1
