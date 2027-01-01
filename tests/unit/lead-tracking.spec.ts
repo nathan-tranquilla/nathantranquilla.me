@@ -1,4 +1,5 @@
 import { test, expect, type Page } from "@playwright/test";
+import { fulfillWith } from "../helpers/formspree";
 
 // Lead tracking (intent approved 2027-01-01): the path from a "Work With Me"
 // or "Book a Consultation" button to a sent consultation form. Analytics only
@@ -201,8 +202,10 @@ const THANKS = "Thanks, I'll get back to you within 48 hours.";
 
 type Backend = { background: string[]; native: string[] };
 
-// The background post asks for JSON; the native submit asks for HTML.
-async function backend(page: Page, reply: "ok" | "error" | "abort"): Promise<Backend> {
+// The background post asks for JSON and gets one of Formspree's captured
+// replies (tests/fixtures/formspree/), or a refused connection; the native
+// submit asks for HTML.
+async function backend(page: Page, reply: "ok" | "invalid-email" | "abort"): Promise<Backend> {
   const seen: Backend = { background: [], native: [] };
   const handler = async (route: import("@playwright/test").Route) => {
     const req = route.request();
@@ -210,11 +213,7 @@ async function backend(page: Page, reply: "ok" | "error" | "abort"): Promise<Bac
     if ((req.headers()["accept"] ?? "").includes("application/json")) {
       seen.background.push(req.postData() ?? "");
       if (reply === "abort") return route.abort();
-      return route.fulfill({
-        status: reply === "ok" ? 200 : 500,
-        contentType: "application/json",
-        body: JSON.stringify({ ok: reply === "ok" }),
-      });
+      return fulfillWith(route, reply);
     }
     seen.native.push(req.postData() ?? "");
     return route.fulfill({ status: 200, contentType: "text/html", body: "<p>native submit</p>" });
@@ -286,8 +285,8 @@ test.describe("sending the consultation form", () => {
     expect(await events(page, "form_complete")).toEqual([]);
   });
 
-  for (const reply of ["error", "abort"] as const) {
-    test(`a ${reply === "error" ? "failed" : "refused"} request falls back to the native submit`, async ({ page }) => {
+  for (const reply of ["invalid-email", "abort"] as const) {
+    test(`a ${reply === "abort" ? "refused" : "rejected (422)"} request falls back to the native submit`, async ({ page }) => {
       const seen = await backend(page, reply);
       await fillSome(page);
       await submit(page);
@@ -298,8 +297,22 @@ test.describe("sending the consultation form", () => {
     });
   }
 
+  test("a 422 reply is a failure: no form_complete, no thank-you, native submit", async ({ page }) => {
+    const seen = await backend(page, "invalid-email");
+    await page.evaluate(() =>
+      addEventListener("pagehide", () => sessionStorage.setItem("gtag", JSON.stringify((window as any).__gtag)))
+    );
+    await fillSome(page);
+    await submit(page);
+    await expect(page.getByText("native submit")).toBeVisible();
+    await expect(page.getByText(THANKS)).toHaveCount(0);
+    expect(seen.native).toHaveLength(1);
+    const calls = JSON.parse((await page.evaluate(() => sessionStorage.getItem("gtag"))) ?? "[]");
+    expect(calls.map((c: unknown[]) => c[1])).not.toContain("form_complete");
+  });
+
   test("a fallback submit is neither complete nor abandoned", async ({ page }) => {
-    await backend(page, "error");
+    await backend(page, "invalid-email");
     await page.evaluate(() => {
       // keep the record across the native navigation
       addEventListener("pagehide", () =>

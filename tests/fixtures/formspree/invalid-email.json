@@ -1,0 +1,8 @@
+{
+  "status": 422,
+  "contentType": "application/json",
+  "body": {
+    "error": "Validation errors",
+    "errors": [{ "code": "TYPE_EMAIL", "field": "email", "message": "should be an email" }]
+  }
+}

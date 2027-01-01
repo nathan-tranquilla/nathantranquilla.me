@@ -1,5 +1,6 @@
 import { test, expect } from "@playwright/test";
 import { existsSync, readFileSync } from "node:fs";
+import { fulfillWith } from "../helpers/formspree";
 
 const PAGE_SOURCE = "src/pages/consultation.astro";
 
@@ -69,7 +70,9 @@ test.describe("Consultation Page", () => {
     await page.route("**/consultation**", async (route) => {
       if (route.request().method() !== "POST") return route.continue();
       posts.push(route.request().postData() ?? "");
-      await route.fulfill({ status: 200, body: "ok" });
+      // the form posts in the background (LeadTracking.res) and gets
+      // Formspree's captured success reply
+      await fulfillWith(route, "ok");
     });
 
     const form = page.getByTestId("intake-form");
