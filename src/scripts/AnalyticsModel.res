@@ -180,7 +180,10 @@ type leadRows = {
 }
 type pageCount = {path: string, count: float}
 type clicks = {total: float, byPage: array<pageCount>, byLocation: dict<float>}
-type forms = {mutable started: float, mutable completed: float, mutable abandoned: float}
+// abandoned is started but not completed (Accept 4), derived; abandonEvents
+// is the raw form_abandon count, which also counts a visitor who switched
+// away and came back to send the form.
+type forms = {started: float, completed: float, abandoned: float, abandonEvents: float}
 type consultation = {
   views: float,
   sessions: float,
@@ -226,15 +229,16 @@ let buildConsultation = ({visits, referrers, clicks, forms}: leadRows): consulta
     byPage->add(pagePath(c.path), c.count)
     byLocation->add(c.location, c.count)
   })
-  let counts = {started: 0., completed: 0., abandoned: 0.}
-  forms->Array.forEach(f =>
-    switch f.event {
-    | "form_start" => counts.started = counts.started +. f.count
-    | "form_complete" => counts.completed = counts.completed +. f.count
-    | "form_abandon" => counts.abandoned = counts.abandoned +. f.count
-    | _ => ()
-    }
-  )
+  let byEvent = Dict.make()
+  forms->Array.forEach(f => byEvent->add(f.event, f.count))
+  let count = event => byEvent->Dict.get(event)->orZero
+  let (started, completed) = (count("form_start"), count("form_complete"))
+  let counts = {
+    started,
+    completed,
+    abandoned: Math.max(0., started -. completed),
+    abandonEvents: count("form_abandon"),
+  }
   {
     views: visits->Array.reduce(0., (n, v) => n +. v.views),
     sessions: visits->Array.reduce(0., (n, v) => n +. v.sessions),

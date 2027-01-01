@@ -106,9 +106,14 @@ test("shows the consultation funnel for the range", async ({ page }) => {
     clicks: "9",
     started: "11",
     completed: "4",
-    abandoned: "5",
+    abandoned: "7",
+    "abandon-events": "5",
   };
   for (const [key, text] of Object.entries(expected)) await expect(stat(page, key), key).toHaveText(text);
+  // Accept (4): abandoned means started but not sent; the raw event count is labelled apart
+  const label = (key: string) => leads(page).locator(`div:has(> [data-stat="${key}"]) > dt`);
+  await expect(label("abandoned")).toHaveText("Abandoned (started, not sent)");
+  await expect(label("abandon-events")).toHaveText("Left the page mid-form");
   await expect(leads(page).locator("[data-list=referrers]")).toHaveText("/about/ 12, https://www.google.com/ 7, (none) 5");
   await expect(leads(page).locator("[data-list=by-button]")).toHaveText("header 4, page 3, footer 2");
   await expect(leads(page).locator("[data-list=by-page]")).toHaveText(

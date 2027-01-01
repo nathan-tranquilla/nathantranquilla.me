@@ -132,7 +132,7 @@ test("consultation: an empty range is all zeros", () => {
     sessions: 0,
     referrers: [],
     clicks: { total: 0, byPage: [], byLocation: {} },
-    forms: { started: 0, completed: 0, abandoned: 0 },
+    forms: { started: 0, completed: 0, abandoned: 0, abandonEvents: 0 },
   });
 });
 
@@ -190,5 +190,32 @@ test("consultation: forms started, completed and abandoned; other events ignored
       { event: "page_view", count: 100 },
     ],
   });
-  expect(c.forms).toEqual({ started: 9, completed: 3, abandoned: 4 });
+  expect(c.forms).toEqual({ started: 9, completed: 3, abandoned: 6, abandonEvents: 4 });
+});
+
+// Accept (4) defines abandoned as started but not completed. form_abandon
+// also fires when a visitor only switches away and later sends the form, so
+// the raw count overstates it: abandoned is derived, the raw count kept apart.
+test("consultation: abandoned is started minus completed; raw form_abandon kept as abandonEvents", () => {
+  const c = buildConsultation({
+    ...noLeads,
+    forms: [
+      { event: "form_start", count: 10 },
+      { event: "form_complete", count: 4 },
+      { event: "form_abandon", count: 8 },
+    ],
+  });
+  expect(c.forms.abandoned).toBe(6);
+  expect(c.forms.abandonEvents).toBe(8);
+});
+
+test("consultation: abandoned never goes below zero", () => {
+  const c = buildConsultation({
+    ...noLeads,
+    forms: [
+      { event: "form_start", count: 2 },
+      { event: "form_complete", count: 3 },
+    ],
+  });
+  expect(c.forms.abandoned).toBe(0);
 });

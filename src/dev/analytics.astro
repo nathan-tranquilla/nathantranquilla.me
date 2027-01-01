@@ -65,7 +65,10 @@ const funnel = (c: any) => ({
     { key: "clicks", label: "Work With Me clicks", value: c?.clicks?.total },
     { key: "started", label: "Forms started", value: c?.forms?.started },
     { key: "completed", label: "Completed", value: c?.forms?.completed },
-    { key: "abandoned", label: "Abandoned", value: c?.forms?.abandoned },
+    // started minus completed (Accept 4); the raw form_abandon count also
+    // includes visitors who switched away and came back to send it
+    { key: "abandoned", label: "Abandoned (started, not sent)", value: c?.forms?.abandoned },
+    { key: "abandon-events", label: "Left the page mid-form", value: c?.forms?.abandonEvents },
   ],
   lists: [
     { key: "referrers", label: "Came from", value: list(c?.referrers?.map((r: any) => [r.referrer, r.views])) },

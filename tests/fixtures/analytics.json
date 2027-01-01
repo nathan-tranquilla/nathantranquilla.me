@@ -54,7 +54,8 @@
         "forms": {
           "started": 1,
           "completed": 0,
-          "abandoned": 1
+          "abandoned": 1,
+          "abandonEvents": 1
         }
       }
     },
@@ -162,7 +163,8 @@
         "forms": {
           "started": 11,
           "completed": 4,
-          "abandoned": 5
+          "abandoned": 7,
+          "abandonEvents": 5
         }
       }
     }
