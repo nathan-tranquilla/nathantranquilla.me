@@ -77,12 +77,39 @@ external leadForm: (@as("form[data-lead-form]") _, unit) => option<element> = "q
 external addWindowListener: (string, event => unit) => unit = "addEventListener"
 @val @scope("document") external visibilityState: string = "visibilityState"
 
-type state = {mutable started: bool, mutable completed: bool, mutable abandoned: bool}
+type state = {
+  mutable started: bool,
+  mutable sending: bool,
+  mutable completed: bool,
+  mutable abandoned: bool,
+}
+
+// Sending: the form posts in the background and, once the service says OK,
+// gives way to the thank-you (a Callout in a <template data-lead-thanks>,
+// moved into the page's role="status" region). A failed or refused request
+// falls back to the native submit, so no lead is lost; that path is counted
+// as neither complete nor abandoned. The submit event only fires once native
+// validation has passed; with JavaScript off the form posts as it always has.
+type response = {ok: bool}
+type urlSearchParams
+type fetchOptions = {method: string, body: urlSearchParams, headers: dict<string>}
+
+@new external urlSearchParams: formData => urlSearchParams = "URLSearchParams"
+@val external fetch: (string, fetchOptions) => promise<response> = "fetch"
+@get external action: element => string = "action"
+@send external preventDefault: event => unit = "preventDefault"
+@send external nativeSubmit: element => unit = "submit"
+@send external remove: element => unit = "remove"
+@send external append: (element, element) => unit = "append"
+@get external content: element => element = "content"
+@val @scope("document") @return(nullable)
+external querySelector: string => option<element> = "querySelector"
+
 
 let factsOf = form => form->formData->fromEntries->LeadFacts.facts
 
 let initForm = form => {
-  let state = {started: false, completed: false, abandoned: false}
+  let state = {started: false, sending: false, completed: false, abandoned: false}
   form->on("input", _ =>
     if !state.started {
       state.started = true
@@ -96,6 +123,44 @@ let initForm = form => {
       params->Dict.set("transport_type", "beacon")
       send("form_abandon", params)
     }
+  let thank = () =>
+    switch (querySelector("template[data-lead-thanks]"), querySelector("[data-lead-status]")) {
+    | (Some(template), Some(status)) => status->append(template->content)
+    | _ => ()
+    }
+  let sendForm = async () => {
+    let facts = factsOf(form)
+    let ok = try {
+      let response = await fetch(
+        form->action,
+        {
+          method: "POST",
+          body: form->formData->urlSearchParams,
+          headers: dict{"Accept": "application/json"},
+        },
+      )
+      response.ok
+    } catch {
+    | _ => false
+    }
+    if ok {
+      state.completed = true
+      send("form_complete", facts)
+      form->remove
+      thank()
+    } else {
+      // handed to the browser: whether it lands is Formspree's to count
+      state.abandoned = true
+      form->nativeSubmit
+    }
+  }
+  form->on("submit", e => {
+    e->preventDefault
+    if !state.sending {
+      state.sending = true
+      sendForm()->ignore
+    }
+  })
   addWindowListener("pagehide", leave)
   addDocumentListener("visibilitychange", e => visibilityState == "hidden" ? leave(e) : (), false)
 }

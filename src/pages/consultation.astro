@@ -2,6 +2,7 @@
 import Main from "../layouts/Main.astro";
 import Container from "../components/Container.astro";
 import Button from "../components/ui/Button.astro";
+import Callout from "../components/ui/Callout.astro";
 
 const inputClasses = "w-full rounded-md border border-[var(--border-primary)] bg-[var(--bg-primary)] text-[var(--text-secondary)] px-3 py-2 focus:ring-2 focus:ring-[var(--accent-bg)] focus:outline-none focus:border-[var(--accent-bg)] transition-colors";
 const labelClasses = "block text-sm font-semibold text-[var(--text-primary)] mb-1";
@@ -68,5 +69,12 @@ const formAction = import.meta.env.PROD ? "https://formspree.io/f/xzdarlpg" : "#
 
       <Button type="submit" classes="w-full">Submit</Button>
     </form>
+
+    {/* Once the form is sent in the background, LeadTracking.res replaces it
+        with this thank-you, announced by the status region. */}
+    <div role="status" data-lead-status></div>
+    <template data-lead-thanks>
+      <Callout><p>Thanks, I'll get back to you within 48 hours.</p></Callout>
+    </template>
   </Container>
 </Main>

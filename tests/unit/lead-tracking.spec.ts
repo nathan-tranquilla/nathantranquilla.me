@@ -191,3 +191,128 @@ test.describe("the consultation form", () => {
     expect(await events(page, "form_start")).toEqual([]);
   });
 });
+
+// Accept (3): a successful submission sends form_complete. The form posts in
+// the background; on success it gives way to a thank-you, and on a failed
+// or refused request it falls back to the native submit, so no lead is lost.
+// In the test build the form's action is "#" (the page itself); Formspree
+// is routed too so a test can never reach it.
+const THANKS = "Thanks, I'll get back to you within 48 hours.";
+
+type Backend = { background: string[]; native: string[] };
+
+// The background post asks for JSON; the native submit asks for HTML.
+async function backend(page: Page, reply: "ok" | "error" | "abort"): Promise<Backend> {
+  const seen: Backend = { background: [], native: [] };
+  const handler = async (route: import("@playwright/test").Route) => {
+    const req = route.request();
+    if (req.method() !== "POST") return route.continue();
+    if ((req.headers()["accept"] ?? "").includes("application/json")) {
+      seen.background.push(req.postData() ?? "");
+      if (reply === "abort") return route.abort();
+      return route.fulfill({
+        status: reply === "ok" ? 200 : 500,
+        contentType: "application/json",
+        body: JSON.stringify({ ok: reply === "ok" }),
+      });
+    }
+    seen.native.push(req.postData() ?? "");
+    return route.fulfill({ status: 200, contentType: "text/html", body: "<p>native submit</p>" });
+  };
+  await page.route("**/consultation**", handler);
+  await page.route("https://formspree.io/**", handler);
+  return seen;
+}
+
+const submit = (page: Page) =>
+  page.getByTestId("intake-form").getByRole("button", { name: "Submit" }).click();
+
+test.describe("sending the consultation form", () => {
+  test.beforeEach(async ({ page }) => {
+    await stubGtag(page);
+    await page.goto("/consultation");
+  });
+
+  test("a sent form sends form_complete with the facts and shows a thank-you", async ({ page }) => {
+    const seen = await backend(page, "ok");
+    await fillSome(page);
+    await submit(page);
+    await expect(page.getByRole("status")).toHaveText(THANKS);
+    await expect(page.getByTestId("intake-form")).toHaveCount(0);
+    await expect(page).toHaveURL(/\/consultation\/?$/);
+    expect(seen.background).toHaveLength(1);
+    expect(seen.native).toHaveLength(0);
+    expect(await events(page, "form_complete")).toEqual([
+      [
+        "event",
+        "form_complete",
+        {
+          name_filled: "yes",
+          email_filled: "yes",
+          company_filled: "no",
+          timeline_filled: "no",
+          budget_filled: "no",
+          source_filled: "no",
+          work_type: "AI",
+          email_type: "work",
+          message_length: "50-199",
+        },
+      ],
+    ]);
+    expectNothingTyped(await page.evaluate(() => (window as any).__gtag));
+  });
+
+  test("the thank-you is the library Callout", async ({ page }) => {
+    await backend(page, "ok");
+    await fillSome(page);
+    await submit(page);
+    await expect(page.getByRole("status").locator('[data-ui="callout"]')).toHaveText(THANKS);
+  });
+
+  test("leaving after a sent form is not an abandon", async ({ page }) => {
+    await backend(page, "ok");
+    await fillSome(page);
+    await submit(page);
+    await expect(page.getByRole("status")).toHaveText(THANKS);
+    await leave(page);
+    await hide(page);
+    expect(await events(page, "form_abandon")).toEqual([]);
+  });
+
+  test("an invalid form sends nothing and posts nothing", async ({ page }) => {
+    const seen = await backend(page, "ok");
+    await submit(page);
+    expect(seen.background).toHaveLength(0);
+    expect(await events(page, "form_complete")).toEqual([]);
+  });
+
+  for (const reply of ["error", "abort"] as const) {
+    test(`a ${reply === "error" ? "failed" : "refused"} request falls back to the native submit`, async ({ page }) => {
+      const seen = await backend(page, reply);
+      await fillSome(page);
+      await submit(page);
+      await expect(page.getByText("native submit")).toBeVisible();
+      expect(seen.background).toHaveLength(1);
+      expect(seen.native).toHaveLength(1);
+      expect(Object.fromEntries(new URLSearchParams(seen.native[0]))).toMatchObject(TYPED);
+    });
+  }
+
+  test("a fallback submit is neither complete nor abandoned", async ({ page }) => {
+    await backend(page, "error");
+    await page.evaluate(() => {
+      // keep the record across the native navigation
+      addEventListener("pagehide", () =>
+        sessionStorage.setItem("gtag", JSON.stringify((window as any).__gtag))
+      );
+    });
+    await fillSome(page);
+    await submit(page);
+    await expect(page.getByText("native submit")).toBeVisible();
+    const calls = JSON.parse((await page.evaluate(() => sessionStorage.getItem("gtag"))) ?? "[]");
+    const names = calls.map((c: unknown[]) => c[1]);
+    expect(names).toContain("form_start");
+    expect(names).not.toContain("form_complete");
+    expect(names).not.toContain("form_abandon");
+  });
+});
