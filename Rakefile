@@ -98,9 +98,23 @@ task :dev => :compile do
   sh "pnpm astro dev --host"
 end
 
-desc "Smoke test the deployed site (analytics fires only in production)"
-task :smoke => :browsers do
-  sh "pnpm exec playwright test --config playwright.smoke.config.ts"
+# The smoke tests run against the deployed site (SMOKE_URL overrides it),
+# from their own config. CI runs plain `rake smoke` after every deploy and on
+# the daily cron, so the one that submits the live consultation form is
+# opt-in: `rake "smoke[form]"` runs it alone (SMOKE_FORM=1).
+def smoke_command(args, env = ENV)
+  url = env.fetch("SMOKE_URL", "https://nathantranquilla.me")
+  config = ["pnpm", "exec", "playwright", "test", "--config", "playwright.smoke.config.ts"]
+  if args.first == "form"
+    [{ "PLAYWRIGHT_SMOKE_URL" => url, "SMOKE_FORM" => "1" }, *config, "tests/smoke/consultation.spec.ts", *args.drop(1)]
+  else
+    [{ "PLAYWRIGHT_SMOKE_URL" => url }, *config, *args]
+  end
+end
+
+desc "Smoke test the deployed site (rake \"smoke[form]\": submit the live consultation form; SMOKE_URL overrides)"
+task :smoke => :browsers do |_t, args|
+  sh(*smoke_command(args.extras))
 end
 
 desc "Fetch post view counts from GA4 into public/data (empty without credentials)"

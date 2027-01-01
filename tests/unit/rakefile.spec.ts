@@ -266,3 +266,39 @@ test.describe("rake sources: the live quote-source check, kept out of the suite"
     expect(sources.testDir).toBe("./tests/sources");
   });
 });
+
+// rake smoke checks the deployed site (SMOKE_URL overrides it). CI runs plain
+// `rake smoke` after every deploy and on the daily cron, so the live
+// consultation-form submission is opt-in: only `rake "smoke[form]"` sends it,
+// and the smoke config leaves it out unless SMOKE_FORM=1.
+test.describe("rake smoke: the deployed site, the live form only when asked", () => {
+  const CONFIG = ["pnpm", "exec", "playwright", "test", "--config", "playwright.smoke.config.ts"];
+  test("targets the live site by default, without the form", () => {
+    expect(ruby(`smoke_command([], {})`)).toEqual([{ PLAYWRIGHT_SMOKE_URL: "https://nathantranquilla.me" }, ...CONFIG]);
+  });
+  test("SMOKE_URL overrides the site", () => {
+    expect(ruby(`smoke_command([], { "SMOKE_URL" => "https://example.test" })`)[0]).toEqual({
+      PLAYWRIGHT_SMOKE_URL: "https://example.test",
+    });
+  });
+  test("smoke[form] runs only the live form submission", () => {
+    expect(ruby(`smoke_command(["form"], {})`)).toEqual([
+      { PLAYWRIGHT_SMOKE_URL: "https://nathantranquilla.me", SMOKE_FORM: "1" },
+      ...CONFIG,
+      "tests/smoke/consultation.spec.ts",
+    ]);
+  });
+  test("the smoke config ignores the form spec unless SMOKE_FORM=1, and takes its URL from the env", async () => {
+    const { smokeConfig } = await import("../../playwright.smoke.config.ts");
+    const plain = smokeConfig({});
+    expect(plain.use?.baseURL).toBe("https://nathantranquilla.me");
+    expect([plain.testIgnore].flat()).toContain("**/consultation.spec.ts");
+    const form = smokeConfig({ SMOKE_FORM: "1", PLAYWRIGHT_SMOKE_URL: "https://example.test" });
+    expect(form.use?.baseURL).toBe("https://example.test");
+    expect([form.testIgnore].flat().filter(Boolean)).toEqual([]);
+  });
+  test("the suite's config never runs tests/smoke", async () => {
+    const suite = (await import("../../playwright.config.ts")).default;
+    expect([suite.testIgnore].flat()).toContain("**/smoke/**");
+  });
+});
