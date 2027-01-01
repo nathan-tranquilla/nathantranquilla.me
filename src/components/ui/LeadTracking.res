@@ -62,4 +62,48 @@ let onClick = event =>
   | _ => ()
   }
 
-let init = () => addDocumentListener("click", onClick, true)
+// The consultation form (data-lead-form). The first input sends form_start;
+// leaving the page once started and not sent (pagehide, or the tab hidden)
+// sends form_abandon with the field facts of LeadFacts.res, never the text.
+// Both are sent at most once per page view.
+type formData
+
+@val @scope("document") @return(nullable)
+external leadForm: (@as("form[data-lead-form]") _, unit) => option<element> = "querySelector"
+@new external formData: element => formData = "FormData"
+@val @scope("Object") external fromEntries: formData => dict<string> = "fromEntries"
+@send external on: (element, string, event => unit) => unit = "addEventListener"
+@val @scope("window")
+external addWindowListener: (string, event => unit) => unit = "addEventListener"
+@val @scope("document") external visibilityState: string = "visibilityState"
+
+type state = {mutable started: bool, mutable completed: bool, mutable abandoned: bool}
+
+let factsOf = form => form->formData->fromEntries->LeadFacts.facts
+
+let initForm = form => {
+  let state = {started: false, completed: false, abandoned: false}
+  form->on("input", _ =>
+    if !state.started {
+      state.started = true
+      send("form_start", dict{})
+    }
+  )
+  let leave = _ =>
+    if state.started && !state.completed && !state.abandoned {
+      state.abandoned = true
+      let params = factsOf(form)
+      params->Dict.set("transport_type", "beacon")
+      send("form_abandon", params)
+    }
+  addWindowListener("pagehide", leave)
+  addDocumentListener("visibilitychange", e => visibilityState == "hidden" ? leave(e) : (), false)
+}
+
+let init = () => {
+  addDocumentListener("click", onClick, true)
+  switch leadForm() {
+  | Some(form) => initForm(form)
+  | None => ()
+  }
+}

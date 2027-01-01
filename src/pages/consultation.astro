@@ -20,7 +20,7 @@ const formAction = import.meta.env.PROD ? "https://formspree.io/f/xzdarlpg" : "#
       Tell me a little about what you need and I'll get back to you within 48 hours. Only the first three fields are required.
     </p>
 
-    <form action={formAction} method="POST" data-testid="intake-form" class="space-y-6">
+    <form action={formAction} method="POST" data-testid="intake-form" data-lead-form class="space-y-6">
       <div>
         <label for="name" class={labelClasses}>Name <span class="text-red-500">*</span></label>
         <input type="text" id="name" name="name" required class={inputClasses} />

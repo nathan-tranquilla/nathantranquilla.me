@@ -106,3 +106,88 @@ test.describe("work_with_me", () => {
     expect(errors).toEqual([]);
   });
 });
+
+// Accept (2) and (3): the first input in the consultation form sends
+// form_start once; leaving a started, unsent form sends form_abandon once,
+// with the field facts only (tests/unit/lead-facts.spec.ts), by beacon.
+const TYPED = {
+  name: "Zebulon Quixotic",
+  email: "zebulon@quixotic-widgets.example",
+  message: "Please rebuild the Quixotic storefront before spring.",
+};
+
+async function fillSome(page: Page) {
+  const form = page.getByTestId("intake-form");
+  await form.getByLabel(/Name/).fill(TYPED.name);
+  await form.getByLabel(/Email/).fill(TYPED.email);
+  await form.getByLabel(/What do you need help with/).fill(TYPED.message);
+  await form.getByLabel(/Type of work/).selectOption("AI");
+}
+
+const leave = (page: Page) => page.evaluate(() => window.dispatchEvent(new Event("pagehide")));
+
+const hide = (page: Page) =>
+  page.evaluate(() => {
+    Object.defineProperty(document, "visibilityState", { configurable: true, get: () => "hidden" });
+    document.dispatchEvent(new Event("visibilitychange"));
+  });
+
+const expectNothingTyped = (calls: unknown) => {
+  const sent = JSON.stringify(calls).toLowerCase();
+  for (const v of [...Object.values(TYPED), "zebulon", "quixotic", "example"]) {
+    expect(sent).not.toContain(v.toLowerCase());
+  }
+};
+
+test.describe("the consultation form", () => {
+  test.beforeEach(async ({ page }) => {
+    await stubGtag(page);
+    await page.goto("/consultation");
+  });
+
+  test("typing sends exactly one form_start", async ({ page }) => {
+    expect(await events(page, "form_start")).toEqual([]);
+    await fillSome(page);
+    expect(await events(page, "form_start")).toEqual([["event", "form_start", {}]]);
+  });
+
+  test("leaving a started form sends one form_abandon with the facts and nothing typed", async ({ page }) => {
+    await fillSome(page);
+    await leave(page);
+    await hide(page);
+    await leave(page);
+    const abandons = await events(page, "form_abandon");
+    expect(abandons).toEqual([
+      [
+        "event",
+        "form_abandon",
+        {
+          name_filled: "yes",
+          email_filled: "yes",
+          company_filled: "no",
+          timeline_filled: "no",
+          budget_filled: "no",
+          source_filled: "no",
+          work_type: "AI",
+          email_type: "work",
+          message_length: "50-199",
+          transport_type: "beacon",
+        },
+      ],
+    ]);
+    expectNothingTyped(await page.evaluate(() => (window as any).__gtag));
+  });
+
+  test("switching away (visibility hidden) counts as leaving", async ({ page }) => {
+    await fillSome(page);
+    await hide(page);
+    expect(await events(page, "form_abandon")).toHaveLength(1);
+  });
+
+  test("leaving an untouched form sends nothing", async ({ page }) => {
+    await leave(page);
+    await hide(page);
+    expect(await events(page, "form_abandon")).toEqual([]);
+    expect(await events(page, "form_start")).toEqual([]);
+  });
+});
