@@ -180,5 +180,12 @@ const breadcrumbSchema = {
     {!nonav && <Footer />}
   </Body>
 
+  <script>
+    // Lead tracking: Work With Me clicks and the consultation form, sent to
+    // GA4 when it is loaded (production hostname only), a no-op otherwise.
+    import { init } from "../components/ui/LeadTracking.res.mjs";
+    init();
+  </script>
+
 
 </html>
