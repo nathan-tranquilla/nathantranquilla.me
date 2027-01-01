@@ -1,0 +1,35 @@
+name: GA4 dimensions
+
+# Run by hand (Actions tab or `gh workflow run ga4-dimensions.yml`). Registers
+# the event parameters listed in src/scripts/Ga4Dimensions.res as GA4 custom
+# dimensions, with the repo's secrets. Safe to repeat: it creates only the
+# missing ones. Skill: .claude/skills/register-ga4-dimensions.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ga4-dimensions
+  cancel-in-progress: false
+
+jobs:
+  register:
+    runs-on: ubuntu-latest
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+
+    - name: Install Flox
+      uses: flox/install-flox-action@v2
+
+    - name: Register
+      uses: flox/activate-action@v1
+      env:
+        FLOX_DISABLE_METRICS: true
+        GA4_SERVICE_ACCOUNT_JSON: ${{ secrets.GA4_SERVICE_ACCOUNT_JSON }}
+        GA4_PROPERTY_ID: ${{ secrets.GA4_PROPERTY_ID }}
+      with:
+        command: rake ga4_dimensions

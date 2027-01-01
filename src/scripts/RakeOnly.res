@@ -13,6 +13,7 @@ let scriptTask = name =>
   | "FetchAnalytics" => Some("rake fetch_analytics")
   | "TrafficSources" => Some(`rake traffic (rake "traffic[30]", CSV: rake "traffic[365,csv]")`)
   | "AnalyticsReport" => Some("rake analytics_report")
+  | "RegisterGa4Dimensions" => Some("rake ga4_dimensions")
   | "FaviconNt" => Some("rake favicons")
   | "AvatarSilhouette" => Some("rake silhouette")
   | _ => None

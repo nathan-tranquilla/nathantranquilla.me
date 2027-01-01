@@ -184,6 +184,7 @@ test("every task declares what it needs first", () => {
     build: ["compile", "fetch_analytics"],
     traffic: ["compile"],
     analytics_report: ["compile"],
+    ga4_dimensions: ["compile"],
     favicons: FAVICONS,
     silhouette: ["src/assets/profile-silhouette.svg"],
     "src/assets/profile-silhouette.svg": ["src/assets/Profile.webp", "src/scripts/AvatarSilhouette.res.mjs"],
@@ -198,7 +199,7 @@ test("rake -T lists the tasks people run", () => {
   const r = spawnSync("rake", ["-T"], { cwd: ROOT, encoding: "utf8" });
   const listed = [...r.stdout.matchAll(/^rake (\w+)/gm)].map((m) => m[1]);
   for (const t of ["setup", "install", "compile", "browsers", "dev", "test", "smoke", "build", "fetch_analytics",
-    "ship", "traffic", "analytics_report", "favicons", "silhouette", "sources"]) {
+    "ship", "traffic", "analytics_report", "ga4_dimensions", "favicons", "silhouette", "sources"]) {
     expect(listed, t).toContain(t);
   }
 });

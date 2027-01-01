@@ -143,6 +143,11 @@ task :analytics_report => :compile do
   sh "node src/scripts/AnalyticsReport.res.mjs"
 end
 
+desc "Register the site's GA4 event parameters as custom dimensions (needs credentials: run the ga4-dimensions workflow)"
+task :ga4_dimensions => :compile do
+  sh "node src/scripts/RegisterGa4Dimensions.res.mjs"
+end
+
 # Generated assets, committed. Each is redrawn when its source or its
 # script changed. The scripts exist once the compile has run.
 FAVICON_SCRIPT = "src/scripts/FaviconNt.res.mjs"

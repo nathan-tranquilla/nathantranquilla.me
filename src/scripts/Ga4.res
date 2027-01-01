@@ -5,7 +5,10 @@
 // The client and the response's types are Ga4Client's.
 type t = {run: 'request. 'request => promise<Ga4Client.reportResponse>}
 
-let ga4 = (): t => {
+type credentials = {json: string, propertyId: string}
+
+// The service account and property; exits with a message when either is missing.
+let credentials = (): credentials => {
   if Node.existsSync(".env.local") {
     Node.readFileSync(".env.local", "utf8")
     ->String.split("\n")
@@ -24,18 +27,22 @@ let ga4 = (): t => {
   let json = Node.processEnv->Dict.get("GA4_SERVICE_ACCOUNT_JSON")
   let propertyId = Node.processEnv->Dict.get("GA4_PROPERTY_ID")
   switch (json, propertyId) {
-  | (Some(json), Some(propertyId)) if json !== "" && propertyId !== "" =>
-    let client = Ga4Client.makeClient({"credentials": Ga4Client.parseCredentials(json)})
-    let property = `properties/${propertyId}`
-    {
-      run: request =>
-        client
-        ->Ga4Client.runReport(Object.assign({"property": property, "limit": 10000}->Obj.magic, request->Obj.magic))
-        ->Promise.thenResolve(r => r->Array.getUnsafe(0)),
-    }
+  | (Some(json), Some(propertyId)) if json !== "" && propertyId !== "" => {json, propertyId}
   | _ =>
     Console.error("Set GA4_SERVICE_ACCOUNT_JSON and GA4_PROPERTY_ID (env or .env.local).")
     Node.exit(1)
+  }
+}
+
+let ga4 = (): t => {
+  let {json, propertyId} = credentials()
+  let client = Ga4Client.makeClient({"credentials": Ga4Client.parseCredentials(json)})
+  let property = `properties/${propertyId}`
+  {
+    run: request =>
+      client
+      ->Ga4Client.runReport(Object.assign({"property": property, "limit": 10000}->Obj.magic, request->Obj.magic))
+      ->Promise.thenResolve(r => r->Array.getUnsafe(0)),
   }
 }
 

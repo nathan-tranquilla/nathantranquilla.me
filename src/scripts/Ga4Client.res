@@ -62,3 +62,20 @@ let extractPathViewCounts = (response: reportResponse): array<(string, int)> => 
     })
   }
 }
+
+// GA4 Admin API (REST), which registers custom dimensions. The service account
+// needs the Editor role on the property, and its project the Admin API.
+module Admin = {
+  type auth
+  type authClient
+  type response<'a> = {data: 'a}
+  @module("google-auth-library") @new
+  external makeAuth: {"credentials": credentials, "scopes": array<string>} => auth = "GoogleAuth"
+  @send external getClient: auth => promise<authClient> = "getClient"
+  @send external get: (authClient, {"url": string}) => promise<response<'a>> = "request"
+  @send
+  external post: (authClient, {"url": string, "method": string, "data": 'body}) => promise<unit> =
+    "request"
+  let editScope = "https://www.googleapis.com/auth/analytics.edit"
+  let base = "https://analyticsadmin.googleapis.com/v1beta"
+}
