@@ -42,3 +42,7 @@ stopped it and read `ship.log` for the failing test. Do not wait for the end to 
 poll the log, and do not add a separate waiter (a `pgrep -f 'rake ship'` loop matches itself and
 never ends). When it is live, verify against the live site: fetch the page and check the thing
 that changed, then give the link.
+
+**Then decide on the form smoke test.** After every deploy, follow the `form-smoke` skill: read the
+shipped diff, run `rake "smoke[form]"` if the change could affect the consultation form, and send one
+line recording the decision either way.
