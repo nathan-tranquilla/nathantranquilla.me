@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2027-01-01T11:01:33.792Z",
+  "generatedAt": "2027-01-02T11:01:35.500Z",
   "ranges": {
     "7": {
-      "startDate": "2026-12-26",
-      "endDate": "2027-01-01",
+      "startDate": "2026-12-27",
+      "endDate": "2027-01-02",
       "posts": {
         "from-the-brethren-to-orthodoxy": {
-          "sessions": 4,
+          "sessions": 3,
           "channels": {
-            "direct": 4,
+            "direct": 3,
             "social": 0,
             "search": 0,
             "referral": 0,
@@ -16,7 +16,7 @@
           },
           "sources": [],
           "shortLinkVisits": 0,
-          "views": 4,
+          "views": 3,
           "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
@@ -44,9 +44,9 @@
           }
         },
         "who-may-administer-the-eucharist": {
-          "sessions": 3,
+          "sessions": 2,
           "channels": {
-            "direct": 1,
+            "direct": 0,
             "social": 0,
             "search": 2,
             "referral": 0,
@@ -59,8 +59,8 @@
             }
           ],
           "shortLinkVisits": 0,
-          "views": 3,
-          "engagedSecondsPerView": 9,
+          "views": 2,
+          "engagedSecondsPerView": 14,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -87,25 +87,6 @@
           }
         },
         "strong-type-systems-are-required-for-a-safer-web": {
-          "sessions": 1,
-          "channels": {
-            "direct": 1,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 1,
-          "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "the-eucharist-six-questions-with-patristic-sources": {
           "sessions": 1,
           "channels": {
             "direct": 1,
@@ -164,25 +145,30 @@
         }
       },
       "consultation": {
-        "views": 0,
-        "sessions": 0,
-        "referrers": [],
+        "views": 1,
+        "sessions": 1,
+        "referrers": [
+          {
+            "referrer": "/",
+            "views": 1
+          }
+        ],
         "clicks": {
           "total": 0,
           "byPage": [],
           "byLocation": {}
         },
         "forms": {
-          "started": 0,
-          "completed": 0,
+          "started": 1,
+          "completed": 1,
           "abandoned": 0,
           "abandonEvents": 0
         }
       }
     },
     "30": {
-      "startDate": "2026-12-03",
-      "endDate": "2027-01-01",
+      "startDate": "2026-12-04",
+      "endDate": "2027-01-02",
       "posts": {
         "taking-responsibility-for-your-ai-generated-code": {
           "sessions": 6,
@@ -317,25 +303,6 @@
             "total": 0
           }
         },
-        "5-ways-rescript-fixes-typescript": {
-          "sessions": 2,
-          "channels": {
-            "direct": 2,
-            "social": 0,
-            "search": 0,
-            "referral": 0,
-            "other": 0
-          },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 2,
-          "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
         "filling-the-test-driven-development-gap-between-figma-and-your-component": {
           "sessions": 2,
           "channels": {
@@ -405,6 +372,25 @@
           "sources": [],
           "shortLinkVisits": 0,
           "views": 2,
+          "engagedSecondsPerView": 0,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
+        "5-ways-rescript-fixes-typescript": {
+          "sessions": 1,
+          "channels": {
+            "direct": 1,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 1,
           "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
@@ -514,12 +500,16 @@
         }
       },
       "consultation": {
-        "views": 4,
-        "sessions": 4,
+        "views": 5,
+        "sessions": 5,
         "referrers": [
           {
             "referrer": "(none)",
             "views": 3
+          },
+          {
+            "referrer": "/",
+            "views": 1
           },
           {
             "referrer": "https://www.youtube.com/",
@@ -532,16 +522,16 @@
           "byLocation": {}
         },
         "forms": {
-          "started": 0,
-          "completed": 0,
+          "started": 1,
+          "completed": 1,
           "abandoned": 0,
           "abandonEvents": 0
         }
       }
     },
     "90": {
-      "startDate": "2026-10-04",
-      "endDate": "2027-01-01",
+      "startDate": "2026-10-05",
+      "endDate": "2027-01-02",
       "posts": {
         "taking-responsibility-for-your-ai-generated-code": {
           "sessions": 17,
@@ -600,9 +590,9 @@
           }
         },
         "why-every-desk-job-is-becoming-an-ai-apprenticeship": {
-          "sessions": 10,
+          "sessions": 9,
           "channels": {
-            "direct": 10,
+            "direct": 9,
             "social": 0,
             "search": 0,
             "referral": 0,
@@ -610,7 +600,7 @@
           },
           "sources": [],
           "shortLinkVisits": 0,
-          "views": 10,
+          "views": 9,
           "engagedSecondsPerView": 3,
           "shares": {
             "native": 0,
@@ -944,12 +934,16 @@
         }
       },
       "consultation": {
-        "views": 6,
-        "sessions": 6,
+        "views": 7,
+        "sessions": 7,
         "referrers": [
           {
             "referrer": "(none)",
             "views": 4
+          },
+          {
+            "referrer": "/",
+            "views": 1
           },
           {
             "referrer": "/blogs/taking-responsibility-for-your-ai-generated-code/",
@@ -966,17 +960,36 @@
           "byLocation": {}
         },
         "forms": {
-          "started": 0,
-          "completed": 0,
+          "started": 1,
+          "completed": 1,
           "abandoned": 0,
           "abandonEvents": 0
         }
       }
     },
     "prev7": {
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-25",
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-26",
       "posts": {
+        "the-eucharist-six-questions-with-patristic-sources": {
+          "sessions": 5,
+          "channels": {
+            "direct": 5,
+            "social": 0,
+            "search": 0,
+            "referral": 0,
+            "other": 0
+          },
+          "sources": [],
+          "shortLinkVisits": 0,
+          "views": 5,
+          "engagedSecondsPerView": 45,
+          "shares": {
+            "native": 0,
+            "clipboard": 0,
+            "total": 0
+          }
+        },
         "taking-responsibility-for-your-ai-generated-code": {
           "sessions": 4,
           "channels": {
@@ -996,10 +1009,10 @@
             "total": 0
           }
         },
-        "the-eucharist-six-questions-with-patristic-sources": {
-          "sessions": 4,
+        "who-may-administer-the-eucharist": {
+          "sessions": 3,
           "channels": {
-            "direct": 4,
+            "direct": 3,
             "social": 0,
             "search": 0,
             "referral": 0,
@@ -1007,27 +1020,36 @@
           },
           "sources": [],
           "shortLinkVisits": 0,
-          "views": 4,
-          "engagedSecondsPerView": 56,
+          "views": 3,
+          "engagedSecondsPerView": 0,
           "shares": {
             "native": 0,
             "clipboard": 0,
             "total": 0
           }
         },
-        "who-may-administer-the-eucharist": {
-          "sessions": 2,
+        "from-the-brethren-to-orthodoxy": {
+          "sessions": 4,
           "channels": {
             "direct": 2,
             "social": 0,
-            "search": 0,
-            "referral": 0,
+            "search": 1,
+            "referral": 1,
             "other": 0
           },
-          "sources": [],
-          "shortLinkVisits": 0,
-          "views": 2,
-          "engagedSecondsPerView": 0,
+          "sources": [
+            {
+              "source": "google",
+              "sessions": 1
+            },
+            {
+              "source": "share",
+              "sessions": 1
+            }
+          ],
+          "shortLinkVisits": 1,
+          "views": 6,
+          "engagedSecondsPerView": 193,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -1066,34 +1088,6 @@
           "shortLinkVisits": 0,
           "views": 1,
           "engagedSecondsPerView": 0,
-          "shares": {
-            "native": 0,
-            "clipboard": 0,
-            "total": 0
-          }
-        },
-        "from-the-brethren-to-orthodoxy": {
-          "sessions": 3,
-          "channels": {
-            "direct": 1,
-            "social": 0,
-            "search": 1,
-            "referral": 1,
-            "other": 0
-          },
-          "sources": [
-            {
-              "source": "google",
-              "sessions": 1
-            },
-            {
-              "source": "share",
-              "sessions": 1
-            }
-          ],
-          "shortLinkVisits": 1,
-          "views": 5,
-          "engagedSecondsPerView": 232,
           "shares": {
             "native": 0,
             "clipboard": 0,
@@ -1145,14 +1139,9 @@
         }
       },
       "consultation": {
-        "views": 1,
-        "sessions": 1,
-        "referrers": [
-          {
-            "referrer": "https://www.youtube.com/",
-            "views": 1
-          }
-        ],
+        "views": 0,
+        "sessions": 0,
+        "referrers": [],
         "clicks": {
           "total": 0,
           "byPage": [],
@@ -1168,7 +1157,7 @@
     },
     "all": {
       "startDate": "2015-08-14",
-      "endDate": "2027-01-01",
+      "endDate": "2027-01-02",
       "posts": {
         "taking-responsibility-for-your-ai-generated-code": {
           "sessions": 43,
@@ -1685,8 +1674,8 @@
         }
       },
       "consultation": {
-        "views": 49,
-        "sessions": 50,
+        "views": 50,
+        "sessions": 51,
         "referrers": [
           {
             "referrer": "(none)",
@@ -1694,7 +1683,7 @@
           },
           {
             "referrer": "/",
-            "views": 12
+            "views": 13
           },
           {
             "referrer": "https://www.youtube.com/",
@@ -1731,8 +1720,8 @@
           "byLocation": {}
         },
         "forms": {
-          "started": 1,
-          "completed": 0,
+          "started": 2,
+          "completed": 1,
           "abandoned": 1,
           "abandonEvents": 0
         }
